@@ -35,6 +35,9 @@ import xml.etree.ElementTree as ET
 # Name of this census, as recorded in the database.
 censusName = "DELVE-MW-I"
 
+# The reference for the census, used only where the database holds no census entries yet. Otherwise
+# the reference already there is reused, as the weekly reference updater keeps it current (for
+# example, replacing the arXiv identifier by the journal article's bibcode once it is published).
 reference = "Tan, Drlica-Wagner et al.; 2025; arXiv:2509.12313"
 referenceURL = "https://scixplorer.org/abs/arXiv:2509.12313"
 
@@ -120,6 +123,15 @@ def main(fileNameCensus):
         print(f"Adding absolute magnitudes compiled by the census for: {', '.join(sorted(magnitudes))}.")
 
     database = open(fileNameDatabase).read()
+    # Reuse the reference of any existing entry for this census.
+    existing = re.search(
+        rf'<census value="{censusName}"[^>]*\sreference="(?P<reference>[^"]*)"'
+        r'\s+referenceURL="(?P<referenceURL>[^"]*)"',
+        database,
+    )
+    censusReference, censusReferenceURL = (
+        (existing.group("reference"), existing.group("referenceURL")) if existing else (reference, referenceURL)
+    )
     # Remove any existing entries for this census, so that the script may be re-run.
     database = re.sub(rf'^[ \t]*<census value="{censusName}"[^>]*/>\n', "", database, flags=re.MULTILINE)
     countInserted = 0
@@ -134,7 +146,7 @@ def main(fileNameCensus):
         element = (
             f'{indent}<census value="{censusName}"'
             f' classification="{classifications[members[name]]}"'
-            f' reference="{reference}" referenceURL="{referenceURL}" />\n'
+            f' reference="{censusReference}" referenceURL="{censusReferenceURL}" />\n'
         )
         if name in magnitudes:
             magnitude, uncertainty, referenceMagnitude, referenceMagnitudeURL = magnitudes[name]

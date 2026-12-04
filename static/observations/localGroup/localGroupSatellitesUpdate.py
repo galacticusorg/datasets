@@ -24,6 +24,43 @@ ads_hosts = r"(?:scixplorer\.org|(?:ui\.)?adsabs\.harvard\.edu)"
 ads_url_pattern = rf'"(https?://{ads_hosts}/abs/([^"?]+)(?:\?[^"]*)?)"'
 
 
+# Matches a URL citing a paper by its arXiv identifier: either an ADS abstract page for the
+# identifier (e.g. 'https://scixplorer.org/abs/arXiv:2408.00865') or the paper's page on arXiv.
+# Captures the identifier, without any version.
+arxiv_url_pattern = (
+    rf'"(https?://(?:{ads_hosts}/abs/arXiv:|arxiv\.org/abs/)(\d{{4}}\.\d{{4,5}})'
+    r'(?:v\d+)?(?:/abstract)?(?:\?[^"]*)?)"'
+)
+
+
+def lookup_arxiv_bib_codes(arxiv_ids, api_token):
+    """Return a map from arXiv identifier to ADS bibcode, for those identifiers that ADS knows.
+
+    ADS gives each paper one bibcode: that of the journal article once it has matched the
+    preprint to it, and otherwise that of the preprint (e.g. '2024arXiv240800865S'). The bibcode
+    query in main() can not take an arXiv identifier, so it must first be mapped to a bibcode.
+    """
+    bib_codes = {}
+    arxiv_ids = sorted(arxiv_ids)
+    chunk_size = 50
+    for i in range(0, len(arxiv_ids), chunk_size):
+        chunk = arxiv_ids[i:i + chunk_size]
+        query = "identifier:(" + " OR ".join(f'"arXiv:{arxiv_id}"' for arxiv_id in chunk) + ")"
+        resp = requests.get(
+            "https://api.adsabs.harvard.edu/v1/search/query",
+            params={"q": query, "fl": "bibcode,identifier", "rows": 2 * len(chunk)},
+            headers={"Authorization": f"Bearer {api_token}"},
+        )
+        if resp.status_code != 200:
+            sys.exit(f"Failed to look up arXiv identifiers: {resp.status_code}\n{resp.text}")
+        for doc in resp.json()["response"]["docs"]:
+            for identifier in doc.get("identifier", []):
+                m = re.fullmatch(r"arXiv:(\d{4}\.\d{4,5})", identifier)
+                if m and m.group(1) in chunk:
+                    bib_codes[m.group(1)] = doc["bibcode"]
+    return bib_codes
+
+
 def resolve_url(url):
     """Follow redirects and return the final abstract URL, in the canonical scixplorer.org form.
 
@@ -145,6 +182,13 @@ def main():
     known_updated_urls = {}
     bib_codes = {}
 
+    # Find the bibcodes of papers cited by their arXiv identifier.
+    with open("localGroupSatellites.xml", "r") as fin:
+        arxiv_ids = {m.group(2) for line in fin for m in re.finditer(arxiv_url_pattern, line)}
+    arxiv_bib_codes = lookup_arxiv_bib_codes(arxiv_ids, api_token) if arxiv_ids else {}
+    for arxiv_id in sorted(arxiv_ids - set(arxiv_bib_codes)):
+        print(f"No ADS record found for arXiv:{arxiv_id}")
+
     # Stage 1: Update URLs and collect bibcodes.
     with open("localGroupSatellites.xml", "r") as fin, \
          open("localGroupSatellites.xml.stage1", "w") as fout:
@@ -159,17 +203,18 @@ def main():
                     print(f"Updating URL '{old_url}' to '{new_url}'")
                 line = line.replace(old_url, known_updated_urls[old_url])
 
-            # Update URLs pointing directly to arXiv.
-            m = re.search(r'"(https?://arxiv\.org/abs/(\d+\.\d+))"', line)
+            # Update URLs citing a paper by its arXiv identifier (on ADS or on arXiv itself) to the
+            # ADS abstract page of its bibcode. Where ADS has no record, keep the identifier.
+            m = re.search(arxiv_url_pattern, line)
             if m:
-                original_url = m.group(1)
-                arxiv_id = m.group(2)
-                ads_url = f"https://ui.adsabs.harvard.edu/abs/arXiv:{arxiv_id}"
-                if ads_url not in known_updated_urls:
-                    new_url = resolve_url(ads_url)
-                    known_updated_urls[ads_url] = new_url
-                    print(f"Updating URL '{original_url}' to '{new_url}'")
-                line = line.replace(original_url, known_updated_urls[ads_url])
+                old_url, arxiv_id = m.group(1), m.group(2)
+                target = urllib.parse.quote(arxiv_bib_codes.get(arxiv_id, f"arXiv:{arxiv_id}"), safe=":")
+                new_url = ads_abstract_base + target
+                if new_url != old_url:
+                    if old_url not in known_updated_urls:
+                        print(f"Updating URL '{old_url}' to '{new_url}'")
+                        known_updated_urls[old_url] = new_url
+                    line = line.replace(old_url, new_url)
 
             # Collect bibcodes from ADS URLs.
             m = re.search(ads_url_pattern, line)
