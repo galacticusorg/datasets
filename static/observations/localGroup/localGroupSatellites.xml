@@ -5690,8 +5690,8 @@
       <radiusHalfLightAngular value="4.20" uncertaintyLow="1.40" uncertaintyHigh="1.40"/>
       <latitudeGalactic value="+68.9"/>
       <longitudeGalactic value="353.7"/>
-      <velocityRadialHeliocentric value="-1.17e+02" uncertaintyLow="5.20e+00" uncertaintyHigh="5.20e+00" reference="Koch et al. (2009)" referenceURL="ttps://ui.adsabs.harvard.edu/abs/2009ApJ...690..453K"/>
-      <velocityDispersionStellar value="1.05e+01" uncertaintyLow="7.40e+00" uncertaintyHigh="7.40e+00" reference="Koch et al. (2009)" referenceURL="ttps://ui.adsabs.harvard.edu/abs/2009ApJ...690..453K"/>
+      <velocityRadialHeliocentric value="-1.17e+02" uncertaintyLow="5.20e+00" uncertaintyHigh="5.20e+00" reference="Koch et al. (2009)" referenceURL="https://ui.adsabs.harvard.edu/abs/2009ApJ...690..453K"/>
+      <velocityDispersionStellar value="1.05e+01" uncertaintyLow="7.40e+00" uncertaintyHigh="7.40e+00" reference="Koch et al. (2009)" referenceURL="https://ui.adsabs.harvard.edu/abs/2009ApJ...690..453K"/>
       <magnitudeApparentV value="15.4" uncertaintyLow="0.9" uncertaintyHigh="0.9"/>
       <distanceLocalGroup value="0.416"/>
       <positionAngle value="145.0" uncertaintyLow="55.0" uncertaintyHigh="55.0"/>
