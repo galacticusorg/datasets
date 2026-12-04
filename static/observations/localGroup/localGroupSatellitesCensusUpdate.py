@@ -36,7 +36,7 @@ import xml.etree.ElementTree as ET
 censusName = "DELVE-MW-I"
 
 reference = "Tan, Drlica-Wagner et al.; 2025; arXiv:2509.12313"
-referenceURL = "https://ui.adsabs.harvard.edu/abs/arXiv:2509.12313"
+referenceURL = "https://scixplorer.org/abs/arXiv:2509.12313"
 
 # Census classifications, and the corresponding names used in the database.
 classifications = {"D": "dwarf", "PD": "probableDwarf"}
@@ -72,7 +72,7 @@ def citation(reference):
     author = re.sub(r"(?<=[a-z])(?=[A-Z])", " ", match.group("author"))
     return (
         f"{author} ({match.group('bibcode')[0:4]})",
-        f"https://ui.adsabs.harvard.edu/abs/{match.group('bibcode')}",
+        f"https://scixplorer.org/abs/{match.group('bibcode')}",
     )
 
 

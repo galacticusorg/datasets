@@ -11,16 +11,32 @@ import urllib.parse
 import requests
 
 
-# Matches an ADS abstract URL, capturing the bibcode. Both the current host and the
-# older 'adsabs.harvard.edu' form are accepted, as both appear in the database.
-ads_url_pattern = r'"(https?://(?:ui\.)?adsabs\.harvard\.edu/abs/([^"]+))"'
+# NASA ADS abstract pages moved to scixplorer.org; this is the form written to the database.
+ads_abstract_base = "https://scixplorer.org/abs/"
+
+# Hosts serving ADS abstract pages: the current one, and the older 'ui.adsabs.harvard.edu'
+# and 'adsabs.harvard.edu' forms, all of which appear in the database.
+ads_hosts = r"(?:scixplorer\.org|(?:ui\.)?adsabs\.harvard\.edu)"
+
+# Matches an ADS abstract URL, capturing the bibcode (with any '/abstract' suffix, which
+# decode_bib_code() removes). A query string, such as the '?fromADS=true&ads_compat=1' that
+# the redirect from ADS to scixplorer.org adds, is matched but not captured.
+ads_url_pattern = rf'"(https?://{ads_hosts}/abs/([^"?]+)(?:\?[^"]*)?)"'
 
 
 def resolve_url(url):
-    """Follow redirects and return the final URL, stripping any /abstract suffix."""
+    """Follow redirects and return the final abstract URL, in the canonical scixplorer.org form.
+
+    The redirect lands on a URL with an '/abstract' suffix and a query string (and an ADS
+    host may have been replaced by scixplorer.org); keep only the bibcode. If the final URL
+    is not an abstract page, keep the bibcode of the URL that was given.
+    """
     resp = requests.get(url, allow_redirects=True)
-    final_url = re.sub(r"/abstract$", "", resp.url)
-    return final_url
+    for candidate in (resp.url, url):
+        m = re.match(rf"https?://{ads_hosts}/abs/([^?#]+)", candidate)
+        if m:
+            return ads_abstract_base + re.sub(r"/abstract/?$", "", m.group(1))
+    return url
 
 
 def decode_bib_code(text):
@@ -117,7 +133,7 @@ def update_line(line, bib_codes, bib_codes_canonical):
     line = re.sub(r'\sreference="[^"]+"',
                   f' reference="{bib_codes[bib_code]}"', line)
     line = re.sub(r'\sreferenceURL="[^"]+"',
-                  f' referenceURL="https://ui.adsabs.harvard.edu/abs/{canonical}"', line)
+                  f' referenceURL="{ads_abstract_base}{canonical}"', line)
     return line
 
 
@@ -134,7 +150,7 @@ def main():
          open("localGroupSatellites.xml.stage1", "w") as fout:
         for line in fin:
             # Update URLs pointing to an arXiv paper on NASA ADS.
-            m = re.search(r'"(https?://(?:ui\.)?adsabs\.harvard\.edu/abs/\d+arXiv[^"]*?)"', line)
+            m = re.search(rf'"(https?://{ads_hosts}/abs/\d+arXiv[^"]*?)"', line)
             if m:
                 old_url = m.group(1)
                 if old_url not in known_updated_urls:
