@@ -109,6 +109,7 @@ journal_abbr = {
     "Reviews of Modern Physics":                               "RvMP",
     "Nature":                                                  "Nature",
     "Nature Astronomy":                                        "Nature Astron.",
+    "The Open Journal of Astrophysics":                        "OJAp",
 }
 
 # Books and catalogs, for which the ADS "pub" field holds the full title. Matched by
