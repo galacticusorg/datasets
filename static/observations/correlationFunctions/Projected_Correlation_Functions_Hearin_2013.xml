@@ -5,6 +5,7 @@
     <url>http://adsabs.harvard.edu/abs/2013arXiv1310.6747H</url>
     <label>Hearin et al. (2013)</label>
     <source>Data extracted from Table 1 of Hearin et al. (2013)</source>
+    <!-- Hearin et al. (2013; section 2.1) label the stellar mass thresholds as h^-2 Solar masses, but they are stellar masses in Solar masses for h=0.7 (A. Hearin, private communication to A. Benson, 2014-07-26). -->
     <imf>
       <name>Chabrier</name>
       <citation>Chabrier, G.; 2003; PASP; 115; 763</citation>
