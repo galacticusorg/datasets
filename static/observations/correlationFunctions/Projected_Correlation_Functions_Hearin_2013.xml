@@ -5,7 +5,7 @@
     <url>http://adsabs.harvard.edu/abs/2013arXiv1310.6747H</url>
     <label>Hearin et al. (2013)</label>
     <source>Data extracted from Table 1 of Hearin et al. (2013)</source>
-    <!-- The stellar mass thresholds are quoted by Hearin et al. (2013; section 2.1) in units of h^-2 Solar masses, i.e. for h=1. -->
+    <!-- Hearin et al. (2013; section 2.1) label the stellar mass thresholds as h^-2 Solar masses, but they are stellar masses in Solar masses for h=0.7 (A. Hearin, private communication to A. Benson, 2014-07-26). -->
     <imf>
       <name>Chabrier</name>
       <citation>Chabrier, G.; 2003; PASP; 115; 763</citation>
@@ -25,7 +25,7 @@
 	<minimum>9.8</minimum>
 	<units>Solar masses</units>
 	<scaling>log10</scaling>
-	<hubble>100.0</hubble>
+	<hubble>70.0</hubble>
 	<hubbleExponent>-2</hubbleExponent>
 	<cosmologyScaling>luminosity</cosmologyScaling>
       </mass>
@@ -124,7 +124,7 @@
 	<minimum>10.2</minimum>
 	<units>Solar masses</units>
 	<scaling>log10</scaling>
-	<hubble>100.0</hubble>
+	<hubble>70.0</hubble>
 	<hubbleExponent>-2</hubbleExponent>
 	<cosmologyScaling>luminosity</cosmologyScaling>
       </mass>
@@ -223,7 +223,7 @@
 	<minimum>10.6</minimum>
 	<units>Solar masses</units>
 	<scaling>log10</scaling>
-	<hubble>100.0</hubble>
+	<hubble>70.0</hubble>
 	<hubbleExponent>-2</hubbleExponent>
 	<cosmologyScaling>luminosity</cosmologyScaling>
       </mass>
