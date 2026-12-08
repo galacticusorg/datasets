@@ -437,6 +437,34 @@
       <distanceMilkyWay value="0.16585026E+00" uncertaintyLow="0.13560763E-01" uncertaintyHigh="0.16143700E-01"/>
       <distanceM31 value="0.80160914E+00" uncertaintyLow="0.22454626E-01" uncertaintyHigh="0.24316589E-01"/>
     </galaxy>
+    <galaxy name="Eridanus VI">
+      <alias value="Euclid J0420-3249"/>
+      <discoverySurvey value="Euclid Wide Survey DR1" reference="Pai, Tan, Ferguson et al. (2026; arXiv:2612.10813)" referenceURL="https://scixplorer.org/abs/arXiv:2612.10813"/>
+      <rightAscensionDecimal value="65.100" uncertainty="0.002" reference="Pai, Tan, Ferguson et al. (2026; arXiv:2612.10813)" referenceURL="https://scixplorer.org/abs/arXiv:2612.10813"/>
+      <declinationDecimal value="-32.830" uncertainty="0.001" reference="Pai, Tan, Ferguson et al. (2026; arXiv:2612.10813)" referenceURL="https://scixplorer.org/abs/arXiv:2612.10813"/>
+      <distanceModulus value="21.63" uncertainty="0.19" uncertaintySystematic="0.10" reference="Pai, Tan, Ferguson et al. (2026; arXiv:2612.10813)" referenceURL="https://scixplorer.org/abs/arXiv:2612.10813"/>
+      <distanceHeliocentric value="211.0e-3" uncertaintyLow="17.0e-3" uncertaintyHigh="20.0e-3" uncertaintySystematic="10.0e-3" comment="The systematic uncertainty is that of the distance modulus (0.10 mag), converted here." reference="Pai, Tan, Ferguson et al. (2026; arXiv:2612.10813)" referenceURL="https://scixplorer.org/abs/arXiv:2612.10813"/>
+      <radiusHalfLightAngular value="0.60" uncertaintyLow="0.10" uncertaintyHigh="0.11" comment="Azimuthally averaged." reference="Pai, Tan, Ferguson et al. (2026; arXiv:2612.10813)" referenceURL="https://scixplorer.org/abs/arXiv:2612.10813"/>
+      <radiusHalfLight value="37.0e-6" uncertaintyLow="7.0e-6" uncertaintyHigh="8.0e-6" comment="Azimuthally averaged." reference="Pai, Tan, Ferguson et al. (2026; arXiv:2612.10813)" referenceURL="https://scixplorer.org/abs/arXiv:2612.10813"/>
+      <ellipticityProjected value="0.49" uncertaintyLow="0.14" uncertaintyHigh="0.11" reference="Pai, Tan, Ferguson et al. (2026; arXiv:2612.10813)" referenceURL="https://scixplorer.org/abs/arXiv:2612.10813"/>
+      <positionAngle value="89.0" uncertaintyLow="10.0" uncertaintyHigh="11.0" reference="Pai, Tan, Ferguson et al. (2026; arXiv:2612.10813)" referenceURL="https://scixplorer.org/abs/arXiv:2612.10813"/>
+      <ageStellar comment="From the isochrone fit; the posterior is bounded by the prior, so the 84% credible limit is given." reference="Pai, Tan, Ferguson et al. (2026; arXiv:2612.10813)" referenceURL="https://scixplorer.org/abs/arXiv:2612.10813">
+        <limit value="10.2" confidenceLevel="84%" type="lower"/>
+      </ageStellar>
+      <metallicityStellar technique="Isochrones" comment="From the isochrone fit; the posterior is bounded by the prior, so the 84% credible limit is given." reference="Pai, Tan, Ferguson et al. (2026; arXiv:2612.10813)" referenceURL="https://scixplorer.org/abs/arXiv:2612.10813">
+        <limit value="-2.45" confidenceLevel="84%" type="upper"/>
+      </metallicityStellar>
+      <magnitudeAbsoluteV value="-1.8" uncertaintyLow="0.7" uncertaintyHigh="0.5" reference="Pai, Tan, Ferguson et al. (2026; arXiv:2612.10813)" referenceURL="https://scixplorer.org/abs/arXiv:2612.10813"/>
+      <massStellar value="900.0" uncertaintyLow="340.0" uncertaintyHigh="820.0" technique="M/L = 2 Msun/Lsun" reference="Pai, Tan, Ferguson et al. (2026; arXiv:2612.10813)" referenceURL="https://scixplorer.org/abs/arXiv:2612.10813"/>
+      <comment value="Structure, distance and stellar population fit with ugali (elliptical Plummer profile, Dotter 2016 isochrones) to DOLPHOT photometry of the Euclid VIS and NISP images; detected at 8.7 sigma in Euclid DR1 and recovered at 5.6 sigma in DES Y6. Surface brightness mu_V,1/2 = 29.6 (+0.7/-0.8) mag/arcsec^2. Classified as a likely ultra-faint dwarf galaxy from its size and surface brightness; no spectroscopic members are known. One of the most distant Milky Way satellites, and the most compact and faintest of those beyond about 200 kpc." reference="Pai, Tan, Ferguson et al. (2026; arXiv:2612.10813)" referenceURL="https://scixplorer.org/abs/arXiv:2612.10813"/>
+      <classification value="galaxy candidate" reference="Pai, Tan, Ferguson et al. (2026; arXiv:2612.10813)" referenceURL="https://scixplorer.org/abs/arXiv:2612.10813"/>
+      <referencePrimary reference="Pai, Tan, Ferguson et al. (2026; arXiv:2612.10813)" referenceURL="https://scixplorer.org/abs/arXiv:2612.10813"/>
+      <declinationSexagesimal degrees="-32.000000000000" arcminutes="49.000000000000" arcseconds="47.999999999994"/>
+      <rightAscensionSexagesimal hours="4.000000000000" minutes="20.000000000000" seconds="23.999999999999"/>
+      <positionHeliocentricCartesian value="0.74649516E-01   0.16081861E+00   -0.11439328E+00" uncertaintyLow="0.60144159E-02   0.12956950E-01   0.92165203E-02" uncertaintyHigh="0.70757835E-02   0.15243471E-01   0.10842965E-01"/>
+      <distanceMilkyWay value="0.21462298E+00" uncertaintyLow="0.11394313E-01" uncertaintyHigh="0.13404904E-01"/>
+      <distanceM31 value="0.80890897E+00" uncertaintyLow="0.19078594E-01" uncertaintyHigh="0.19735407E-01"/>
+    </galaxy>
     <galaxy name="Aquarius IV">
       <alias value="Aqu IV"/>
       <alias value="Rubin J2201-0234"/>
@@ -3844,6 +3872,8 @@
       <latitudeGalactic value="-31.3"/>
       <longitudeGalactic value="133.6"/>
       <velocityRadialHeliocentric value="-179.2" uncertaintyLow="1.7" uncertaintyHigh="1.7"/>
+      <properMotionRightAscension value="5.84" uncertainty="0.25" comment="Gaia DR4 proper motion from 1292 blue and red disk supergiants, corrected for the zero-point measured from background quasars within 10 degrees (Table 1, heliocentric frame); uncertainties combine the MCMC and zero-point uncertainties. No correlation is given. The blue and red subsamples agree, giving (6.15 +/- 0.31, 0.99 +/- 0.30) and (5.39 +/- 0.37, 1.10 +/- 0.35) mas/century." reference="Wu, Huang &amp; Zhang (2026; arXiv:2612.10982)" referenceURL="https://scixplorer.org/abs/arXiv:2612.10982"/>
+      <properMotionDeclination value="1.03" uncertainty="0.24" reference="Wu, Huang &amp; Zhang (2026; arXiv:2612.10982)" referenceURL="https://scixplorer.org/abs/arXiv:2612.10982"/>
       <magnitudeApparentV value="5.7" uncertaintyLow="0.1" uncertaintyHigh="0.1"/>
       <distanceLocalGroup value="0.442"/>
       <velocityLocalGroup value="37"/>
@@ -6225,6 +6255,8 @@
       <properMotionDeclination value="-3.69" uncertainty="0.81" reference="Salomon, Ibata, Reyle et al.; 2021; MNRAS; 507; 2592" referenceURL="https://scixplorer.org/abs/arXiv:2012.09204"/>
       <properMotionRightAscension value="4.59" uncertainty="0.81" comment="Gaia DR3 proper motion from supergiants with five-parameter astrometric solutions, corrected for the quasar zero-point (Table 3, heliocentric frame); uncertainties combine the MCMC and zero-point uncertainties. The authors attribute the blue/red discrepancy of earlier work to differences between the five- and six-parameter solutions." reference="Wu, Huang, Zhang et al.; 2025; AA; 701; A265" referenceURL="https://scixplorer.org/abs/arXiv:2508.01127"/>
       <properMotionDeclination value="-2.05" uncertainty="0.66" reference="Wu, Huang, Zhang et al.; 2025; AA; 701; A265" referenceURL="https://scixplorer.org/abs/arXiv:2508.01127"/>
+      <properMotionRightAscension value="3.66" uncertainty="0.22" comment="Gaia DR4 proper motion from 1713 blue and red disk supergiants, corrected for the zero-point measured from background quasars within 10 degrees (Table 1, heliocentric frame); uncertainties combine the MCMC and zero-point uncertainties. No correlation is given. The blue and red subsamples agree, giving (3.45 +/- 0.26, -2.53 +/- 0.28) and (3.99 +/- 0.32, -2.44 +/- 0.34) mas/century. The authors attribute the more negative declination component of the red sample of Gaia Collaboration, Jimenez-Arranz, Fouesneau et al. (2026) to Milky Way foreground disk stars, which their stricter member selection removes." reference="Wu, Huang &amp; Zhang (2026; arXiv:2612.10982)" referenceURL="https://scixplorer.org/abs/arXiv:2612.10982"/>
+      <properMotionDeclination value="-2.49" uncertainty="0.23" reference="Wu, Huang &amp; Zhang (2026; arXiv:2612.10982)" referenceURL="https://scixplorer.org/abs/arXiv:2612.10982"/>
       <distanceLocalGroup value="0.392"/>
       <velocityLocalGroup value="-34"/>
       <velocityM31 value="0"/>
