@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate localGroupSatellites.xml against its XSD schema, and check that the positions it records are consistent.
+"""Validate localGroupSatellites.xml against its XSD schema, and check that the positions and sizes it records are consistent.
 
 Most galaxies record their position in several forms, some of which are derived from others by localGroupDBUpdate in
 Galacticus (source/interface/Local_Group_database.F90). That function does not recompute a derived field which is already
@@ -34,6 +34,12 @@ TOLERANCE_DERIVED_ABSOLUTE = 1.0e-7
 # Largest allowed fractional difference between the heliocentric distance and that implied by the distance modulus. These can
 # be separate measurements, so this is intended only to find gross errors, such as those in the units or the decimal point.
 TOLERANCE_DISTANCE_MODULUS = 0.15
+# Largest allowed factor between the physical half-light radius and that implied by the angular half-light radius (in arcminutes)
+# and the heliocentric distance. These often come from different papers, or differ in the radius definition (circularized or
+# major-axis), so this too is intended only to find gross errors, such as those in the units or the exponent. Among current
+# entries the largest factors are 2.6 (Leo V) and 1/2.2 (Ursa Minor).
+TOLERANCE_RADIUS_FACTOR = 3.0
+ARCMINUTES_PER_RADIAN = 60.0 * 180.0 / math.pi
 
 REGENERATE = "remove the derived fields and regenerate them with localGroupDBUpdate"
 
@@ -178,8 +184,19 @@ def check_distance_modulus(galaxy):
     return []
 
 
+def check_radius_half_light(galaxy):
+    """Check that the physical half-light radius is not grossly inconsistent with the angular one and the distance."""
+    angular, radius, distance = value(galaxy, "radiusHalfLightAngular"), value(galaxy, "radiusHalfLight"), value(galaxy, "distanceHeliocentric")
+    if None in (angular, radius, distance):
+        return []
+    expected = angular / ARCMINUTES_PER_RADIAN * distance
+    if not 1.0 / TOLERANCE_RADIUS_FACTOR <= radius / expected <= TOLERANCE_RADIUS_FACTOR:
+        return [f"radiusHalfLight of {radius} Mpc disagrees with {expected:.3g} Mpc, computed from radiusHalfLightAngular of {angular} arcmin and distanceHeliocentric of {distance} Mpc"]
+    return []
+
+
 def find_problems(root):
-    """Return a list of descriptions of inconsistent positions."""
+    """Return a list of descriptions of inconsistent positions and sizes."""
     galaxies = list(root.iter("galaxy"))
     names = {galaxy.get("name"): galaxy for galaxy in galaxies}
     positions = {
@@ -189,7 +206,7 @@ def find_problems(root):
     problems = []
     for galaxy in galaxies:
         for problem in (
-            check_ranges(galaxy) + check_sexagesimal(galaxy) + check_galactic(galaxy) + check_cartesian(galaxy) + check_distances(galaxy, positions) + check_distance_modulus(galaxy)
+            check_ranges(galaxy) + check_sexagesimal(galaxy) + check_galactic(galaxy) + check_cartesian(galaxy) + check_distances(galaxy, positions) + check_distance_modulus(galaxy) + check_radius_half_light(galaxy)
         ):
             problems.append(f"{galaxy.get('name')}: {problem}")
     return problems
@@ -202,7 +219,7 @@ def main():
     problems = find_problems(root)
     for problem in problems:
         print(problem)
-    print(f"Checked positions of {sum(1 for _ in root.iter('galaxy'))} galaxies: {len(problems)} problems found.")
+    print(f"Checked positions and sizes of {sum(1 for _ in root.iter('galaxy'))} galaxies: {len(problems)} problems found.")
     sys.exit(1 if problems else 0)
 
 
