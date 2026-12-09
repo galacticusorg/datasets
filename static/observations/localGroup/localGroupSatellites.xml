@@ -7781,14 +7781,14 @@
     <property name="starFormationRate" description="Star formation rate." units="Msolar/year" unitsInSI="6.3030775e+22"/>
     <property name="surfaceBrightnessCentralV" description="Central V surface brightness" units="magnitudes per square arcsecond"/>
     <property name="surfaceBrightnessEffectiveV" description="Mean surface brightness within the half-light radius." units="mags per square arcseond"/>
-    <property name="velocityAzimuthalMilkyWay" description="Azimuthal velocity relative to Milky Way center." units="km/s" unitsInSI="0.001"/>
+    <property name="velocityAzimuthalMilkyWay" description="Azimuthal velocity relative to Milky Way center." units="km/s" unitsInSI="1000"/>
     <property name="velocityDispersionNeutralHydrogen" description="Neutral hydrogen radial velocity dispersion" units="km/s" unitsInSI="1000"/>
     <property name="velocityDispersionStellar" description="Stellar radial velocity dispersion" units="km/s" unitsInSI="1000"/>
     <property name="velocityLocalGroup" description="Velocity relative to Local Group center." units="km/s" unitsInSI="1000"/>
     <property name="velocityM31" description="Velocity relative to M31 center." units="km/s" unitsInSI="1000"/>
     <property name="velocityMilkyWay" description="Velocity relative to Milky Way center." units="km/s" unitsInSI="1000"/>
     <property name="velocityRadialHeliocentric" description="Heliocentric radial velocity." units="km/s" unitsInSI="1000"/>
-    <property name="velocityRadialMilkyWay" description="Radial velocity relative to Milky Way center." units="km/s" unitsInSI="0.001"/>
-    <property name="velocityVerticalMilkyWay" description="Vertical velocity relative to Milky Way center." units="km/s" unitsInSI="0.001"/>
+    <property name="velocityRadialMilkyWay" description="Radial velocity relative to Milky Way center." units="km/s" unitsInSI="1000"/>
+    <property name="velocityVerticalMilkyWay" description="Vertical velocity relative to Milky Way center." units="km/s" unitsInSI="1000"/>
   </properties>
 </localGroup>
