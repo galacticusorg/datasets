@@ -17,8 +17,8 @@
   </imf>
   <massFunction>
     <columns>
-      <redshiftHigh>0.1</redshiftHigh>
-      <redshiftLow>0.0</redshiftLow>
+      <redshiftHigh>0.2</redshiftHigh>
+      <redshiftLow>0.01</redshiftLow>
       <number>
 	<description>Number of observed galaxies per bin</description>
 	<scaling>linear</scaling>
