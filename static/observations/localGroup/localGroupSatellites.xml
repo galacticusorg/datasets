@@ -517,6 +517,40 @@
       <distanceMilkyWay value="0.50891068E-01" uncertainty="0.27971789E-02"/>
       <distanceM31 value="0.82340196E+00" uncertainty="0.17547916E-01"/>
     </galaxy>
+    <galaxy name="Piscis Austrinus I">
+      <alias value="LSDR11 J2157-3242"/>
+      <discoverySurvey value="DESI Legacy Imaging Surveys" reference="Wechsler (2026; arXiv:2612.17300)" referenceURL="https://scixplorer.org/abs/arXiv:2612.17300"/>
+      <rightAscensionDecimal value="329.4910" comment="Position of the DR11 imaging peak." reference="Wechsler (2026; arXiv:2612.17300)" referenceURL="https://scixplorer.org/abs/arXiv:2612.17300"/>
+      <declinationDecimal value="-32.7085" comment="Position of the DR11 imaging peak." reference="Wechsler (2026; arXiv:2612.17300)" referenceURL="https://scixplorer.org/abs/arXiv:2612.17300"/>
+      <distanceHeliocentric value="81.0e-3" comment="Refitted on a 0.05 mag grid with single isochrones of 10-13.5 Gyr and Z = 0.0001-0.0002; depends on the assumed population. No uncertainty is given." reference="Wechsler (2026; arXiv:2612.17300)" referenceURL="https://scixplorer.org/abs/arXiv:2612.17300"/>
+      <radiusHalfLight value="54.0e-6" uncertaintyLow="11.0e-6" uncertaintyHigh="13.0e-6" comment="Azimuthally averaged, from an elliptical Plummer fit to DR11 stars at the refitted distance; no ellipticity or position angle is given." reference="Wechsler (2026; arXiv:2612.17300)" referenceURL="https://scixplorer.org/abs/arXiv:2612.17300"/>
+      <magnitudeAbsoluteV value="-3.1" comment="At the refitted distance; no uncertainty is given." reference="Wechsler (2026; arXiv:2612.17300)" referenceURL="https://scixplorer.org/abs/arXiv:2612.17300"/>
+      <comment value="Found in DESI Legacy Surveys DR11 imaging at sqrt(TS) = 8.5 (search distance 89 kpc; graded A by visual inspection), and passes a Gaia DR4 proper-motion test: 11 of the 18 selected sources in a 6.53 arcmin aperture share a proper motion, against a median of 3 in 300 comparison apertures. Three of the 11 have the colors and magnitudes of blue horizontal branch stars at 81 kpc. Median group motion (-0.03, -0.51) mas/yr, before removing Gaia-flagged extragalactic sources; no uncertainty is given. Passes in Gaia DR4 but not DR3. Comparable in luminosity and size to Reticulum III; the imaging is consistent with an old, metal-poor population. The name is proposed for the case that it is confirmed as a dwarf galaxy; no spectroscopy yet." reference="Wechsler (2026; arXiv:2612.17300)" referenceURL="https://scixplorer.org/abs/arXiv:2612.17300"/>
+      <classification value="galaxy candidate" reference="Wechsler (2026; arXiv:2612.17300)" referenceURL="https://scixplorer.org/abs/arXiv:2612.17300"/>
+      <referencePrimary reference="Wechsler (2026; arXiv:2612.17300)" referenceURL="https://scixplorer.org/abs/arXiv:2612.17300"/>
+      <declinationSexagesimal degrees="-32.000000000000" arcminutes="42.000000000000" arcseconds="30.600000000003"/>
+      <rightAscensionSexagesimal hours="21.000000000000" minutes="57.000000000000" seconds="57.839999999997"/>
+      <positionHeliocentricCartesian value="0.58719660E-01   -0.34600948E-01   -0.43769578E-01"/>
+      <distanceMilkyWay value="0.76361569E-01"/>
+      <distanceM31 value="0.77749264E+00"/>
+    </galaxy>
+    <galaxy name="Chamaeleon IV">
+      <alias value="LSDR11 J1206-8059"/>
+      <discoverySurvey value="DESI Legacy Imaging Surveys" reference="Wechsler (2026; arXiv:2612.17300)" referenceURL="https://scixplorer.org/abs/arXiv:2612.17300"/>
+      <rightAscensionDecimal value="181.6561" comment="Position of the DR11 imaging peak." reference="Wechsler (2026; arXiv:2612.17300)" referenceURL="https://scixplorer.org/abs/arXiv:2612.17300"/>
+      <declinationDecimal value="-80.9907" comment="Position of the DR11 imaging peak." reference="Wechsler (2026; arXiv:2612.17300)" referenceURL="https://scixplorer.org/abs/arXiv:2612.17300"/>
+      <distanceHeliocentric value="68.0e-3" comment="Refitted on a 0.05 mag grid with single isochrones of 10-13.5 Gyr and Z = 0.0001-0.0002; depends on the assumed population. No uncertainty is given." reference="Wechsler (2026; arXiv:2612.17300)" referenceURL="https://scixplorer.org/abs/arXiv:2612.17300"/>
+      <radiusHalfLight value="27.0e-6" uncertaintyLow="6.0e-6" uncertaintyHigh="8.0e-6" comment="Azimuthally averaged, from an elliptical Plummer fit to DR11 stars at the refitted distance; no ellipticity or position angle is given." reference="Wechsler (2026; arXiv:2612.17300)" referenceURL="https://scixplorer.org/abs/arXiv:2612.17300"/>
+      <magnitudeAbsoluteV value="-2.3" comment="At the refitted distance; no uncertainty is given." reference="Wechsler (2026; arXiv:2612.17300)" referenceURL="https://scixplorer.org/abs/arXiv:2612.17300"/>
+      <comment value="Found in DESI Legacy Surveys DR11 imaging at sqrt(TS) = 9.1 (search distance 71 kpc; graded A by visual inspection). Passes the Gaia DR4 proper-motion test only at the limit: its co-moving group of 8 sources in a 3 arcmin aperture is matched or exceeded in 2 of 300 comparison apertures, and it fails at 3.5 arcmin. Only two of the group, both blue horizontal branch candidates, are high-weight imaging members, so the Gaia group and the imaging peak are largely different sources. Median group motion (-0.05, -0.07) mas/yr (no uncertainty given), also consistent with a distant background population; requiring a combined Gaia stellar probability of at least 0.5 leaves a group of seven, which fails. The field is at b = -18 deg near the Chamaeleon clouds, with E(B-V) = 0.30, though the source counts argue against a foreground dust window. Described as a marginal dwarf-galaxy candidate; the name (numbered to avoid confusion with the Chamaeleon I-III molecular clouds) is proposed for the case that spectroscopy confirms it." reference="Wechsler (2026; arXiv:2612.17300)" referenceURL="https://scixplorer.org/abs/arXiv:2612.17300"/>
+      <classification value="ambiguous" reference="Wechsler (2026; arXiv:2612.17300)" referenceURL="https://scixplorer.org/abs/arXiv:2612.17300"/>
+      <referencePrimary reference="Wechsler (2026; arXiv:2612.17300)" referenceURL="https://scixplorer.org/abs/arXiv:2612.17300"/>
+      <declinationSexagesimal degrees="-80.000000000000" arcminutes="59.000000000000" arcseconds="26.520000000014"/>
+      <rightAscensionSexagesimal hours="12.000000000000" minutes="6.000000000000" seconds="37.464000000002"/>
+      <positionHeliocentricCartesian value="-0.10643997E-01   -0.30774404E-03   -0.67161080E-01"/>
+      <distanceMilkyWay value="0.64336182E-01"/>
+      <distanceM31 value="0.83633962E+00"/>
+    </galaxy>
     <galaxy name="Aquarius IV">
       <alias value="Aqu IV"/>
       <alias value="Rubin J2201-0234"/>
