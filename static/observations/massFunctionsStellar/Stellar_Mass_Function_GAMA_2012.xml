@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <dataSets>
   <description>The stellar mass function of galaxies at z~0 from the GAMA survey as reported by Baldry et al. (2012)</description>
-  <url>http://adsabs.harvard.edu/abs/2013ApJ...767...50M</url>
+  <url>http://adsabs.harvard.edu/abs/2012MNRAS.421..621B</url>
   <label>Baldry et al. (2012)</label>
   <source>Data taken from: http://www.astro.ljmu.ac.uk/~ikb/research/gama-gsmf-paper.html</source>
   <cosmology>
@@ -17,8 +17,8 @@
   </imf>
   <massFunction>
     <columns>
-      <redshiftHigh>0.1</redshiftHigh>
-      <redshiftLow>0.0</redshiftLow>
+      <redshiftHigh>0.06</redshiftHigh>
+      <redshiftLow>0.002</redshiftLow>
       <completenessError>0.02</completenessError>
       <number>
 	<description>Number of observed galaxies per bin</description>
