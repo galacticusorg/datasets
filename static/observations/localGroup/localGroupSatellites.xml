@@ -217,7 +217,7 @@
       <distanceModulus value="20.04" uncertainty="0.15" comment="Isochrone fit to deep Gemini/GMOS-N photometry. Cerny et al. (2026) quote this value with an uncertainty of 0.10." reference="Cerny, Martinez-Vazquez, Drlica-Wagner et al.; 2023; ApJ; 953; 1" referenceURL="https://scixplorer.org/abs/2023ApJ...953....1C"/>
       <distanceHeliocentric value="0.102" uncertainty="0.007" comment="Smith et al. (2023) find about 100 kpc, and 97.4 +/- 2.8 kpc from two candidate blue horizontal branch stars." reference="Cerny, Martinez-Vazquez, Drlica-Wagner et al.; 2023; ApJ; 953; 1" referenceURL="https://scixplorer.org/abs/2023ApJ...953....1C"/>
       <radiusHalfLightAngular value="0.76" uncertaintyLow="0.07" uncertaintyHigh="0.08" comment="Half-light radius along the major axis; azimuthally averaged, 0.67 (+0.07/-0.06) arcmin. Smith et al. (2023), from shallower UNIONS data, find 0.93 (+0.26/-0.19) arcmin." reference="Cerny, Martinez-Vazquez, Drlica-Wagner et al.; 2023; ApJ; 953; 1" referenceURL="https://scixplorer.org/abs/2023ApJ...953....1C"/>
-      <radiusHalfLight value="23.0e-6" uncertainty="3.0e-6" comment="Half-light radius along the major axis; azimuthally averaged, 20 +/- 2 pc. Smith et al. (2023) find 26.9 (+7.5/-5.4) pc." reference="Cerny, Martinez-Vazquez, Drlica-Wagner et al.; 2023; ApJ; 953; 1" referenceURL="https://scixplorer.org/abs/2023ApJ...953....1C"/>
+      <radiusHalfLight value="20.0e-6" uncertainty="2.0e-6" comment="Azimuthally averaged; the half-light radius along the major axis is 23 +/- 3 pc. Smith et al. (2023) find 26.9 (+7.5/-5.4) pc." reference="Cerny, Martinez-Vazquez, Drlica-Wagner et al.; 2023; ApJ; 953; 1" referenceURL="https://scixplorer.org/abs/2023ApJ...953....1C"/>
       <ellipticityProjected value="0.2" uncertainty="0.1" comment="Smith et al. (2023) find 0.35 (+0.17/-0.21)." reference="Cerny, Martinez-Vazquez, Drlica-Wagner et al.; 2023; ApJ; 953; 1" referenceURL="https://scixplorer.org/abs/2023ApJ...953....1C"/>
       <positionAngle value="18.0" uncertaintyLow="15.0" uncertaintyHigh="13.0" comment="Smith et al. (2023) find 30 (+24/-25) degrees." reference="Cerny, Martinez-Vazquez, Drlica-Wagner et al.; 2023; ApJ; 953; 1" referenceURL="https://scixplorer.org/abs/2023ApJ...953....1C"/>
       <magnitudeAbsoluteV value="-3.2" uncertainty="0.3" comment="The uncertainty does not include that of the distance. Smith et al. (2023), from shallower UNIONS data, find -4.5 +/- 0.4; the later papers of both groups (Cerny et al. 2026; Smith et al. 2026) adopt -3.2." reference="Cerny, Martinez-Vazquez, Drlica-Wagner et al.; 2023; ApJ; 953; 1" referenceURL="https://scixplorer.org/abs/2023ApJ...953....1C"/>
@@ -519,15 +519,15 @@
     </galaxy>
     <galaxy name="Piscis Austrinus I">
       <alias value="LSDR11 J2157-3242"/>
-      <discoverySurvey value="DESI Legacy Imaging Surveys" reference="Wechsler (2026; arXiv:2612.17300)" referenceURL="https://scixplorer.org/abs/arXiv:2612.17300"/>
-      <rightAscensionDecimal value="329.4910" comment="Position of the DR11 imaging peak." reference="Wechsler (2026; arXiv:2612.17300)" referenceURL="https://scixplorer.org/abs/arXiv:2612.17300"/>
-      <declinationDecimal value="-32.7085" comment="Position of the DR11 imaging peak." reference="Wechsler (2026; arXiv:2612.17300)" referenceURL="https://scixplorer.org/abs/arXiv:2612.17300"/>
-      <distanceHeliocentric value="81.0e-3" comment="Refitted on a 0.05 mag grid with single isochrones of 10-13.5 Gyr and Z = 0.0001-0.0002; depends on the assumed population. No uncertainty is given." reference="Wechsler (2026; arXiv:2612.17300)" referenceURL="https://scixplorer.org/abs/arXiv:2612.17300"/>
-      <radiusHalfLight value="54.0e-6" uncertaintyLow="11.0e-6" uncertaintyHigh="13.0e-6" comment="Azimuthally averaged, from an elliptical Plummer fit to DR11 stars at the refitted distance; no ellipticity or position angle is given." reference="Wechsler (2026; arXiv:2612.17300)" referenceURL="https://scixplorer.org/abs/arXiv:2612.17300"/>
-      <magnitudeAbsoluteV value="-3.1" comment="At the refitted distance; no uncertainty is given." reference="Wechsler (2026; arXiv:2612.17300)" referenceURL="https://scixplorer.org/abs/arXiv:2612.17300"/>
-      <comment value="Found in DESI Legacy Surveys DR11 imaging at sqrt(TS) = 8.5 (search distance 89 kpc; graded A by visual inspection), and passes a Gaia DR4 proper-motion test: 11 of the 18 selected sources in a 6.53 arcmin aperture share a proper motion, against a median of 3 in 300 comparison apertures. Three of the 11 have the colors and magnitudes of blue horizontal branch stars at 81 kpc. Median group motion (-0.03, -0.51) mas/yr, before removing Gaia-flagged extragalactic sources; no uncertainty is given. Passes in Gaia DR4 but not DR3. Comparable in luminosity and size to Reticulum III; the imaging is consistent with an old, metal-poor population. The name is proposed for the case that it is confirmed as a dwarf galaxy; no spectroscopy yet." reference="Wechsler (2026; arXiv:2612.17300)" referenceURL="https://scixplorer.org/abs/arXiv:2612.17300"/>
-      <classification value="galaxy candidate" reference="Wechsler (2026; arXiv:2612.17300)" referenceURL="https://scixplorer.org/abs/arXiv:2612.17300"/>
-      <referencePrimary reference="Wechsler (2026; arXiv:2612.17300)" referenceURL="https://scixplorer.org/abs/arXiv:2612.17300"/>
+      <discoverySurvey value="DESI Legacy Imaging Surveys" reference="Wechsler; 2026; arXiv; arXiv:2612.17300" referenceURL="https://scixplorer.org/abs/2026arXiv261217300W"/>
+      <rightAscensionDecimal value="329.4910" comment="Position of the DR11 imaging peak." reference="Wechsler; 2026; arXiv; arXiv:2612.17300" referenceURL="https://scixplorer.org/abs/2026arXiv261217300W"/>
+      <declinationDecimal value="-32.7085" comment="Position of the DR11 imaging peak." reference="Wechsler; 2026; arXiv; arXiv:2612.17300" referenceURL="https://scixplorer.org/abs/2026arXiv261217300W"/>
+      <distanceHeliocentric value="81.0e-3" comment="Refitted on a 0.05 mag grid with single isochrones of 10-13.5 Gyr and Z = 0.0001-0.0002; depends on the assumed population. No uncertainty is given." reference="Wechsler; 2026; arXiv; arXiv:2612.17300" referenceURL="https://scixplorer.org/abs/2026arXiv261217300W"/>
+      <radiusHalfLight value="54.0e-6" uncertaintyLow="11.0e-6" uncertaintyHigh="13.0e-6" comment="Azimuthally averaged, from an elliptical Plummer fit to DR11 stars at the refitted distance; no ellipticity or position angle is given." reference="Wechsler; 2026; arXiv; arXiv:2612.17300" referenceURL="https://scixplorer.org/abs/2026arXiv261217300W"/>
+      <magnitudeAbsoluteV value="-3.1" comment="At the refitted distance; no uncertainty is given." reference="Wechsler; 2026; arXiv; arXiv:2612.17300" referenceURL="https://scixplorer.org/abs/2026arXiv261217300W"/>
+      <comment value="Found in DESI Legacy Surveys DR11 imaging at sqrt(TS) = 8.5 (search distance 89 kpc; graded A by visual inspection), and passes a Gaia DR4 proper-motion test: 11 of the 18 selected sources in a 6.53 arcmin aperture share a proper motion, against a median of 3 in 300 comparison apertures. Three of the 11 have the colors and magnitudes of blue horizontal branch stars at 81 kpc. Median group motion (-0.03, -0.51) mas/yr, before removing Gaia-flagged extragalactic sources; no uncertainty is given. Passes in Gaia DR4 but not DR3. Comparable in luminosity and size to Reticulum III; the imaging is consistent with an old, metal-poor population. The name is proposed for the case that it is confirmed as a dwarf galaxy; no spectroscopy yet." reference="Wechsler; 2026; arXiv; arXiv:2612.17300" referenceURL="https://scixplorer.org/abs/2026arXiv261217300W"/>
+      <classification value="galaxy candidate" reference="Wechsler; 2026; arXiv; arXiv:2612.17300" referenceURL="https://scixplorer.org/abs/2026arXiv261217300W"/>
+      <referencePrimary reference="Wechsler; 2026; arXiv; arXiv:2612.17300" referenceURL="https://scixplorer.org/abs/2026arXiv261217300W"/>
       <declinationSexagesimal degrees="-32.000000000000" arcminutes="42.000000000000" arcseconds="30.600000000003"/>
       <rightAscensionSexagesimal hours="21.000000000000" minutes="57.000000000000" seconds="57.839999999997"/>
       <positionHeliocentricCartesian value="0.58719660E-01   -0.34600948E-01   -0.43769578E-01"/>
@@ -536,15 +536,15 @@
     </galaxy>
     <galaxy name="Chamaeleon IV">
       <alias value="LSDR11 J1206-8059"/>
-      <discoverySurvey value="DESI Legacy Imaging Surveys" reference="Wechsler (2026; arXiv:2612.17300)" referenceURL="https://scixplorer.org/abs/arXiv:2612.17300"/>
-      <rightAscensionDecimal value="181.6561" comment="Position of the DR11 imaging peak." reference="Wechsler (2026; arXiv:2612.17300)" referenceURL="https://scixplorer.org/abs/arXiv:2612.17300"/>
-      <declinationDecimal value="-80.9907" comment="Position of the DR11 imaging peak." reference="Wechsler (2026; arXiv:2612.17300)" referenceURL="https://scixplorer.org/abs/arXiv:2612.17300"/>
-      <distanceHeliocentric value="68.0e-3" comment="Refitted on a 0.05 mag grid with single isochrones of 10-13.5 Gyr and Z = 0.0001-0.0002; depends on the assumed population. No uncertainty is given." reference="Wechsler (2026; arXiv:2612.17300)" referenceURL="https://scixplorer.org/abs/arXiv:2612.17300"/>
-      <radiusHalfLight value="27.0e-6" uncertaintyLow="6.0e-6" uncertaintyHigh="8.0e-6" comment="Azimuthally averaged, from an elliptical Plummer fit to DR11 stars at the refitted distance; no ellipticity or position angle is given." reference="Wechsler (2026; arXiv:2612.17300)" referenceURL="https://scixplorer.org/abs/arXiv:2612.17300"/>
-      <magnitudeAbsoluteV value="-2.3" comment="At the refitted distance; no uncertainty is given." reference="Wechsler (2026; arXiv:2612.17300)" referenceURL="https://scixplorer.org/abs/arXiv:2612.17300"/>
-      <comment value="Found in DESI Legacy Surveys DR11 imaging at sqrt(TS) = 9.1 (search distance 71 kpc; graded A by visual inspection). Passes the Gaia DR4 proper-motion test only at the limit: its co-moving group of 8 sources in a 3 arcmin aperture is matched or exceeded in 2 of 300 comparison apertures, and it fails at 3.5 arcmin. Only two of the group, both blue horizontal branch candidates, are high-weight imaging members, so the Gaia group and the imaging peak are largely different sources. Median group motion (-0.05, -0.07) mas/yr (no uncertainty given), also consistent with a distant background population; requiring a combined Gaia stellar probability of at least 0.5 leaves a group of seven, which fails. The field is at b = -18 deg near the Chamaeleon clouds, with E(B-V) = 0.30, though the source counts argue against a foreground dust window. Described as a marginal dwarf-galaxy candidate; the name (numbered to avoid confusion with the Chamaeleon I-III molecular clouds) is proposed for the case that spectroscopy confirms it." reference="Wechsler (2026; arXiv:2612.17300)" referenceURL="https://scixplorer.org/abs/arXiv:2612.17300"/>
-      <classification value="ambiguous" reference="Wechsler (2026; arXiv:2612.17300)" referenceURL="https://scixplorer.org/abs/arXiv:2612.17300"/>
-      <referencePrimary reference="Wechsler (2026; arXiv:2612.17300)" referenceURL="https://scixplorer.org/abs/arXiv:2612.17300"/>
+      <discoverySurvey value="DESI Legacy Imaging Surveys" reference="Wechsler; 2026; arXiv; arXiv:2612.17300" referenceURL="https://scixplorer.org/abs/2026arXiv261217300W"/>
+      <rightAscensionDecimal value="181.6561" comment="Position of the DR11 imaging peak." reference="Wechsler; 2026; arXiv; arXiv:2612.17300" referenceURL="https://scixplorer.org/abs/2026arXiv261217300W"/>
+      <declinationDecimal value="-80.9907" comment="Position of the DR11 imaging peak." reference="Wechsler; 2026; arXiv; arXiv:2612.17300" referenceURL="https://scixplorer.org/abs/2026arXiv261217300W"/>
+      <distanceHeliocentric value="68.0e-3" comment="Refitted on a 0.05 mag grid with single isochrones of 10-13.5 Gyr and Z = 0.0001-0.0002; depends on the assumed population. No uncertainty is given." reference="Wechsler; 2026; arXiv; arXiv:2612.17300" referenceURL="https://scixplorer.org/abs/2026arXiv261217300W"/>
+      <radiusHalfLight value="27.0e-6" uncertaintyLow="6.0e-6" uncertaintyHigh="8.0e-6" comment="Azimuthally averaged, from an elliptical Plummer fit to DR11 stars at the refitted distance; no ellipticity or position angle is given." reference="Wechsler; 2026; arXiv; arXiv:2612.17300" referenceURL="https://scixplorer.org/abs/2026arXiv261217300W"/>
+      <magnitudeAbsoluteV value="-2.3" comment="At the refitted distance; no uncertainty is given." reference="Wechsler; 2026; arXiv; arXiv:2612.17300" referenceURL="https://scixplorer.org/abs/2026arXiv261217300W"/>
+      <comment value="Found in DESI Legacy Surveys DR11 imaging at sqrt(TS) = 9.1 (search distance 71 kpc; graded A by visual inspection). Passes the Gaia DR4 proper-motion test only at the limit: its co-moving group of 8 sources in a 3 arcmin aperture is matched or exceeded in 2 of 300 comparison apertures, and it fails at 3.5 arcmin. Only two of the group, both blue horizontal branch candidates, are high-weight imaging members, so the Gaia group and the imaging peak are largely different sources. Median group motion (-0.05, -0.07) mas/yr (no uncertainty given), also consistent with a distant background population; requiring a combined Gaia stellar probability of at least 0.5 leaves a group of seven, which fails. The field is at b = -18 deg near the Chamaeleon clouds, with E(B-V) = 0.30, though the source counts argue against a foreground dust window. Described as a marginal dwarf-galaxy candidate; the name (numbered to avoid confusion with the Chamaeleon I-III molecular clouds) is proposed for the case that spectroscopy confirms it." reference="Wechsler; 2026; arXiv; arXiv:2612.17300" referenceURL="https://scixplorer.org/abs/2026arXiv261217300W"/>
+      <classification value="ambiguous" reference="Wechsler; 2026; arXiv; arXiv:2612.17300" referenceURL="https://scixplorer.org/abs/2026arXiv261217300W"/>
+      <referencePrimary reference="Wechsler; 2026; arXiv; arXiv:2612.17300" referenceURL="https://scixplorer.org/abs/2026arXiv261217300W"/>
       <declinationSexagesimal degrees="-80.000000000000" arcminutes="59.000000000000" arcseconds="26.520000000014"/>
       <rightAscensionSexagesimal hours="12.000000000000" minutes="6.000000000000" seconds="37.464000000002"/>
       <positionHeliocentricCartesian value="-0.10643997E-01   -0.30774404E-03   -0.67161080E-01"/>
@@ -636,7 +636,7 @@
       <distanceModulus value="20.8" uncertainty="0.2" reference="Gatto, Bellazzini, Tortora et al.; 2024; AA; 681; L13" referenceURL="https://scixplorer.org/abs/2024A%26A...681L..13G"/>
       <distanceHeliocentric value="145.0e-3" uncertaintyLow="13.0e-3" uncertaintyHigh="14.0e-3" reference="Gatto, Bellazzini, Tortora et al.; 2024; AA; 681; L13" referenceURL="https://scixplorer.org/abs/2024A%26A...681L..13G"/>
       <radiusHalfLightAngular value="4.6" uncertaintyLow="0.8" uncertaintyHigh="0.9" reference="Gatto, Bellazzini, Tortora et al.; 2024; AA; 681; L13" referenceURL="https://scixplorer.org/abs/2024A%26A...681L..13G"/>
-      <radiusHalfLight value="194.0e-6" uncertaintyLow="45.0e-6" uncertaintyHigh="61.0e-6" reference="Gatto, Bellazzini, Tortora et al.; 2024; AA; 681; L13" referenceURL="https://scixplorer.org/abs/2024A%26A...681L..13G"/>
+      <radiusHalfLight value="1.43e-04" uncertaintyLow="3.31e-05" uncertaintyHigh="4.48e-05" comment="Circularized (azimuthally averaged): the half-light radius along the major axis, 194.0e-6 Mpc, times sqrt(1-e), with ellipticity e = 0.46 from the same fit (Gatto et al. 2024)." reference="Gatto, Bellazzini, Tortora et al.; 2024; AA; 681; L13" referenceURL="https://scixplorer.org/abs/2024A%26A...681L..13G"/>
       <ellipticityProjected value="0.46" uncertaintyLow="0.15" uncertaintyHigh="0.11" reference="Gatto, Bellazzini, Tortora et al.; 2024; AA; 681; L13" referenceURL="https://scixplorer.org/abs/2024A%26A...681L..13G"/>
       <positionAngle value="111.0" uncertaintyLow="9.0" uncertaintyHigh="11.0" reference="Gatto, Bellazzini, Tortora et al.; 2024; AA; 681; L13" referenceURL="https://scixplorer.org/abs/2024A%26A...681L..13G"/>
       <massStellar value="4910.0" uncertaintyLow="1280.0" uncertaintyHigh="1440.0" technique="synthetic photometry" reference="Gatto, Bellazzini, Tortora et al.; 2024; AA; 681; L13" referenceURL="https://scixplorer.org/abs/2024A%26A...681L..13G"/>
@@ -658,7 +658,7 @@
       <distanceModulus value="20.90" uncertaintyLow="0.11" uncertaintyHigh="0.10" uncertaintySystematic="0.1" reference="Pai, Drlica-Wagner, Ferguson et al.; 2026; OJAp; 9; 72595" referenceURL="https://scixplorer.org/abs/2026OJAp....972595P"/>
       <distanceHeliocentric value="151.0e-3" uncertaintyLow="8.0e-3" uncertaintyHigh="8.0e-3" reference="Pai, Drlica-Wagner, Ferguson et al.; 2026; OJAp; 9; 72595" referenceURL="https://scixplorer.org/abs/2026OJAp....972595P"/>
       <radiusHalfLightAngular value="1.22" uncertaintyLow="0.19" uncertaintyHigh="0.23" reference="Pai, Drlica-Wagner, Ferguson et al.; 2026; OJAp; 9; 72595" referenceURL="https://scixplorer.org/abs/2026OJAp....972595P"/>
-      <radiusHalfLight value="53.0e-6" uncertaintyLow="8.0e-6" uncertaintyHigh="10.0e-6" reference="Pai, Drlica-Wagner, Ferguson et al.; 2026; OJAp; 9; 72595" referenceURL="https://scixplorer.org/abs/2026OJAp....972595P"/>
+      <radiusHalfLight value="53.0e-6" uncertaintyLow="8.0e-6" uncertaintyHigh="10.0e-6" comment="Azimuthally averaged." reference="Pai, Drlica-Wagner, Ferguson et al.; 2026; OJAp; 9; 72595" referenceURL="https://scixplorer.org/abs/2026OJAp....972595P"/>
       <ellipticityProjected value="0.48" uncertaintyLow="0.13" uncertaintyHigh="0.11" reference="Pai, Drlica-Wagner, Ferguson et al.; 2026; OJAp; 9; 72595" referenceURL="https://scixplorer.org/abs/2026OJAp....972595P"/>
       <positionAngle value="-68.0" uncertaintyLow="10.0" uncertaintyHigh="12.0" reference="Pai, Drlica-Wagner, Ferguson et al.; 2026; OJAp; 9; 72595" referenceURL="https://scixplorer.org/abs/2026OJAp....972595P"/>
       <magnitudeAbsoluteV value="-2.72" uncertaintyLow="0.70" uncertaintyHigh="0.49" reference="Pai, Drlica-Wagner, Ferguson et al.; 2026; OJAp; 9; 72595" referenceURL="https://scixplorer.org/abs/2026OJAp....972595P"/>
@@ -713,7 +713,7 @@
       <massNeutralHydrogen reference="Putman, Zheng, Price-Whelan et al.; 2021; ApJ; 913; 53" referenceURL="https://scixplorer.org/abs/2021ApJ...913...53P">
         <limit value="3.0000e+03" confidenceLevel="99.999971%" type="upper"/>
       </massNeutralHydrogen>
-      <radiusHalfLight value="1.07e-03" uncertaintyLow="8.60e-05" uncertaintyHigh="8.60e-05" reference="Torrealba, Koposov, Belokurov et al.; 2016; MNRAS; 459; 2370" referenceURL="https://scixplorer.org/abs/2016MNRAS.459.2370T"/>
+      <radiusHalfLight value="1.07e-03" uncertaintyLow="8.60e-05" uncertaintyHigh="8.60e-05" comment="Half-light radius along the major axis; the ellipticity is consistent with zero (e less than 0.1), so this is close to the azimuthally averaged radius." reference="Torrealba, Koposov, Belokurov et al.; 2016; MNRAS; 459; 2370" referenceURL="https://scixplorer.org/abs/2016MNRAS.459.2370T"/>
       <ellipticityProjected>
         <limit value="0.1" confidenceLevel="84%" type="upper"/>
       </ellipticityProjected>
@@ -766,7 +766,7 @@
       <massNeutralHydrogen reference="Putman, Zheng, Price-Whelan et al.; 2021; ApJ; 913; 53" referenceURL="https://scixplorer.org/abs/2021ApJ...913...53P">
         <limit value="3.9800e+02" confidenceLevel="99.999971%" type="upper"/>
       </massNeutralHydrogen>
-      <radiusHalfLight value="94.0e-06" uncertainty="9.0e-06" reference="Simon, Li, Erkal et al.; 2020; ApJ; 892; 137" referenceURL="https://scixplorer.org/abs/2020ApJ...892..137S"/>
+      <radiusHalfLight value="94.0e-06" uncertainty="9.0e-06" comment="Half-light radius along the major axis; the ellipticity is consistent with zero (e less than 0.21), so this is close to the azimuthally averaged radius." reference="Simon, Li, Erkal et al.; 2020; ApJ; 892; 137" referenceURL="https://scixplorer.org/abs/2020ApJ...892..137S"/>
       <ellipticityProjected reference="Simon, Li, Erkal et al.; 2020; ApJ; 892; 137" referenceURL="https://scixplorer.org/abs/2020ApJ...892..137S">
         <limit value="0.21" confidenceLevel="95.5%" type="upper"/>
       </ellipticityProjected>
@@ -833,7 +833,7 @@
       <massNeutralHydrogen reference="Putman, Zheng, Price-Whelan et al.; 2021; ApJ; 913; 53" referenceURL="https://scixplorer.org/abs/2021ApJ...913...53P">
         <limit value="9.0000e+01" confidenceLevel="99.999971%" type="upper"/>
       </massNeutralHydrogen>
-      <radiusHalfLight value="3.70e-05" uncertaintyLow="9.00e-06" uncertaintyHigh="9.00e-06" reference="Mutlu-Pakdil, Sand, Carlin et al.; 2018; ApJ; 863; 25" referenceURL="https://scixplorer.org/abs/2018ApJ...863...25M"/>
+      <radiusHalfLight value="3.31e-05" uncertaintyLow="8.05e-06" uncertaintyHigh="8.05e-06" comment="Circularized (azimuthally averaged): the half-light radius along the major axis, 3.70e-05 Mpc, times sqrt(1-e), with ellipticity e = 0.2 from the same fit (Mutlu-Pakdil et al. 2018)." reference="Mutlu-Pakdil, Sand, Carlin et al.; 2018; ApJ; 863; 25" referenceURL="https://scixplorer.org/abs/2018ApJ...863...25M"/>
       <radiusHalfLightAngular value="6.0" uncertaintyLow="0.6" uncertaintyHigh="0.8"/>
       <ageStellar value="10.9"/>
       <latitudeGalactic value="-56.19"/>
@@ -895,7 +895,7 @@
       <massNeutralHydrogen reference="Putman, Zheng, Price-Whelan et al.; 2021; ApJ; 913; 53" referenceURL="https://scixplorer.org/abs/2021ApJ...913...53P">
         <limit value="5.2000e+03" confidenceLevel="99.999971%" type="upper"/>
       </massNeutralHydrogen>
-      <radiusHalfLight value="0.000103" uncertainty="2.5e-05"/>
+      <radiusHalfLight value="0.000103" uncertainty="2.5e-05" comment="Azimuthally averaged."/>
       <ellipticityProjected>
         <limit value="0.2" confidenceLevel="84%" type="upper"/>
       </ellipticityProjected>
@@ -947,7 +947,7 @@
       <massNeutralHydrogen reference="Putman, Zheng, Price-Whelan et al.; 2021; ApJ; 913; 53" referenceURL="https://scixplorer.org/abs/2021ApJ...913...53P">
         <limit value="2.3800e+02" confidenceLevel="99.999971%" type="upper"/>
       </massNeutralHydrogen>
-      <radiusHalfLight value="127.0e-6" uncertaintyLow="16.0e-6" uncertaintyHigh="22.0e-6" reference="Simon, Li, Erkal et al.; 2020; ApJ; 892; 137" referenceURL="https://scixplorer.org/abs/2020ApJ...892..137S"/>
+      <radiusHalfLight value="9.92e-05" uncertaintyLow="1.25e-05" uncertaintyHigh="1.72e-05" comment="Circularized (azimuthally averaged): the half-light radius along the major axis, 127.0e-6 Mpc, times sqrt(1-e), with ellipticity e = 0.39 from the same fit (Simon et al. 2020)." reference="Simon, Li, Erkal et al.; 2020; ApJ; 892; 137" referenceURL="https://scixplorer.org/abs/2020ApJ...892..137S"/>
       <ellipticityProjected value="0.39" uncertaintyLow="0.10" uncertaintyHigh="0.07" reference="Simon, Li, Erkal et al.; 2020; ApJ; 892; 137" referenceURL="https://scixplorer.org/abs/2020ApJ...892..137S"/>
       <magnitudeAbsoluteV value="-3.0" uncertaintyLow="0.4" uncertaintyHigh="0.3" reference="Simon, Li, Erkal et al.; 2020; ApJ; 892; 137" referenceURL="https://scixplorer.org/abs/2020ApJ...892..137S"/>
       <radiusHalfLightAngular value="9.3" uncertaintyLow="0.9" uncertaintyHigh="1.4" reference="Simon, Li, Erkal et al.; 2020; ApJ; 892; 137" referenceURL="https://scixplorer.org/abs/2020ApJ...892..137S"/>
@@ -996,7 +996,7 @@
       <massNeutralHydrogen reference="Putman, Zheng, Price-Whelan et al.; 2021; ApJ; 913; 53" referenceURL="https://scixplorer.org/abs/2021ApJ...913...53P">
         <limit value="1.0000e+03" confidenceLevel="99.999971%" type="upper"/>
       </massNeutralHydrogen>
-      <radiusHalfLight value="6.4e-05" uncertainty="2.4e-05"/>
+      <radiusHalfLight value="6.4e-05" uncertainty="2.4e-05" comment="Azimuthally averaged."/>
       <ellipticityProjected>
         <limit value="0.4" confidenceLevel="84%" type="upper"/>
       </ellipticityProjected>
@@ -1151,7 +1151,7 @@
       <distanceHeliocentric value="79.4e-3" reference="Luque, Queiroz, Santiago et al.; 2016; MNRAS; 458; 603" referenceURL="https://scixplorer.org/abs/2016MNRAS.458..603L"/>
       <massStellar value="1047.1" uncertaintyLow="482.2" uncertaintyHigh="480.5" technique="M/L = 1 Msun/Lsun"/>
       <radiusHalfLightAngular value="1.43" uncertaintyLow="0.17" uncertaintyHigh="0.17" reference="Richstein, Kallivayalil, Simon et al.; 2024; ApJ; 967; 72" referenceURL="https://scixplorer.org/abs/2024ApJ...967...72R"/>
-      <radiusHalfLight value="3.24e-05" uncertaintyLow="5.09e-06" uncertaintyHigh="4.83e-06" reference="Richstein, Kallivayalil, Simon et al.; 2024; ApJ; 967; 72" referenceURL="https://scixplorer.org/abs/2024ApJ...967...72R"/>
+      <radiusHalfLight value="3.24e-05" uncertaintyLow="5.09e-06" uncertaintyHigh="4.83e-06" comment="Azimuthally averaged." reference="Richstein, Kallivayalil, Simon et al.; 2024; ApJ; 967; 72" referenceURL="https://scixplorer.org/abs/2024ApJ...967...72R"/>
       <magnitudeAbsoluteV value="-2.07" uncertaintyLow="0.24" uncertaintyHigh="0.22" reference="Richstein, Kallivayalil, Simon et al.; 2024; ApJ; 967; 72" referenceURL="https://scixplorer.org/abs/2024ApJ...967...72R"/>
       <massNeutralHydrogen reference="Putman, Zheng, Price-Whelan et al.; 2021; ApJ; 913; 53" referenceURL="https://scixplorer.org/abs/2021ApJ...913...53P">
         <limit value="7.7500e+02" confidenceLevel="99.999971%" type="upper"/>
@@ -1196,7 +1196,7 @@
         <limit value="3.1000e+03" confidenceLevel="99.999971%" type="upper"/>
       </massNeutralHydrogen>
       <massDynamicalHalfLightRadius value="1400000" uncertaintyLow="1100000" uncertaintyHigh="3000000" reference="Kim, Jerjen, Geha et al.; 2016; ApJ; 833; 16" referenceURL="https://scixplorer.org/abs/2016ApJ...833...16K"/>
-      <radiusHalfLight value="5.3e-05" uncertainty="1.4e-05" reference="Kim, Jerjen, Geha et al.; 2016; ApJ; 833; 16" referenceURL="https://scixplorer.org/abs/2016ApJ...833...16K"/>
+      <radiusHalfLight value="5.3e-05" uncertainty="1.4e-05" comment="The source does not state whether this is the half-light radius along the major axis or azimuthally averaged." reference="Kim, Jerjen, Geha et al.; 2016; ApJ; 833; 16" referenceURL="https://scixplorer.org/abs/2016ApJ...833...16K"/>
       <ellipticityProjected value="0.38" uncertaintyLow="0.38" uncertaintyHigh="0.22" reference="Kim, Jerjen, Geha et al.; 2016; ApJ; 833; 16" referenceURL="https://scixplorer.org/abs/2016ApJ...833...16K"/>
       <magnitudeAbsoluteV value="-3.4" uncertainty="0.4" reference="Kim, Jerjen, Geha et al.; 2016; ApJ; 833; 16" referenceURL="https://scixplorer.org/abs/2016ApJ...833...16K"/>
       <latitudeGalactic value="-41.8293" reference="Kim, Jerjen, Geha et al.; 2016; ApJ; 833; 16" referenceURL="https://scixplorer.org/abs/2016ApJ...833...16K"/>
@@ -1220,7 +1220,7 @@
       <discoverySurvey value="DECam Local Volume Exploration Survey"/>
       <rightAscensionDecimal value="328.539" uncertaintyLow="0.004" uncertaintyHigh="0.003" reference="Cerny, Simon, Li et al.; 2023; ApJ; 942; 111" referenceURL="https://scixplorer.org/abs/2023ApJ...942..111C"/>
       <declinationDecimal value="26.620" uncertaintyLow="0.003" uncertaintyHigh="0.003" reference="Cerny, Simon, Li et al.; 2023; ApJ; 942; 111" referenceURL="https://scixplorer.org/abs/2023ApJ...942..111C"/>
-      <radiusHalfLight value="41.0e-6" uncertaintyLow="6.0e-6" uncertaintyHigh="8.0e-6" reference="Cerny, Simon, Li et al.; 2023; ApJ; 942; 111" referenceURL="https://scixplorer.org/abs/2023ApJ...942..111C"/>
+      <radiusHalfLight value="41.0e-6" uncertaintyLow="6.0e-6" uncertaintyHigh="8.0e-6" comment="Azimuthally averaged." reference="Cerny, Simon, Li et al.; 2023; ApJ; 942; 111" referenceURL="https://scixplorer.org/abs/2023ApJ...942..111C"/>
       <radiusHalfLightAngular value="1.55" uncertaintyLow="0.24" uncertaintyHigh="0.29" reference="Cerny, Simon, Li et al.; 2023; ApJ; 942; 111" referenceURL="https://scixplorer.org/abs/2023ApJ...942..111C"/>
       <ellipticityProjected reference="Cerny, Simon, Li et al.; 2023; ApJ; 942; 111" referenceURL="https://scixplorer.org/abs/2023ApJ...942..111C">
         <limit value="0.41" confidenceLevel="95.0%" type="upper"/>
@@ -1325,7 +1325,7 @@
       <massStellar value="7516.2" uncertaintyLow="2170.6" uncertaintyHigh="3051.9" reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M" technique="M/L = 1 Msun/Lsun"/>
       <distanceHeliocentric value="0.151" uncertaintyLow="0.008" uncertaintyHigh="0.007" reference="Richstein, Kallivayalil, Simon et al.; 2024; ApJ; 967; 72" referenceURL="https://scixplorer.org/abs/2024ApJ...967...72R"/>
       <radiusHalfLightAngular value="2.26" uncertaintyLow="0.37" uncertaintyHigh="0.34" reference="Richstein, Kallivayalil, Simon et al.; 2024; ApJ; 967; 72" referenceURL="https://scixplorer.org/abs/2024ApJ...967...72R"/>
-      <radiusHalfLight value="9.93e-05" uncertaintyLow="1.71e-05" uncertaintyHigh="1.56e-05" reference="Richstein, Kallivayalil, Simon et al.; 2024; ApJ; 967; 72" referenceURL="https://scixplorer.org/abs/2024ApJ...967...72R"/>
+      <radiusHalfLight value="9.93e-05" uncertaintyLow="1.71e-05" uncertaintyHigh="1.56e-05" comment="Azimuthally averaged." reference="Richstein, Kallivayalil, Simon et al.; 2024; ApJ; 967; 72" referenceURL="https://scixplorer.org/abs/2024ApJ...967...72R"/>
       <magnitudeAbsoluteV value="-5.09" uncertaintyLow="0.16" uncertaintyHigh="0.24" reference="Richstein, Kallivayalil, Simon et al.; 2024; ApJ; 967; 72" referenceURL="https://scixplorer.org/abs/2024ApJ...967...72R"/>
       <massDynamicalHalfLightRadius reference="Kirby, Simon &amp; Cohen; 2015; ApJ; 810; 56" referenceURL="https://scixplorer.org/abs/2015ApJ...810...56K">
         <limit value="0.79e6" confidenceLevel="90%" type="upper"/>
@@ -1389,7 +1389,7 @@
       </massNeutralHydrogen>
       <massStellar value="373.3" uncertaintyLow="187.9" uncertaintyHigh="378.4" reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M" technique="M/L = 1 Msun/Lsun"/>
       <radiusHalfLightAngular value="3.34" uncertaintyLow="0.6" uncertaintyHigh="0.61" reference="Richstein, Kallivayalil, Simon et al.; 2024; ApJ; 967; 72" referenceURL="https://scixplorer.org/abs/2024ApJ...967...72R"/>
-      <radiusHalfLight value="2.72e-05" uncertaintyLow="5.26e-06" uncertaintyHigh="5.06e-06" reference="Richstein, Kallivayalil, Simon et al.; 2024; ApJ; 967; 72" referenceURL="https://scixplorer.org/abs/2024ApJ...967...72R"/>
+      <radiusHalfLight value="2.72e-05" uncertaintyLow="5.26e-06" uncertaintyHigh="5.06e-06" comment="Azimuthally averaged." reference="Richstein, Kallivayalil, Simon et al.; 2024; ApJ; 967; 72" referenceURL="https://scixplorer.org/abs/2024ApJ...967...72R"/>
       <magnitudeAbsoluteV value="-1.27" uncertaintyLow="0.28" uncertaintyHigh="0.26" reference="Richstein, Kallivayalil, Simon et al.; 2024; ApJ; 967; 72" referenceURL="https://scixplorer.org/abs/2024ApJ...967...72R"/>
       <massDynamicalHalfLightRadius reference="Richstein, Kallivayalil, Simon et al.; 2024; ApJ; 967; 72" referenceURL="https://scixplorer.org/abs/2024ApJ...967...72R">
 	<limit value="480000" confidenceLevel="95%" type="upper"/>
@@ -1472,7 +1472,7 @@
       <massNeutralHydrogen reference="Westmeier, Staveley-Smith, Calabretta et al.; 2015; MNRAS; 453; 338" referenceURL="https://scixplorer.org/abs/2015MNRAS.453..338W">
         <limit value="1.549e2" confidenceLevel="99.999971%" type="upper"/>
       </massNeutralHydrogen>
-      <radiusHalfLight value="5.10e-05" uncertaintyLow="3.00e-06" uncertaintyHigh="3.00e-06" reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
+      <radiusHalfLight value="3.31e-05" uncertaintyLow="1.94e-06" uncertaintyHigh="1.94e-06" comment="Circularized (azimuthally averaged): the half-light radius along the major axis, 5.10e-05 Mpc, times sqrt(1-e), with ellipticity e = 0.58 from the same fit (Munoz et al. 2018)." reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
       <ellipticityProjected value="0.58" uncertaintyLow="0.03" uncertaintyHigh="0.03"/>
       <radiusHalfLightAngular value="3.4" uncertainty="0.2"/>
       <positionAngle value="71" uncertainty="1"/>
@@ -1586,7 +1586,7 @@
       <declinationDecimal value="-9.5189" uncertainty="0.00425" reference="Casey, Mutlu-Pakdil, Sand et al.; 2025; ApJ; 984; 148" referenceURL="https://scixplorer.org/abs/2025ApJ...984..148C"/>
       <rightAscensionDecimal value="76.4246" uncertainty="0.00456" reference="Casey, Mutlu-Pakdil, Sand et al.; 2025; ApJ; 984; 148" referenceURL="https://scixplorer.org/abs/2025ApJ...984..148C"/>
       <radiusHalfLightAngular value="2.78" uncertainty="0.45" reference="Casey, Mutlu-Pakdil, Sand et al.; 2025; ApJ; 984; 148" referenceURL="https://scixplorer.org/abs/2025ApJ...984..148C"/>
-      <radiusHalfLight value="56.5e-6" uncertainty="9.5e-6" reference="Casey, Mutlu-Pakdil, Sand et al.; 2025; ApJ; 984; 148" referenceURL="https://scixplorer.org/abs/2025ApJ...984..148C"/>
+      <radiusHalfLight value="56.5e-6" uncertainty="9.5e-6" comment="Azimuthally averaged." reference="Casey, Mutlu-Pakdil, Sand et al.; 2025; ApJ; 984; 148" referenceURL="https://scixplorer.org/abs/2025ApJ...984..148C"/>
       <ellipticityProjected value="0.26" uncertainty="0.09" reference="Casey, Mutlu-Pakdil, Sand et al.; 2025; ApJ; 984; 148" referenceURL="https://scixplorer.org/abs/2025ApJ...984..148C"/>
       <positionAngle value="75.0" uncertainty="26.0" reference="Casey, Mutlu-Pakdil, Sand et al.; 2025; ApJ; 984; 148" referenceURL="https://scixplorer.org/abs/2025ApJ...984..148C"/>
       <distanceModulus value="19.22" uncertainty="0.11" reference="Casey, Mutlu-Pakdil, Sand et al.; 2025; ApJ; 984; 148" referenceURL="https://scixplorer.org/abs/2025ApJ...984..148C"/>
@@ -1637,7 +1637,7 @@
       <massStellar value="1958.8" uncertaintyLow="329.5" uncertaintyHigh="396.2" technique="M/L = 1 Msun/Lsun"/>
       <distanceHeliocentric value="0.079" uncertaintyLow="0.007" uncertaintyHigh="0.008" reference="Richstein, Kallivayalil, Simon et al.; 2024; ApJ; 967; 72" referenceURL="https://scixplorer.org/abs/2024ApJ...967...72R"/>
       <radiusHalfLightAngular value="1.46" uncertaintyLow="0.14" uncertaintyHigh="0.14" reference="Richstein, Kallivayalil, Simon et al.; 2024; ApJ; 967; 72" referenceURL="https://scixplorer.org/abs/2024ApJ...967...72R"/>
-      <radiusHalfLight value="3.4e-05" uncertaintyLow="4.0e-06" uncertaintyHigh="5.0e-06" reference="Richstein, Kallivayalil, Simon et al.; 2024; ApJ; 967; 72" referenceURL="https://scixplorer.org/abs/2024ApJ...967...72R"/>
+      <radiusHalfLight value="3.4e-05" uncertaintyLow="4.0e-06" uncertaintyHigh="5.0e-06" comment="Azimuthally averaged." reference="Richstein, Kallivayalil, Simon et al.; 2024; ApJ; 967; 72" referenceURL="https://scixplorer.org/abs/2024ApJ...967...72R"/>
       <magnitudeAbsoluteV value="-3.4" uncertaintyLow="0.2" uncertaintyHigh="0.2" reference="Richstein, Kallivayalil, Simon et al.; 2024; ApJ; 967; 72" referenceURL="https://scixplorer.org/abs/2024ApJ...967...72R"/>
       <massDynamicalHalfLightRadius value="880000" uncertaintyLow="350000" uncertaintyHigh="1200000" reference="Richstein, Kallivayalil, Simon et al.; 2024; ApJ; 967; 72" referenceURL="https://scixplorer.org/abs/2024ApJ...967...72R"/>
       <massNeutralHydrogen reference="Putman, Zheng, Price-Whelan et al.; 2021; ApJ; 913; 53" referenceURL="https://scixplorer.org/abs/2021ApJ...913...53P">
@@ -1759,7 +1759,7 @@
         <limit value="2.7700e+02" confidenceLevel="99.999971%" type="upper"/>
       </massNeutralHydrogen>
       <massStellar value="1629.3" uncertaintyLow="502.1" uncertaintyHigh="953.0" technique="M/L = 1 Msun/Lsun"/>
-      <radiusHalfLight value="4.6e-05" uncertaintyLow="1.1e-05" uncertaintyHigh="1.5e-05"/>
+      <radiusHalfLight value="4.6e-05" uncertaintyLow="1.1e-05" uncertaintyHigh="1.5e-05" comment="Azimuthally averaged."/>
       <ellipticityProjected value="0.13" uncertaintyLow="0.13" uncertaintyHigh="0.22"/>
       <magnitudeAbsoluteV value="-3.2" uncertaintyLow="0.5" uncertaintyHigh="0.4"/>
       <radiusHalfLightAngular value="3.6" uncertaintyLow="1.0" uncertaintyHigh="1.5"/>
@@ -1852,7 +1852,7 @@
       <massNeutralHydrogen reference="Westmeier, Staveley-Smith, Calabretta et al.; 2015; MNRAS; 453; 338" referenceURL="https://scixplorer.org/abs/2015MNRAS.453..338W">
         <limit value="1.660e3" confidenceLevel="99.999971%" type="upper"/>
       </massNeutralHydrogen>
-      <radiusHalfLight value="3.9e-05" uncertainty="1.1e-05"/>
+      <radiusHalfLight value="3.9e-05" uncertainty="1.1e-05" comment="The source does not state whether this is the half-light radius along the major axis or azimuthally averaged."/>
       <ellipticityProjected value="0.22" uncertainty="0.16"/>
       <magnitudeAbsoluteV value="-3.5" uncertainty="0.2"/>
       <radiusHalfLightAngular value="1.4" uncertainty="0.4"/>
@@ -1996,7 +1996,7 @@
       <massNeutralHydrogen reference="Westmeier, Staveley-Smith, Calabretta et al.; 2015; MNRAS; 453; 338" referenceURL="https://scixplorer.org/abs/2015MNRAS.453..338W">
         <limit value="6.918e2" confidenceLevel="99.999971%" type="upper"/>
       </massNeutralHydrogen>
-      <radiusHalfLight value="1.21e-04" uncertaintyLow="3.50e-05" uncertaintyHigh="3.50e-05" reference="Bechtol, Drlica-Wagner, Balbinot et al.; 2015; ApJ; 807; 50" referenceURL="https://scixplorer.org/abs/2015ApJ...807...50B"/>
+      <radiusHalfLight value="1.21e-04" uncertaintyLow="3.50e-05" uncertaintyHigh="3.50e-05" comment="The source does not state whether this is the half-light radius along the major axis or azimuthally averaged." reference="Bechtol, Drlica-Wagner, Balbinot et al.; 2015; ApJ; 807; 50" referenceURL="https://scixplorer.org/abs/2015ApJ...807...50B"/>
       <ellipticityProjected value="0.31" uncertaintyLow="0.17" uncertaintyHigh="0.16"/>
       <radiusHalfLightAngular value="9.9" uncertainty="1.4"/>
       <velocityRadialHeliocentric value="-1.29e+02" uncertaintyLow="3.50e+00" uncertaintyHigh="3.50e+00" reference="Walker, Mateo, Olszewski et al.; 2016; ApJ; 819; 53" referenceURL="https://scixplorer.org/abs/2016ApJ...819...53W"/>
@@ -2131,7 +2131,7 @@
         <limit value="1.6000e+03" confidenceLevel="99.999971%" type="upper"/>
       </massNeutralHydrogen>
       <massDynamicalHalfLightRadius value="1.58e6" uncertaintyLow="0.58e6" uncertaintyHigh="1.57e6" reference="Kirby, Simon &amp; Cohen; 2015; ApJ; 810; 56" referenceURL="https://scixplorer.org/abs/2015ApJ...810...56K"/>
-      <radiusHalfLight value="6.00e-05" uncertaintyLow="1.00e-05" uncertaintyHigh="1.00e-05" reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
+      <radiusHalfLight value="4.87e-05" uncertaintyLow="8.12e-06" uncertaintyHigh="8.12e-06" comment="Circularized (azimuthally averaged): the half-light radius along the major axis, 6.00e-05 Mpc, times sqrt(1-e), with ellipticity e = 0.34 from the same fit (Munoz et al. 2018)." reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
       <ellipticityProjected value="0.40" uncertaintyLow="0.10" uncertaintyHigh="0.10"/>
       <reddening value="0.065" reference="McConnachie; 2012; AJ; 144; 4" referenceURL="https://scixplorer.org/abs/2012AJ....144....4M"/>
       <radiusHalfLightAngular value="1.10" uncertaintyLow="0.10" uncertaintyHigh="0.10"/>
@@ -2182,7 +2182,7 @@
       <massNeutralHydrogen reference="Putman, Zheng, Price-Whelan et al.; 2021; ApJ; 913; 53" referenceURL="https://scixplorer.org/abs/2021ApJ...913...53P">
         <limit value="4.7900e+02" confidenceLevel="99.999971%" type="upper"/>
       </massNeutralHydrogen>
-      <radiusHalfLight value="4.56e-04" uncertaintyLow="1.50e-05" uncertaintyHigh="1.50e-05" reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
+      <radiusHalfLight value="3.82e-04" uncertaintyLow="1.25e-05" uncertaintyHigh="1.25e-05" comment="Circularized (azimuthally averaged): the half-light radius along the major axis, 4.56e-04 Mpc, times sqrt(1-e), with ellipticity e = 0.3 from the same fit (Munoz et al. 2018)." reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
       <ellipticityProjected value="0.35" uncertaintyLow="0.05" uncertaintyHigh="0.05"/>
       <reddening value="0.047" reference="McConnachie; 2012; AJ; 144; 4" referenceURL="https://scixplorer.org/abs/2012AJ....144....4M"/>
       <radiusHalfLightAngular value="27.80" uncertaintyLow="1.20" uncertaintyHigh="1.20"/>
@@ -2338,7 +2338,7 @@
       <massNeutralHydrogen reference="Putman, Zheng, Price-Whelan et al.; 2021; ApJ; 913; 53" referenceURL="https://scixplorer.org/abs/2021ApJ...913...53P">
         <limit value="4.7000e+01" confidenceLevel="99.999971%" type="upper"/>
       </massNeutralHydrogen>
-      <radiusHalfLight value="2.40e-05" uncertaintyLow="4.00e-06" uncertaintyHigh="4.00e-06" reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
+      <radiusHalfLight value="1.96e-05" uncertaintyLow="3.27e-06" uncertaintyHigh="3.27e-06" comment="Circularized (azimuthally averaged): the half-light radius along the major axis, 2.40e-05 Mpc, times sqrt(1-e), with ellipticity e = 0.33 from the same fit (Munoz et al. 2018)." reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
       <ellipticityProjected value="0.48" uncertaintyLow="0.13" uncertaintyHigh="0.13"/>
       <reddening value="0.031" reference="McConnachie; 2012; AJ; 144; 4" referenceURL="https://scixplorer.org/abs/2012AJ....144....4M"/>
       <radiusHalfLightAngular value="4.40" uncertaintyLow="0.60" uncertaintyHigh="1.20"/>
@@ -2401,7 +2401,7 @@
       <distanceModulus value="18.52" uncertaintyLow="0.09" uncertaintyHigh="0.09"/>
       <declinationDecimal value="-69.756111111111"/>
       <rightAscensionDecimal value="80.893750000000"/>
-      <radiusHalfLight value="2697.0e-6" uncertainty="115.0e-6" reference="McConnachie; 2012; AJ; 144; 4" referenceURL="https://scixplorer.org/abs/2012AJ....144....4M"/>
+      <radiusHalfLight value="2697.0e-6" uncertainty="115.0e-6" comment="The source does not state whether this is the half-light radius along the major axis or azimuthally averaged." reference="McConnachie; 2012; AJ; 144; 4" referenceURL="https://scixplorer.org/abs/2012AJ....144....4M"/>
       <massStellar value="1500000000"/>
       <massNeutralHydrogen value="4.6000e+08" uncertainty="4.0000e+07" reference="Putman, Zheng, Price-Whelan et al.; 2021; ApJ; 913; 53" referenceURL="https://scixplorer.org/abs/2021ApJ...913...53P"/>
       <reddening value="0.926" reference="McConnachie; 2012; AJ; 144; 4" referenceURL="https://scixplorer.org/abs/2012AJ....144....4M"/>
@@ -2624,7 +2624,7 @@
       <massNeutralHydrogen reference="Putman, Zheng, Price-Whelan et al.; 2021; ApJ; 913; 53" referenceURL="https://scixplorer.org/abs/2021ApJ...913...53P">
         <limit value="1.2600e+02" confidenceLevel="99.999971%" type="upper"/>
       </massNeutralHydrogen>
-      <radiusHalfLight value="2.66e-03" uncertaintyLow="1.93e-04" uncertaintyHigh="1.93e-04" reference="Majewski, Skrutskie, Weinberg et al.; 2003; ApJ; 599; 1082" referenceURL="https://scixplorer.org/abs/2003ApJ...599.1082M"/>
+      <radiusHalfLight value="1.60e-03" uncertaintyLow="1.16e-04" uncertaintyHigh="1.16e-04" comment="Circularized (azimuthally averaged): the half-light radius along the major axis, 2.66e-03 Mpc, times sqrt(1-e), with ellipticity e = 0.64 from McConnachie (2012)." reference="Majewski, Skrutskie, Weinberg et al.; 2003; ApJ; 599; 1082" referenceURL="https://scixplorer.org/abs/2003ApJ...599.1082M"/>
       <ellipticityProjected value="0.64" uncertaintyLow="0.02" uncertaintyHigh="0.02"/>
       <reddening value="0.153" reference="McConnachie; 2012; AJ; 144; 4" referenceURL="https://scixplorer.org/abs/2012AJ....144....4M"/>
       <radiusHalfLightAngular value="342.00" uncertaintyLow="12.00" uncertaintyHigh="12.00"/>
@@ -3057,7 +3057,7 @@
       <massNeutralHydrogen reference="Putman, Zheng, Price-Whelan et al.; 2021; ApJ; 913; 53" referenceURL="https://scixplorer.org/abs/2021ApJ...913...53P">
         <limit value="6.9000e+03" confidenceLevel="99.999971%" type="upper"/>
       </massNeutralHydrogen>
-      <radiusHalfLight value="2.95e-04" uncertaintyLow="2.80e-05" uncertaintyHigh="2.80e-05" reference="Okamoto, Arimoto, Yamada et al.; 2008; AA; 487; 103" referenceURL="https://scixplorer.org/abs/2008A%26A...487..103O"/>
+      <radiusHalfLight value="2.00e-04" uncertaintyLow="1.90e-05" uncertaintyHigh="1.90e-05" comment="Circularized (azimuthally averaged): the half-light radius along the major axis, 2.95e-04 Mpc, times sqrt(1-e), with ellipticity e = 0.54 from the same fit (Okamoto et al. 2008)." reference="Okamoto, Arimoto, Yamada et al.; 2008; AA; 487; 103" referenceURL="https://scixplorer.org/abs/2008A%26A...487..103O"/>
       <ellipticityProjected value="0.80" uncertaintyLow="0.04" uncertaintyHigh="0.04"/>
       <reddening value="0.020" reference="McConnachie; 2012; AJ; 144; 4" referenceURL="https://scixplorer.org/abs/2012AJ....144....4M"/>
       <radiusHalfLightAngular value="11.30" uncertaintyLow="1.70" uncertaintyHigh="1.70"/>
@@ -3160,7 +3160,7 @@
       <massNeutralHydrogen reference="Putman, Zheng, Price-Whelan et al.; 2021; ApJ; 913; 53" referenceURL="https://scixplorer.org/abs/2021ApJ...913...53P">
         <limit value="1.1300e+02" confidenceLevel="99.999971%" type="upper"/>
       </massNeutralHydrogen>
-      <radiusHalfLight value="1.39e-04" uncertaintyLow="9.00e-06" uncertaintyHigh="9.00e-06" reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
+      <radiusHalfLight value="9.22e-05" uncertaintyLow="5.97e-06" uncertaintyHigh="5.97e-06" comment="Circularized (azimuthally averaged): the half-light radius along the major axis, 1.39e-04 Mpc, times sqrt(1-e), with ellipticity e = 0.56 from the same fit (Munoz et al. 2018)." reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
       <ellipticityProjected value="0.63" uncertaintyLow="0.05" uncertaintyHigh="0.05"/>
       <reddening value="0.094" reference="McConnachie; 2012; AJ; 144; 4" referenceURL="https://scixplorer.org/abs/2012AJ....144....4M"/>
       <radiusHalfLightAngular value="16.00" uncertaintyLow="1.00" uncertaintyHigh="1.00"/>
@@ -3229,10 +3229,10 @@
       <massNeutralHydrogen reference="Putman, Zheng, Price-Whelan et al.; 2021; ApJ; 913; 53" referenceURL="https://scixplorer.org/abs/2021ApJ...913...53P">
         <limit value="2.9000e+03" confidenceLevel="99.999971%" type="upper"/>
       </massNeutralHydrogen>
-      <radiusHalfLight value="4.90e-05" uncertaintyLow="1.60e-05" uncertaintyHigh="1.60e-05" reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
+      <radiusHalfLight value="3.70e-05" uncertaintyLow="1.21e-05" uncertaintyHigh="1.21e-05" comment="Circularized (azimuthally averaged): the half-light radius along the major axis, 4.90e-05 Mpc, times sqrt(1-e), with ellipticity e = 0.43 from the same fit (Munoz et al. 2018)." reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
       <ellipticityProjected value="0.50" uncertaintyLow="0.15" uncertaintyHigh="0.15"/>
       <reddening value="0.027" reference="McConnachie; 2012; AJ; 144; 4" referenceURL="https://scixplorer.org/abs/2012AJ....144....4M"/>
-      <radiusHalfLightAngular value="2.60" uncertaintyLow="0.60" uncertaintyHigh="0.60"/>
+      <radiusHalfLightAngular value="0.75" uncertaintyLow="0.25" uncertaintyHigh="0.25" comment="Circularized (azimuthally averaged): the Plummer half-light radius along the major axis, 1.00 arcmin, times sqrt(1-e), with ellipticity e = 0.43 from the same fit; uncertainty scaled from that of the physical radius. Replaces an unreferenced 2.60 +/- 0.60 arcmin." reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
       <latitudeGalactic value="+58.5"/>
       <longitudeGalactic value="261.9"/>
       <velocityRadialHeliocentric value="1.721e+02" uncertaintyLow="2.1e+00" uncertaintyHigh="2.3e+00" reference="Collins, Tollerud, Sand et al.; 2017; MNRAS; 467; 573" referenceURL="https://scixplorer.org/abs/2017MNRAS.467..573C"/>
@@ -3343,7 +3343,7 @@
       <massNeutralHydrogen reference="Putman, Zheng, Price-Whelan et al.; 2021; ApJ; 913; 53" referenceURL="https://scixplorer.org/abs/2021ApJ...913...53P">
         <limit value="5.6400e+02" confidenceLevel="99.999971%" type="upper"/>
       </massNeutralHydrogen>
-      <radiusHalfLight value="1.91e-04" uncertaintyLow="8.00e-06" uncertaintyHigh="8.00e-06" reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
+      <radiusHalfLight value="1.60e-04" uncertaintyLow="6.69e-06" uncertaintyHigh="6.69e-06" comment="Circularized (azimuthally averaged): the half-light radius along the major axis, 1.91e-04 Mpc, times sqrt(1-e), with ellipticity e = 0.3 from the same fit (Munoz et al. 2018)." reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
       <ellipticityProjected value="0.39" uncertaintyLow="0.06" uncertaintyHigh="0.06"/>
       <reddening value="0.017" reference="McConnachie; 2012; AJ; 144; 4" referenceURL="https://scixplorer.org/abs/2012AJ....144....4M"/>
       <radiusHalfLightAngular value="12.60" uncertaintyLow="1.00" uncertaintyHigh="1.00"/>
@@ -3410,7 +3410,7 @@
       <massNeutralHydrogen reference="Putman, Zheng, Price-Whelan et al.; 2021; ApJ; 913; 53" referenceURL="https://scixplorer.org/abs/2021ApJ...913...53P">
         <limit value="2.3000e+03" confidenceLevel="99.999971%" type="upper"/>
       </massNeutralHydrogen>
-      <radiusHalfLight value="1.14e-04" uncertaintyLow="1.30e-05" uncertaintyHigh="1.30e-05" reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
+      <radiusHalfLight value="1.04e-04" uncertaintyLow="1.18e-05" uncertaintyHigh="1.18e-05" comment="Circularized (azimuthally averaged): the half-light radius along the major axis, 1.14e-04 Mpc, times sqrt(1-e), with ellipticity e = 0.17 from the same fit (Munoz et al. 2018)." reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
       <ellipticityProjected value="0.49" uncertaintyLow="0.11" uncertaintyHigh="0.11"/>
       <reddening value="0.026" reference="McConnachie; 2012; AJ; 144; 4" referenceURL="https://scixplorer.org/abs/2012AJ....144....4M"/>
       <radiusHalfLightAngular value="4.60" uncertaintyLow="0.80" uncertaintyHigh="0.80"/>
@@ -3612,7 +3612,7 @@
       <massNeutralHydrogen reference="Putman, Zheng, Price-Whelan et al.; 2021; ApJ; 913; 53" referenceURL="https://scixplorer.org/abs/2021ApJ...913...53P">
         <limit value="1.1100e+02" confidenceLevel="99.999971%" type="upper"/>
       </massNeutralHydrogen>
-      <radiusHalfLight value="2.92e-3" uncertainty="0.311e-3" reference="Torrealba, Belokurov, Koposov et al.; 2019; MNRAS; 488; 2743" referenceURL="https://scixplorer.org/abs/2019MNRAS.488.2743T"/>
+      <radiusHalfLight value="2.30e-03" uncertainty="2.45e-04" comment="Circularized (azimuthally averaged): the half-light radius along the major axis, 2.92e-3 Mpc, times sqrt(1-e), with ellipticity e = 0.38 from the same fit (Torrealba et al. 2019)." reference="Torrealba, Belokurov, Koposov et al.; 2019; MNRAS; 488; 2743" referenceURL="https://scixplorer.org/abs/2019MNRAS.488.2743T"/>
       <ellipticityProjected value="0.38" uncertainty="0.08" reference="Torrealba, Belokurov, Koposov et al.; 2019; MNRAS; 488; 2743" referenceURL="https://scixplorer.org/abs/2019MNRAS.488.2743T"/>
       <radiusHalfLightAngular value="76.2" uncertainty="7.2" comment="Converted to arcminutes from the published value in degrees." reference="Torrealba, Belokurov, Koposov et al.; 2019; MNRAS; 488; 2743" referenceURL="https://scixplorer.org/abs/2019MNRAS.488.2743T"/>
       <latitudeGalactic value="11.2479" uncertainty="0.05" reference="Torrealba, Belokurov, Koposov et al.; 2019; MNRAS; 488; 2743" referenceURL="https://scixplorer.org/abs/2019MNRAS.488.2743T"/>
@@ -3988,7 +3988,7 @@
       <rightAscensionDecimal value="171.077" uncertaintyLow="0.013" uncertaintyHigh="0.016" reference="Tan, Cerny, Drlica-Wagner et al.; 2025; ApJ; 979; 176" referenceURL="https://scixplorer.org/abs/2025ApJ...979..176T"/>
       <declinationDecimal value="24.874" uncertaintyLow="0.011" uncertaintyHigh="0.008" reference="Tan, Cerny, Drlica-Wagner et al.; 2025; ApJ; 979; 176" referenceURL="https://scixplorer.org/abs/2025ApJ...979..176T"/>
       <radiusHalfLightAngular value="2.84" uncertaintyLow="0.90" uncertaintyHigh="0.78" reference="Tan, Cerny, Drlica-Wagner et al.; 2025; ApJ; 979; 176" referenceURL="https://scixplorer.org/abs/2025ApJ...979..176T"/>
-      <radiusHalfLight value="90.0e-6" uncertaintyLow="30.0e-6" uncertaintyHigh="30.0e-6" reference="Tan, Cerny, Drlica-Wagner et al.; 2025; ApJ; 979; 176" referenceURL="https://scixplorer.org/abs/2025ApJ...979..176T"/>
+      <radiusHalfLight value="90.0e-6" uncertaintyLow="30.0e-6" uncertaintyHigh="30.0e-6" comment="Azimuthally averaged." reference="Tan, Cerny, Drlica-Wagner et al.; 2025; ApJ; 979; 176" referenceURL="https://scixplorer.org/abs/2025ApJ...979..176T"/>
       <ellipticityProjected value="0.54" uncertaintyLow="0.29" uncertaintyHigh="0.19" reference="Tan, Cerny, Drlica-Wagner et al.; 2025; ApJ; 979; 176" referenceURL="https://scixplorer.org/abs/2025ApJ...979..176T"/>
       <positionAngle value="63.0" uncertaintyLow="20.0" uncertaintyHigh="13.0" reference="Tan, Cerny, Drlica-Wagner et al.; 2025; ApJ; 979; 176" referenceURL="https://scixplorer.org/abs/2025ApJ...979..176T"/>
       <distanceModulus value="20.23" uncertaintyLow="0.07" uncertaintyHigh="0.13" reference="Tan, Cerny, Drlica-Wagner et al.; 2025; ApJ; 979; 176" referenceURL="https://scixplorer.org/abs/2025ApJ...979..176T"/>
@@ -4054,7 +4054,7 @@
       <massNeutralHydrogen reference="Putman, Zheng, Price-Whelan et al.; 2021; ApJ; 913; 53" referenceURL="https://scixplorer.org/abs/2021ApJ...913...53P">
         <limit value="4.8000e+03" confidenceLevel="99.999971%" type="upper"/>
       </massNeutralHydrogen>
-      <radiusHalfLight value="4.52e-04" uncertainty="1.3e-05" technique="Plummer profile fit" reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
+      <radiusHalfLight value="3.38e-04" uncertainty="9.73e-06" technique="Plummer profile fit" comment="Circularized (azimuthally averaged): the half-light radius along the major axis, 4.52e-04 Mpc, times sqrt(1-e), with ellipticity e = 0.44 from the same fit (Munoz et al. 2018)." reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
       <ellipticityProjected value="0.44" uncertainty="0.03" technique="Plummer profile fit" reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
       <reddening value="0.014" reference="McConnachie; 2012; AJ; 144; 4" referenceURL="https://scixplorer.org/abs/2012AJ....144....4M"/>
       <radiusHalfLightAngular value="7.12" uncertainty="0.21" technique="Plummer profile fit" reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
@@ -4211,7 +4211,7 @@
       <massNeutralHydrogen reference="Putman, Zheng, Price-Whelan et al.; 2021; ApJ; 913; 53" referenceURL="https://scixplorer.org/abs/2021ApJ...913...53P">
         <limit value="5.9200e+02" confidenceLevel="99.999971%" type="upper"/>
       </massNeutralHydrogen>
-      <radiusHalfLight value="2.31e-04" uncertaintyLow="1.70e-05" uncertaintyHigh="1.70e-05" reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
+      <radiusHalfLight value="1.95e-04" uncertaintyLow="1.43e-05" uncertaintyHigh="1.43e-05" comment="Circularized (azimuthally averaged): the half-light radius along the major axis, 2.31e-04 Mpc, times sqrt(1-e), with ellipticity e = 0.29 from the same fit (Munoz et al. 2018)." reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
       <ellipticityProjected value="0.31" uncertaintyLow="0.02" uncertaintyHigh="0.02"/>
       <reddening value="0.027" reference="McConnachie; 2012; AJ; 144; 4" referenceURL="https://scixplorer.org/abs/2012AJ....144....4M"/>
       <radiusHalfLightAngular value="10.00" uncertaintyLow="0.30" uncertaintyHigh="0.30"/>
@@ -4686,7 +4686,7 @@
       <massNeutralHydrogen reference="Putman, Zheng, Price-Whelan et al.; 2021; ApJ; 913; 53" referenceURL="https://scixplorer.org/abs/2021ApJ...913...53P">
         <limit value="1.5000e+03" confidenceLevel="99.999971%" type="upper"/>
       </massNeutralHydrogen>
-      <radiusHalfLight value="2.16e-04" uncertaintyLow="2.00e-05" uncertaintyHigh="2.00e-05" reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
+      <radiusHalfLight value="1.20e-04" uncertaintyLow="1.11e-05" uncertaintyHigh="1.11e-05" comment="Circularized (azimuthally averaged): the half-light radius along the major axis, 2.16e-04 Mpc, times sqrt(1-e), with ellipticity e = 0.69 from the same fit (Munoz et al. 2018)." reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
       <ellipticityProjected value="0.68" uncertaintyLow="0.08" uncertaintyHigh="0.08"/>
       <reddening value="0.063" reference="McConnachie; 2012; AJ; 144; 4" referenceURL="https://scixplorer.org/abs/2012AJ....144....4M"/>
       <radiusHalfLightAngular value="8.60" uncertaintyLow="1.10" uncertaintyHigh="1.80"/>
@@ -5133,7 +5133,7 @@
       <massNeutralHydrogen reference="Putman, Zheng, Price-Whelan et al.; 2021; ApJ; 913; 53" referenceURL="https://scixplorer.org/abs/2021ApJ...913...53P">
         <limit value="3.2000e+03" confidenceLevel="99.999971%" type="upper"/>
       </massNeutralHydrogen>
-      <radiusHalfLight value="2.79e-04" uncertaintyLow="1.60e-05" uncertaintyHigh="1.60e-05" reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
+      <radiusHalfLight value="2.28e-04" uncertaintyLow="1.31e-05" uncertaintyHigh="1.31e-05" comment="Circularized (azimuthally averaged): the half-light radius along the major axis, 2.79e-04 Mpc, times sqrt(1-e), with ellipticity e = 0.33 from the same fit (Munoz et al. 2018)." reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
       <ellipticityProjected value="0.32" uncertaintyLow="0.03" uncertaintyHigh="0.03"/>
       <reddening value="0.018" reference="McConnachie; 2012; AJ; 144; 4" referenceURL="https://scixplorer.org/abs/2012AJ....144....4M"/>
       <radiusHalfLightAngular value="11.30" uncertaintyLow="1.60" uncertaintyHigh="1.60"/>
@@ -5329,7 +5329,7 @@
       <massNeutralHydrogen reference="Putman, Zheng, Price-Whelan et al.; 2021; ApJ; 913; 53" referenceURL="https://scixplorer.org/abs/2021ApJ...913...53P">
         <limit value="6.0100e+02" confidenceLevel="99.999971%" type="upper"/>
       </massNeutralHydrogen>
-      <radiusHalfLight value="4.05e-04" uncertaintyLow="2.10e-05" uncertaintyHigh="2.10e-05" reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
+      <radiusHalfLight value="2.72e-04" uncertaintyLow="1.41e-05" uncertaintyHigh="1.41e-05" comment="Circularized (azimuthally averaged): the half-light radius along the major axis, 4.05e-04 Mpc, times sqrt(1-e), with ellipticity e = 0.55 from the same fit (Munoz et al. 2018)." reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
       <ellipticityProjected value="0.56" uncertaintyLow="0.05" uncertaintyHigh="0.05"/>
       <reddening value="0.032" reference="McConnachie; 2012; AJ; 144; 4" referenceURL="https://scixplorer.org/abs/2012AJ....144....4M"/>
       <radiusHalfLightAngular value="8.20" uncertaintyLow="1.20" uncertaintyHigh="1.20"/>
@@ -5510,7 +5510,7 @@
       <massNeutralHydrogen reference="Putman, Zheng, Price-Whelan et al.; 2021; ApJ; 913; 53" referenceURL="https://scixplorer.org/abs/2021ApJ...913...53P">
         <limit value="3.0600e+02" confidenceLevel="99.999971%" type="upper"/>
       </massNeutralHydrogen>
-      <radiusHalfLight value="4.00e-05" uncertaintyLow="4.00e-06" uncertaintyHigh="4.00e-06" reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
+      <radiusHalfLight value="3.53e-05" uncertaintyLow="3.53e-06" uncertaintyHigh="3.53e-06" comment="Circularized (azimuthally averaged): the half-light radius along the major axis, 4.00e-05 Mpc, times sqrt(1-e), with ellipticity e = 0.22 from the same fit (Munoz et al. 2018)." reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
       <ellipticityProjected value="0.15" uncertaintyLow="0.10" uncertaintyHigh="0.10"/>
       <reddening value="0.185" reference="McConnachie; 2012; AJ; 144; 4" referenceURL="https://scixplorer.org/abs/2012AJ....144....4M"/>
       <radiusHalfLightAngular value="3.40" uncertaintyLow="0.20" uncertaintyHigh="0.20"/>
@@ -5577,7 +5577,7 @@
       <massNeutralHydrogen reference="Putman, Zheng, Price-Whelan et al.; 2021; ApJ; 913; 53" referenceURL="https://scixplorer.org/abs/2021ApJ...913...53P">
         <limit value="1.1000e+03" confidenceLevel="99.999971%" type="upper"/>
       </massNeutralHydrogen>
-      <radiusHalfLight value="3.11e-04" uncertaintyLow="1.50e-05" uncertaintyHigh="1.50e-05" reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
+      <radiusHalfLight value="2.49e-04" uncertaintyLow="1.20e-05" uncertaintyHigh="1.20e-05" comment="Circularized (azimuthally averaged): the half-light radius along the major axis, 3.11e-04 Mpc, times sqrt(1-e), with ellipticity e = 0.36 from the same fit (Munoz et al. 2018)." reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
       <ellipticityProjected value="0.33" uncertaintyLow="0.05" uncertaintyHigh="0.05"/>
       <reddening value="0.061" reference="McConnachie; 2012; AJ; 144; 4" referenceURL="https://scixplorer.org/abs/2012AJ....144....4M"/>
       <radiusHalfLightAngular value="8.20" uncertaintyLow="1.20" uncertaintyHigh="1.20"/>
@@ -5785,7 +5785,7 @@
       <massNeutralHydrogen reference="Putman, Zheng, Price-Whelan et al.; 2021; ApJ; 913; 53" referenceURL="https://scixplorer.org/abs/2021ApJ...913...53P">
         <limit value="3.4000e+03" confidenceLevel="99.999971%" type="upper"/>
       </massNeutralHydrogen>
-      <radiusHalfLight value="7.92e-04" uncertaintyLow="1.80e-05" uncertaintyHigh="1.80e-05" reference="Battaglia, Tolstoy, Helmi et al.; 2006; AA; 459; 423" referenceURL="https://scixplorer.org/abs/2006A%26A...459..423B"/>
+      <radiusHalfLight value="7.92e-04" uncertaintyLow="1.80e-05" uncertaintyHigh="1.80e-05" comment="The source does not state whether this is the half-light radius along the major axis or azimuthally averaged." reference="Battaglia, Tolstoy, Helmi et al.; 2006; AA; 459; 423" referenceURL="https://scixplorer.org/abs/2006A%26A...459..423B"/>
       <ellipticityProjected value="0.30" uncertaintyLow="0.01" uncertaintyHigh="0.01"/>
       <reddening value="0.021" reference="McConnachie; 2012; AJ; 144; 4" referenceURL="https://scixplorer.org/abs/2012AJ....144....4M"/>
       <radiusHalfLightAngular value="16.60" uncertaintyLow="1.20" uncertaintyHigh="1.20"/>
@@ -6099,7 +6099,7 @@
       <massNeutralHydrogen reference="Putman, Zheng, Price-Whelan et al.; 2021; ApJ; 913; 53" referenceURL="https://scixplorer.org/abs/2021ApJ...913...53P">
         <limit value="1.8500e+02" confidenceLevel="99.999971%" type="upper"/>
       </massNeutralHydrogen>
-      <radiusHalfLight value="3.90e-05" uncertaintyLow="5.00e-06" uncertaintyHigh="5.00e-06" reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
+      <radiusHalfLight value="3.38e-05" uncertaintyLow="4.33e-06" uncertaintyHigh="4.33e-06" comment="Circularized (azimuthally averaged): the half-light radius along the major axis, 3.90e-05 Mpc, times sqrt(1-e), with ellipticity e = 0.25 from the same fit (Munoz et al. 2018)." reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
       <ellipticityProjected value="0.21" uncertaintyLow="0.21" uncertaintyHigh="0.21"/>
       <reddening value="0.031" reference="McConnachie; 2012; AJ; 144; 4" referenceURL="https://scixplorer.org/abs/2012AJ....144....4M"/>
       <radiusHalfLightAngular value="4.20" uncertaintyLow="1.40" uncertaintyHigh="1.40"/>
@@ -6167,7 +6167,7 @@
       <massNeutralHydrogen reference="Putman, Zheng, Price-Whelan et al.; 2021; ApJ; 913; 53" referenceURL="https://scixplorer.org/abs/2021ApJ...913...53P">
         <limit value="1.0000e+04" confidenceLevel="99.999971%" type="upper"/>
       </massNeutralHydrogen>
-      <radiusHalfLight value="2.70e-04" uncertaintyLow="1.60e-05" uncertaintyHigh="1.70e-05" reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
+      <radiusHalfLight value="2.26e-04" uncertaintyLow="1.34e-05" uncertaintyHigh="1.42e-05" comment="Circularized (azimuthally averaged): the half-light radius along the major axis, 2.70e-04 Mpc, times sqrt(1-e), with ellipticity e = 0.3 from the same fit (Munoz et al. 2018)." reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
       <ellipticityProjected value="0.21" uncertaintyLow="0.03" uncertaintyHigh="0.03"/>
       <reddening value="0.036" reference="McConnachie; 2012; AJ; 144; 4" referenceURL="https://scixplorer.org/abs/2012AJ....144....4M"/>
       <radiusHalfLightAngular value="3.40" uncertaintyLow="0.30" uncertaintyHigh="0.30"/>
@@ -6498,7 +6498,7 @@
       <massNeutralHydrogen reference="Putman, Zheng, Price-Whelan et al.; 2021; ApJ; 913; 53" referenceURL="https://scixplorer.org/abs/2021ApJ...913...53P">
         <limit value="1.0500e+02" confidenceLevel="99.999971%" type="upper"/>
       </massNeutralHydrogen>
-      <radiusHalfLight value="6.90e-05" uncertaintyLow="4.00e-06" uncertaintyHigh="5.00e-06" reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
+      <radiusHalfLight value="5.48e-05" uncertaintyLow="3.17e-06" uncertaintyHigh="3.97e-06" comment="Circularized (azimuthally averaged): the half-light radius along the major axis, 6.90e-05 Mpc, times sqrt(1-e), with ellipticity e = 0.37 from the same fit (Munoz et al. 2018)." reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
       <ellipticityProjected value="0.38" uncertaintyLow="0.14" uncertaintyHigh="0.14"/>
       <reddening value="0.017" reference="McConnachie; 2012; AJ; 144; 4" referenceURL="https://scixplorer.org/abs/2012AJ....144....4M"/>
       <radiusHalfLightAngular value="6.00" uncertaintyLow="0.60" uncertaintyHigh="0.60"/>
@@ -6698,7 +6698,7 @@
       <massNeutralHydrogen reference="Putman, Zheng, Price-Whelan et al.; 2021; ApJ; 913; 53" referenceURL="https://scixplorer.org/abs/2021ApJ...913...53P">
         <limit value="2.4000e+03" confidenceLevel="99.999971%" type="upper"/>
       </massNeutralHydrogen>
-      <radiusHalfLight value="7.10e-05" uncertaintyLow="1.10e-05" uncertaintyHigh="1.10e-05" reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
+      <radiusHalfLight value="5.50e-05" uncertaintyLow="8.52e-06" uncertaintyHigh="8.52e-06" comment="Circularized (azimuthally averaged): the half-light radius along the major axis, 7.10e-05 Mpc, times sqrt(1-e), with ellipticity e = 0.4 from the same fit (Munoz et al. 2018)." reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
       <ellipticityProjected value="0.52" uncertaintyLow="0.11" uncertaintyHigh="0.11"/>
       <reddening value="0.010" reference="McConnachie; 2012; AJ; 144; 4" referenceURL="https://scixplorer.org/abs/2012AJ....144....4M"/>
       <radiusHalfLightAngular value="1.60" uncertaintyLow="0.30" uncertaintyHigh="0.30"/>
@@ -6828,7 +6828,7 @@
       <magnitudeAbsoluteV value="-5.8" uncertainty="0.5" reference="Correnti, Bellazzini &amp; Ferraro; 2009; MNRAS; 397; L26" referenceURL="https://scixplorer.org/abs/2009MNRAS.397L..26C"/>
       <positionAngle value="278.91" uncertainty="7.5" reference="Moskowitz &amp; Walker; 2020; ApJ; 892; 27" referenceURL="https://scixplorer.org/abs/2020ApJ...892...27M"/>
       <radiusHalfLightAngular value="33.03" uncertainty="2.5" reference="Moskowitz &amp; Walker; 2020; ApJ; 892; 27" referenceURL="https://scixplorer.org/abs/2020ApJ...892...27M"/>
-      <radiusHalfLight value="466.0e-6" uncertainty="39.0e-6" reference="Moskowitz &amp; Walker; 2020; ApJ; 892; 27" referenceURL="https://scixplorer.org/abs/2020ApJ...892...27M"/>
+      <radiusHalfLight value="466.0e-6" uncertainty="39.0e-6" comment="Azimuthally averaged." reference="Moskowitz &amp; Walker; 2020; ApJ; 892; 27" referenceURL="https://scixplorer.org/abs/2020ApJ...892...27M"/>
       <massDynamicalHalfLightRadius value="1.24e6" uncertaintyLow="0.93e6" uncertaintyHigh="1.96e6" reference="Li et al. (2026; arXiv:2607.07803)" referenceURL="https://arxiv.org/pdf/2607.07803"/>
       <distanceOrbitalPericenter value="9.48e-3" uncertaintyLow="1.93e-3" uncertaintyHigh="2.20e-3" reference="Li et al. (2026; arXiv:2607.07803)" referenceURL="https://arxiv.org/pdf/2607.07803" comment="Orbit derived including LMC potential."/>
       <distanceOrbitalApocenter value="97.60e-3" uncertaintyLow="6.81e-3" uncertaintyHigh="8.16e-3" reference="Li et al. (2026; arXiv:2607.07803)" referenceURL="https://arxiv.org/pdf/2607.07803" comment="Orbit derived including LMC potential."/>
@@ -6917,7 +6917,7 @@
       <massNeutralHydrogen reference="Putman, Zheng, Price-Whelan et al.; 2021; ApJ; 913; 53" referenceURL="https://scixplorer.org/abs/2021ApJ...913...53P">
         <limit value="4.5000e+03" confidenceLevel="99.999971%" type="upper"/>
       </massNeutralHydrogen>
-      <radiusHalfLight value="1.71e-04" uncertaintyLow="1.00e-05" uncertaintyHigh="1.00e-05" reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
+      <radiusHalfLight value="1.65e-04" uncertaintyLow="9.64e-06" uncertaintyHigh="9.64e-06" comment="Circularized (azimuthally averaged): the half-light radius along the major axis, 1.71e-04 Mpc, times sqrt(1-e), with ellipticity e = 0.07 from the same fit (Munoz et al. 2018)." reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
       <ellipticityProjected value="0.13" uncertaintyLow="0.05" uncertaintyHigh="0.05"/>
       <reddening value="0.017" reference="McConnachie; 2012; AJ; 144; 4" referenceURL="https://scixplorer.org/abs/2012AJ....144....4M"/>
       <radiusHalfLightAngular value="2.60" uncertaintyLow="0.60" uncertaintyHigh="0.60"/>
@@ -7130,7 +7130,7 @@
       <distanceModulus value="19.03" uncertaintyLow="0.12" uncertaintyHigh="0.12"/>
       <declinationDecimal value="-72.828611111111"/>
       <rightAscensionDecimal value="13.186666666667"/>
-      <radiusHalfLight value="1106.0e-6" uncertainty="77.0e-6" reference="McConnachie; 2012; AJ; 144; 4" referenceURL="https://scixplorer.org/abs/2012AJ....144....4M"/>
+      <radiusHalfLight value="1106.0e-6" uncertainty="77.0e-6" comment="The source does not state whether this is the half-light radius along the major axis or azimuthally averaged." reference="McConnachie; 2012; AJ; 144; 4" referenceURL="https://scixplorer.org/abs/2012AJ....144....4M"/>
       <massStellar value="460000000"/>
       <massNeutralHydrogen value="4.6000e+08" uncertainty="5.0000e+07" reference="Putman, Zheng, Price-Whelan et al.; 2021; ApJ; 913; 53" referenceURL="https://scixplorer.org/abs/2021ApJ...913...53P"/>
       <reddening value="0.419" reference="McConnachie; 2012; AJ; 144; 4" referenceURL="https://scixplorer.org/abs/2012AJ....144....4M"/>
@@ -7302,7 +7302,7 @@
       <massNeutralHydrogen reference="Putman, Zheng, Price-Whelan et al.; 2021; ApJ; 913; 53" referenceURL="https://scixplorer.org/abs/2021ApJ...913...53P">
         <limit value="5.2000e+03" confidenceLevel="99.999971%" type="upper"/>
       </massNeutralHydrogen>
-      <radiusHalfLight value="26.8e-6" uncertainty="3.2e-6" reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
+      <radiusHalfLight value="1.95e-05" uncertainty="2.33e-06" comment="Circularized (azimuthally averaged): the half-light radius along the major axis, 26.8e-6 Mpc, times sqrt(1-e), with ellipticity e = 0.47 from the same fit (Munoz et al. 2018)." reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
       <ellipticityProjected value="0.47" uncertaintyLow="0.08" uncertaintyHigh="0.08" reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
       <reddening value="0.014" reference="McConnachie; 2012; AJ; 144; 4" referenceURL="https://scixplorer.org/abs/2012AJ....144....4M"/>
       <radiusHalfLightAngular value="2.51" uncertainty="0.22" reference="Munoz, Cote, Santana et al.; 2018; ApJ; 860; 66" referenceURL="https://scixplorer.org/abs/2018ApJ...860...66M"/>
@@ -7476,7 +7476,7 @@
       <latitudeGalactic value="-53.008" reference="Torrealba, Koposov, Belokurov et al.; 2016; MNRAS; 463; 712" referenceURL="https://scixplorer.org/abs/2016MNRAS.463..712T"/>
       <distanceHeliocentric value="107.9e-3" uncertainty="3.3e-3" reference="Torrealba, Koposov, Belokurov et al.; 2016; MNRAS; 463; 712" referenceURL="https://scixplorer.org/abs/2016MNRAS.463..712T"/>
       <radiusHalfLightAngular value="5.1" uncertainty="0.8" reference="Torrealba, Koposov, Belokurov et al.; 2016; MNRAS; 463; 712" referenceURL="https://scixplorer.org/abs/2016MNRAS.463..712T"/>
-      <radiusHalfLight value="1.60e-04" uncertaintyLow="2.60e-05" uncertaintyHigh="2.60e-05" reference="Torrealba, Koposov, Belokurov et al.; 2016; MNRAS; 463; 712" referenceURL="https://scixplorer.org/abs/2016MNRAS.463..712T"/>
+      <radiusHalfLight value="1.25e-04" uncertaintyLow="2.03e-05" uncertaintyHigh="2.03e-05" comment="Circularized (azimuthally averaged): the half-light radius along the major axis, 1.60e-04 Mpc, times sqrt(1-e), with ellipticity e = 0.39 from the same fit (Torrealba et al. 2016)." reference="Torrealba, Koposov, Belokurov et al.; 2016; MNRAS; 463; 712" referenceURL="https://scixplorer.org/abs/2016MNRAS.463..712T"/>
       <ellipticityProjected value="0.39" uncertainty="0.09" reference="Torrealba, Koposov, Belokurov et al.; 2016; MNRAS; 463; 712" referenceURL="https://scixplorer.org/abs/2016MNRAS.463..712T"/>
       <positionAngle value="121.0" uncertainty="9.0" reference="Torrealba, Koposov, Belokurov et al.; 2016; MNRAS; 463; 712" referenceURL="https://scixplorer.org/abs/2016MNRAS.463..712T"/>
       <massNeutralHydrogen reference="Putman, Zheng, Price-Whelan et al.; 2021; ApJ; 913; 53" referenceURL="https://scixplorer.org/abs/2021ApJ...913...53P">
@@ -7524,7 +7524,7 @@
       <declinationDecimal value="-3.489" uncertaintyLow="0.003" uncertaintyHigh="0.004" reference="Cerny, Chiti, Geha et al.; 2025; ApJ; 979; 164" referenceURL="https://scixplorer.org/abs/2025ApJ...979..164C"/>
       <distanceHeliocentric value="85.0e-3" uncertainty="4.0e-3" reference="Cerny, Chiti, Geha et al.; 2025; ApJ; 979; 164" referenceURL="https://scixplorer.org/abs/2025ApJ...979..164C"/>
       <radiusHalfLightAngular value="1.6" uncertaintyLow="0.3" uncertaintyHigh="0.4" reference="Cerny, Chiti, Geha et al.; 2025; ApJ; 979; 164" referenceURL="https://scixplorer.org/abs/2025ApJ...979..164C"/>
-      <radiusHalfLight value="41.0e-06" uncertaintyLow="8.0e-6" uncertaintyHigh="9.0e-6" reference="Cerny, Chiti, Geha et al.; 2025; ApJ; 979; 164" referenceURL="https://scixplorer.org/abs/2025ApJ...979..164C"/> 
+      <radiusHalfLight value="41.0e-06" uncertaintyLow="8.0e-6" uncertaintyHigh="9.0e-6" comment="Azimuthally averaged." reference="Cerny, Chiti, Geha et al.; 2025; ApJ; 979; 164" referenceURL="https://scixplorer.org/abs/2025ApJ...979..164C"/> 
       <ellipticityProjected value="0.47" uncertaintyLow="0.28" uncertaintyHigh="0.14" reference="Cerny, Chiti, Geha et al.; 2025; ApJ; 979; 164" referenceURL="https://scixplorer.org/abs/2025ApJ...979..164C"/> 
       <positionAngle value="119.0" uncertaintyLow="11.0" uncertaintyHigh="17.0" reference="Cerny, Chiti, Geha et al.; 2025; ApJ; 979; 164" referenceURL="https://scixplorer.org/abs/2025ApJ...979..164C"/>
       <magnitudeAbsoluteV value="-2.5" uncertaintyLow="0.5" uncertaintyHigh="0.3" reference="Cerny, Chiti, Geha et al.; 2025; ApJ; 979; 164" referenceURL="https://scixplorer.org/abs/2025ApJ...979..164C"/>
@@ -7558,7 +7558,7 @@
       <declinationDecimal value="-79.3089" uncertainty="0.0045" reference="Koposov, Walker, Belokurov et al.; 2018; MNRAS; 479; 5343" referenceURL="https://scixplorer.org/abs/2018MNRAS.479.5343K"/>
       <distanceHeliocentric value="27.6e-3" uncertainty="0.5e-3" reference="Koposov, Walker, Belokurov et al.; 2018; MNRAS; 479; 5343" referenceURL="https://scixplorer.org/abs/2018MNRAS.479.5343K"/>
       <radiusHalfLightAngular value="7.42" uncertaintyLow="0.54" uncertaintyHigh="0.62" comment="Major axis; the circularized radius is 6.64 (-0.43, +0.46) arcmin." reference="Koposov, Walker, Belokurov et al.; 2018; MNRAS; 479; 5343" referenceURL="https://scixplorer.org/abs/2018MNRAS.479.5343K"/>
-      <radiusHalfLight value="5.30e-05" uncertaintyLow="4.00e-06" uncertaintyHigh="4.00e-06" reference="Koposov, Walker, Belokurov et al.; 2018; MNRAS; 479; 5343" referenceURL="https://scixplorer.org/abs/2018MNRAS.479.5343K"/>
+      <radiusHalfLight value="5.30e-05" uncertaintyLow="4.00e-06" uncertaintyHigh="4.00e-06" comment="Azimuthally averaged." reference="Koposov, Walker, Belokurov et al.; 2018; MNRAS; 479; 5343" referenceURL="https://scixplorer.org/abs/2018MNRAS.479.5343K"/>
       <positionAngle value="97.0" uncertainty="14.0" reference="Koposov, Walker, Belokurov et al.; 2018; MNRAS; 479; 5343" referenceURL="https://scixplorer.org/abs/2018MNRAS.479.5343K"/>
       <magnitudeAbsoluteV value="-4.71" uncertainty="0.08" reference="Koposov, Walker, Belokurov et al.; 2018; MNRAS; 479; 5343" referenceURL="https://scixplorer.org/abs/2018MNRAS.479.5343K"/>
       <massStellar value="6546.4" uncertaintyLow="465.0" uncertaintyHigh="500.6" reference="Koposov, Walker, Belokurov et al.; 2018; MNRAS; 479; 5343" referenceURL="https://scixplorer.org/abs/2018MNRAS.479.5343K" technique="M/L = 1 Msun/Lsun"/>
@@ -7606,7 +7606,7 @@
       <declinationDecimal value="-57.9991" uncertainty="0.0100" reference="Torrealba, Belokurov, Koposov et al.; 2018; MNRAS; 475; 5085" referenceURL="https://scixplorer.org/abs/2018MNRAS.475.5085T"/>
       <distanceHeliocentric value="36.2e-3" uncertainty="0.6e-3" reference="Torrealba, Belokurov, Koposov et al.; 2018; MNRAS; 475; 5085" referenceURL="https://scixplorer.org/abs/2018MNRAS.475.5085T"/>
       <radiusHalfLightAngular value="8.69" uncertainty="0.75" reference="Torrealba, Belokurov, Koposov et al.; 2018; MNRAS; 475; 5085" referenceURL="https://scixplorer.org/abs/2018MNRAS.475.5085T"/>
-      <radiusHalfLight value="9.20e-05" uncertaintyLow="8.00e-06" uncertaintyHigh="8.00e-06" reference="Torrealba, Belokurov, Koposov et al.; 2018; MNRAS; 475; 5085" referenceURL="https://scixplorer.org/abs/2018MNRAS.475.5085T"/>
+      <radiusHalfLight value="7.47e-05" uncertaintyLow="6.50e-06" uncertaintyHigh="6.50e-06" comment="Circularized (azimuthally averaged): the half-light radius along the major axis, 9.20e-05 Mpc, times sqrt(1-e), with ellipticity e = 0.34 from the same fit (Torrealba et al. 2018)." reference="Torrealba, Belokurov, Koposov et al.; 2018; MNRAS; 475; 5085" referenceURL="https://scixplorer.org/abs/2018MNRAS.475.5085T"/>
       <ellipticityProjected value="0.34" uncertainty="0.07" reference="Torrealba, Belokurov, Koposov et al.; 2018; MNRAS; 475; 5085" referenceURL="https://scixplorer.org/abs/2018MNRAS.475.5085T"/>
       <positionAngle value="170.0" uncertainty="9.0" reference="Torrealba, Belokurov, Koposov et al.; 2018; MNRAS; 475; 5085" referenceURL="https://scixplorer.org/abs/2018MNRAS.475.5085T"/>
       <massNeutralHydrogen reference="Putman, Zheng, Price-Whelan et al.; 2021; ApJ; 913; 53" referenceURL="https://scixplorer.org/abs/2021ApJ...913...53P">
@@ -7737,7 +7737,7 @@
       <ellipticityProjected value="0.24" uncertaintyLow="+0.24" uncertaintyHigh="0.27" reference="Laevens, Martin, Bernard et al.; 2015; ApJ; 813; 44" referenceURL="https://scixplorer.org/abs/2015ApJ...813...44L"/>
       <positionAngle value="70.0" uncertainty="28.0" reference="Laevens, Martin, Bernard et al.; 2015; ApJ; 813; 44" referenceURL="https://scixplorer.org/abs/2015ApJ...813...44L"/>
       <radiusHalfLightAngular value="2.7" uncertaintyLow="0.8" uncertaintyHigh="1.0" reference="Laevens, Martin, Bernard et al.; 2015; ApJ; 813; 44" referenceURL="https://scixplorer.org/abs/2015ApJ...813...44L"/>
-      <radiusHalfLight value="1.90e-05" uncertaintyLow="3.00e-06" uncertaintyHigh="4.00e-06" reference="Longeard, Martin, Starkenburg et al.; 2018; MNRAS; 480; 2609" referenceURL="https://scixplorer.org/abs/2018MNRAS.480.2609L"/>
+      <radiusHalfLight value="1.66e-05" uncertaintyLow="2.62e-06" uncertaintyHigh="3.49e-06" comment="Circularized (azimuthally averaged): the half-light radius along the major axis, 1.90e-05 Mpc, times sqrt(1-e), with ellipticity e = 0.24 from Laevens et al. (2015), as no ellipticity is given with this radius." reference="Longeard, Martin, Starkenburg et al.; 2018; MNRAS; 480; 2609" referenceURL="https://scixplorer.org/abs/2018MNRAS.480.2609L"/>
       <properMotionRightAscension value="116.5" uncertainty="26.0" reference="Kallivayalil, Sales, Zivick et al.; 2018; ApJ; 867; 19" referenceURL="https://scixplorer.org/abs/2018ApJ...867...19K"/>
       <properMotionDeclination value="86.6" uncertainty="27.0" reference="Kallivayalil, Sales, Zivick et al.; 2018; ApJ; 867; 19" referenceURL="https://scixplorer.org/abs/2018ApJ...867...19K"/>
       <classification value="galaxy" reference="Cerny, Li, Pace et al.; 2026; arXiv; arXiv:2602.17652" referenceURL="https://scixplorer.org/abs/2026arXiv260217652C"/>
@@ -7783,7 +7783,7 @@
       <distanceHeliocentric value="73.1e-3" uncertaintyLow="0.7e-3" uncertaintyHigh="1.1e-3" reference="Longeard, Martin, Starkenburg et al.; 2020; MNRAS; 491; 356" referenceURL="https://scixplorer.org/abs/2020MNRAS.491..356L"/>
       <massStellar value="16293.0" uncertaintyLow="1433.6" uncertaintyHigh="1571.9" reference="Longeard, Martin, Starkenburg et al.; 2020; MNRAS; 491; 356" referenceURL="https://scixplorer.org/abs/2020MNRAS.491..356L" technique="M/L = 1 Msun/Lsun"/>
       <radiusHalfLightAngular value="1.82" uncertaintyLow="0.08" uncertaintyHigh="0.09" reference="Richstein, Kallivayalil, Simon et al.; 2024; ApJ; 967; 72" referenceURL="https://scixplorer.org/abs/2024ApJ...967...72R"/>
-      <radiusHalfLight value="3.65e-05" uncertaintyLow="4.04e-06" uncertaintyHigh="3.65e-06" reference="Richstein, Kallivayalil, Simon et al.; 2024; ApJ; 967; 72" referenceURL="https://scixplorer.org/abs/2024ApJ...967...72R"/>
+      <radiusHalfLight value="3.65e-05" uncertaintyLow="4.04e-06" uncertaintyHigh="3.65e-06" comment="Azimuthally averaged." reference="Richstein, Kallivayalil, Simon et al.; 2024; ApJ; 967; 72" referenceURL="https://scixplorer.org/abs/2024ApJ...967...72R"/>
       <magnitudeAbsoluteV value="-5.37" uncertaintyLow="0.23" uncertaintyHigh="0.19" reference="Richstein, Kallivayalil, Simon et al.; 2024; ApJ; 967; 72" referenceURL="https://scixplorer.org/abs/2024ApJ...967...72R"/>
       <massDynamicalHalfLightRadius value="100000" uncertaintyLow="70000" uncertaintyHigh="50000" reference="Richstein, Kallivayalil, Simon et al.; 2024; ApJ; 967; 72" referenceURL="https://scixplorer.org/abs/2024ApJ...967...72R"/>
       <metallicityStellar value="-2.28" uncertainty="0.03" reference="Longeard, Martin, Starkenburg et al.; 2020; MNRAS; 491; 356" referenceURL="https://scixplorer.org/abs/2020MNRAS.491..356L"/>
@@ -7989,7 +7989,7 @@
       <rightAscensionDecimal value="189.5908" uncertainty="0.0026" reference="Casey, Mutlu-Pakdil, Sand et al.; 2025; ApJ; 984; 148" referenceURL="https://scixplorer.org/abs/2025ApJ...984..148C"/>
       <declinationDecimal value="-40.9043" uncertainty="0.0029" reference="Casey, Mutlu-Pakdil, Sand et al.; 2025; ApJ; 984; 148" referenceURL="https://scixplorer.org/abs/2025ApJ...984..148C"/>
       <radiusHalfLightAngular value="2.60" uncertainty="0.30" reference="Casey, Mutlu-Pakdil, Sand et al.; 2025; ApJ; 984; 148" referenceURL="https://scixplorer.org/abs/2025ApJ...984..148C"/>
-      <radiusHalfLight value="72.6e-6" uncertainty="9.2e-6" reference="Casey, Mutlu-Pakdil, Sand et al.; 2025; ApJ; 984; 148" referenceURL="https://scixplorer.org/abs/2025ApJ...984..148C"/>
+      <radiusHalfLight value="72.6e-6" uncertainty="9.2e-6" comment="Azimuthally averaged." reference="Casey, Mutlu-Pakdil, Sand et al.; 2025; ApJ; 984; 148" referenceURL="https://scixplorer.org/abs/2025ApJ...984..148C"/>
       <ellipticityProjected value="0.36" uncertainty="0.05" reference="Casey, Mutlu-Pakdil, Sand et al.; 2025; ApJ; 984; 148" referenceURL="https://scixplorer.org/abs/2025ApJ...984..148C"/>
       <positionAngle value="10" uncertainty="4" reference="Casey, Mutlu-Pakdil, Sand et al.; 2025; ApJ; 984; 148" referenceURL="https://scixplorer.org/abs/2025ApJ...984..148C"/>
       <distanceModulus value="20.39" uncertainty="0.08" reference="Casey, Mutlu-Pakdil, Sand et al.; 2025; ApJ; 984; 148" referenceURL="https://scixplorer.org/abs/2025ApJ...984..148C"/>
@@ -8076,7 +8076,7 @@
       <declinationDecimal value="-63.319" uncertaintyLow="0.005" uncertaintyHigh="0.006" reference="Tan, Cerny, Pace et al.; 2026; ApJ; 1000; 46" referenceURL="https://scixplorer.org/abs/2026ApJ..1000...46T"/>
       <rightAscensionDecimal value="104.046" uncertaintyLow="0.015" uncertaintyHigh="0.012" reference="Tan, Cerny, Pace et al.; 2026; ApJ; 1000; 46" referenceURL="https://scixplorer.org/abs/2026ApJ..1000...46T"/>
       <radiusHalfLightAngular value="1.19" uncertaintyLow="0.38" uncertaintyHigh="0.56" reference="Tan, Cerny, Pace et al.; 2026; ApJ; 1000; 46" referenceURL="https://scixplorer.org/abs/2026ApJ..1000...46T"/>
-      <radiusHalfLight value="40.0e-6" uncertaintyLow="10.0e-6" uncertaintyHigh="10.0e-6" reference="Tan, Cerny, Pace et al.; 2026; ApJ; 1000; 46" referenceURL="https://scixplorer.org/abs/2026ApJ..1000...46T"/>
+      <radiusHalfLight value="40.0e-6" uncertaintyLow="10.0e-6" uncertaintyHigh="10.0e-6" comment="Azimuthally averaged." reference="Tan, Cerny, Pace et al.; 2026; ApJ; 1000; 46" referenceURL="https://scixplorer.org/abs/2026ApJ..1000...46T"/>
       <ellipticityProjected value="0.21" uncertaintyLow="0.21" uncertaintyHigh="0.27" reference="Tan, Cerny, Pace et al.; 2026; ApJ; 1000; 46" referenceURL="https://scixplorer.org/abs/2026ApJ..1000...46T"/>
       <positionAngle value="117" uncertaintyLow="68" uncertaintyHigh="63" reference="Tan, Cerny, Pace et al.; 2026; ApJ; 1000; 46" referenceURL="https://scixplorer.org/abs/2026ApJ..1000...46T"/>
       <distanceModulus value="20.1" uncertaintyLow="0.2" uncertaintyHigh="0.1" reference="Tan, Cerny, Pace et al.; 2026; ApJ; 1000; 46" referenceURL="https://scixplorer.org/abs/2026ApJ..1000...46T"/>
@@ -8100,7 +8100,7 @@
       <declinationDecimal value="-41.428" uncertaintyLow="0.003" uncertaintyHigh="0.004" reference="Tan, Cerny, Pace et al.; 2026; ApJ; 1000; 46" referenceURL="https://scixplorer.org/abs/2026ApJ..1000...46T"/>
       <rightAscensionDecimal value="26.711" uncertaintyLow="0.009" uncertaintyHigh="0.008" reference="Tan, Cerny, Pace et al.; 2026; ApJ; 1000; 46" referenceURL="https://scixplorer.org/abs/2026ApJ..1000...46T"/>
       <radiusHalfLightAngular value="0.59" uncertaintyLow="0.26" uncertaintyHigh="0.42" reference="Tan, Cerny, Pace et al.; 2026; ApJ; 1000; 46" referenceURL="https://scixplorer.org/abs/2026ApJ..1000...46T"/>
-      <radiusHalfLight value="19.0e-6" uncertaintyLow="8.0e-6" uncertaintyHigh="14.0e-6" reference="Tan, Cerny, Pace et al.; 2026; ApJ; 1000; 46" referenceURL="https://scixplorer.org/abs/2026ApJ..1000...46T"/>
+      <radiusHalfLight value="19.0e-6" uncertaintyLow="8.0e-6" uncertaintyHigh="14.0e-6" comment="Azimuthally averaged." reference="Tan, Cerny, Pace et al.; 2026; ApJ; 1000; 46" referenceURL="https://scixplorer.org/abs/2026ApJ..1000...46T"/>
       <ellipticityProjected value="0.52" uncertaintyLow="0.45" uncertaintyHigh="0.18" reference="Tan, Cerny, Pace et al.; 2026; ApJ; 1000; 46" referenceURL="https://scixplorer.org/abs/2026ApJ..1000...46T"/>
       <positionAngle value="89.0" uncertaintyLow="40.0" uncertaintyHigh="37.0" reference="Tan, Cerny, Pace et al.; 2026; ApJ; 1000; 46" referenceURL="https://scixplorer.org/abs/2026ApJ..1000...46T"/>
       <distanceModulus value="20.3" uncertaintyLow="0.1" uncertaintyHigh="0.2" reference="Tan, Cerny, Pace et al.; 2026; ApJ; 1000; 46" referenceURL="https://scixplorer.org/abs/2026ApJ..1000...46T"/>
