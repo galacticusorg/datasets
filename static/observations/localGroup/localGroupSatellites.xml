@@ -5,24 +5,24 @@
     <galaxy name="DELVE 6">
       <alias value="DELVE J0212-6603"/>
       <discoverySurvey value="DELVE DR2" reference="Cerny, Drlica-Wagner, Li et al.; 2023; ApJL; 953; L21" referenceURL="https://scixplorer.org/abs/2023ApJ...953L..21C"/>
-      <rightAscensionDecimal value="33.070" uncertaintyLow="0.004" uncertaintyHigh="0.003" reference="Cerny, Drlica-Wagner, Li et al.; 2023; ApJL; 953; L21" referenceURL="https://scixplorer.org/abs/2023ApJ...953L..21C"/>
-      <declinationDecimal value="-66.056" uncertainty="0.002" reference="Cerny, Drlica-Wagner, Li et al.; 2023; ApJL; 953; L21" referenceURL="https://scixplorer.org/abs/2023ApJ...953L..21C"/>
+      <rightAscensionDecimal value="33.068" uncertainty="0.001" reference="Muller, Santiago, Cerny; 2026; arXiv; arXiv:2612.26555" referenceURL="https://scixplorer.org/abs/arXiv:2612.26555"/>
+      <declinationDecimal value="-66.055" uncertainty="0.001" reference="Muller, Santiago, Cerny; 2026; arXiv; arXiv:2612.26555" referenceURL="https://scixplorer.org/abs/arXiv:2612.26555"/>
       <distanceModulus value="19.51" uncertaintyLow="0.12" uncertaintyHigh="0.04" uncertaintySystematic="0.1" reference="Cerny, Drlica-Wagner, Li et al.; 2023; ApJL; 953; L21" referenceURL="https://scixplorer.org/abs/2023ApJ...953L..21C"/>
       <distanceHeliocentric value="0.080" uncertaintyLow="0.004" uncertaintyHigh="0.002" uncertaintySystematic="0.004" reference="Cerny, Drlica-Wagner, Li et al.; 2023; ApJL; 953; L21" referenceURL="https://scixplorer.org/abs/2023ApJ...953L..21C"/>
-      <radiusHalfLightAngular value="0.43" uncertaintyLow="0.12" uncertaintyHigh="0.18" comment="Azimuthally averaged." reference="Cerny, Drlica-Wagner, Li et al.; 2023; ApJL; 953; L21" referenceURL="https://scixplorer.org/abs/2023ApJ...953L..21C"/>
-      <radiusHalfLight value="10.0e-6" uncertaintyLow="3.0e-6" uncertaintyHigh="4.0e-6" comment="Azimuthally averaged; does not include the systematic uncertainty of the distance." reference="Cerny, Drlica-Wagner, Li et al.; 2023; ApJL; 953; L21" referenceURL="https://scixplorer.org/abs/2023ApJ...953L..21C"/>
+      <radiusHalfLightAngular value="0.34" uncertaintyLow="0.06" uncertaintyHigh="0.08" comment="From a circular Plummer fit to deeper Gemini/GMOS-S photometry." reference="Muller, Santiago, Cerny; 2026; arXiv; arXiv:2612.26555" referenceURL="https://scixplorer.org/abs/arXiv:2612.26555"/>
+      <radiusHalfLight value="7.98e-6" uncertaintyLow="1.37e-6" uncertaintyHigh="2.12e-6" comment="From a circular Plummer fit to deeper Gemini/GMOS-S photometry." reference="Muller, Santiago, Cerny; 2026; arXiv; arXiv:2612.26555" referenceURL="https://scixplorer.org/abs/arXiv:2612.26555"/>
       <ellipticityProjected reference="Cerny, Drlica-Wagner, Li et al.; 2023; ApJL; 953; L21" referenceURL="https://scixplorer.org/abs/2023ApJ...953L..21C">
         <limit value="0.56" confidenceLevel="95%" type="upper"/>
       </ellipticityProjected>
       <positionAngle value="14.0" uncertaintyLow="63.0" uncertaintyHigh="40.0" reference="Cerny, Drlica-Wagner, Li et al.; 2023; ApJL; 953; L21" referenceURL="https://scixplorer.org/abs/2023ApJ...953L..21C"/>
-      <ageStellar comment="From the isochrone fit; the spectroscopic confirmation of a blue horizontal branch member by Cerny et al. (2026) favours an ancient (13.5 Gyr) age." reference="Cerny, Drlica-Wagner, Li et al.; 2023; ApJL; 953; L21" referenceURL="https://scixplorer.org/abs/2023ApJ...953L..21C">
+      <ageStellar comment="From the isochrone fit; the spectroscopic confirmation of a blue horizontal branch member by Cerny et al. (2026) favours an ancient (13.5 Gyr) age. Muller et al. (2026; arXiv:2612.26555) find an age above 11.64 Gyr from deeper Gemini/GMOS-S photometry, but their posterior reaches the limit of the isochrone grid." reference="Cerny, Drlica-Wagner, Li et al.; 2023; ApJL; 953; L21" referenceURL="https://scixplorer.org/abs/2023ApJ...953L..21C">
         <limit value="9.8" confidenceLevel="95%" type="lower"/>
       </ageStellar>
-      <metallicityStellar technique="Isochrones" comment="From the isochrone fit. Cerny et al. (2026) measure [Fe/H] = -1.49 +/- 0.51 for the brightest of three spectroscopic members, too uncertain to distinguish a dwarf galaxy from a globular cluster." reference="Cerny, Drlica-Wagner, Li et al.; 2023; ApJL; 953; L21" referenceURL="https://scixplorer.org/abs/2023ApJ...953L..21C">
+      <metallicityStellar technique="Isochrones" comment="From the isochrone fit. Cerny et al. (2026) measure [Fe/H] = -1.49 +/- 0.51 for the brightest of three spectroscopic members, too uncertain to distinguish a dwarf galaxy from a globular cluster. Muller et al. (2026; arXiv:2612.26555) find [Fe/H] below -2.31 from deeper Gemini/GMOS-S photometry, but their posterior reaches the limit of the isochrone grid." reference="Cerny, Drlica-Wagner, Li et al.; 2023; ApJL; 953; L21" referenceURL="https://scixplorer.org/abs/2023ApJ...953L..21C">
         <limit value="-1.17" confidenceLevel="95%" type="upper"/>
       </metallicityStellar>
-      <magnitudeAbsoluteV value="-1.5" uncertaintyLow="0.6" uncertaintyHigh="0.4" comment="The uncertainty does not include that of the distance." reference="Cerny, Drlica-Wagner, Li et al.; 2023; ApJL; 953; L21" referenceURL="https://scixplorer.org/abs/2023ApJ...953L..21C"/>
-      <massStellar value="770.0" uncertaintyLow="270.0" uncertaintyHigh="480.0" technique="M/L = 2 Msun/Lsun" reference="Cerny, Li, Pace et al.; 2026; arXiv; arXiv:2602.17652" referenceURL="https://scixplorer.org/abs/2026arXiv260217652C"/>
+      <magnitudeAbsoluteV value="-1.6" uncertaintyLow="0.6" uncertaintyHigh="0.5" comment="Section IV.1 gives -1.63 +0.46/-0.56. The conclusions (Section V) quote values 0.25 mag brighter for both DELVE 6 and Reticulum III than Tables 2 and 3 and Section IV; the table value is used." reference="Muller, Santiago, Cerny; 2026; arXiv; arXiv:2612.26555" referenceURL="https://scixplorer.org/abs/arXiv:2612.26555"/>
+      <massStellar value="840.0" uncertaintyLow="77.0" uncertaintyHigh="82.0" technique="CMD modelling" comment="From synthetic color-magnitude diagrams with a Kroupa initial mass function." reference="Muller, Santiago, Cerny; 2026; arXiv; arXiv:2612.26555" referenceURL="https://scixplorer.org/abs/arXiv:2612.26555"/>
       <reddening value="0.036" comment="Mean over sources within the half-light radius, from the recalibrated Schlegel et al. (1998) map." reference="Cerny, Drlica-Wagner, Li et al.; 2023; ApJL; 953; L21" referenceURL="https://scixplorer.org/abs/2023ApJ...953L..21C"/>
       <velocityRadialHeliocentric value="171.4" uncertaintyLow="6.2" uncertaintyHigh="6.6" comment="Mean of three low signal-to-noise Magellan/IMACS members (two RGB stars and one blue horizontal branch star); one RGB star is offset in velocity and may be a binary." reference="Cerny, Li, Pace et al.; 2026; arXiv; arXiv:2602.17652" referenceURL="https://scixplorer.org/abs/2026arXiv260217652C"/>
       <properMotionRightAscension value="92.0" uncertainty="39.0" comment="Gaia DR3 mean of two spectroscopically confirmed members; the discovery paper gives (0.93, -1.28) +/- (0.39, 0.38) mas/yr from the same two stars." reference="Cerny, Li, Pace et al.; 2026; arXiv; arXiv:2602.17652" referenceURL="https://scixplorer.org/abs/2026arXiv260217652C"/>
@@ -30,11 +30,11 @@
       <comment value="About 20 kpc from the SMC and 35 kpc from the LMC, within recent estimates of the size of the LMC dark matter halo; the proper motion supports a possible association with the Magellanic Clouds, which would make it one of very few ancient star clusters of the SMC or LMC, though a distant Milky Way halo cluster cannot be ruled out. Classified as a star cluster at discovery from its small size; Cerny et al. (2026) find its classification unconstrained, with only three spectroscopic members." reference="Cerny, Li, Pace et al.; 2026; arXiv; arXiv:2602.17652" referenceURL="https://scixplorer.org/abs/2026arXiv260217652C"/>
       <classification value="ambiguous" reference="Cerny, Li, Pace et al.; 2026; arXiv; arXiv:2602.17652" referenceURL="https://scixplorer.org/abs/2026arXiv260217652C"/>
       <referencePrimary reference="Cerny, Drlica-Wagner, Li et al.; 2023; ApJL; 953; L21" referenceURL="https://scixplorer.org/abs/2023ApJ...953L..21C"/>
-      <declinationSexagesimal degrees="-66.000000000000" arcminutes="3.000000000000" arcseconds="21.599999999991"/>
-      <rightAscensionSexagesimal hours="2.000000000000" minutes="12.000000000000" seconds="16.800000000000"/>
-      <positionHeliocentricCartesian value="0.27207900E-01   0.17716314E-01   -0.73115405E-01" uncertaintyLow="0.13603950E-02   0.88581568E-03   0.36557702E-02" uncertaintyHigh="0.68019750E-03   0.44290784E-03   0.18278851E-02"/>
-      <distanceMilkyWay value="0.78499147E-01" uncertaintyLow="0.32666064E-02" uncertaintyHigh="0.16346432E-02"/>
-      <distanceM31 value="0.81220468E+00" uncertaintyLow="0.17558849E-01" uncertaintyHigh="0.17389221E-01"/>
+      <declinationSexagesimal degrees="-66.000000000000" arcminutes="3.000000000000" arcseconds="18.000000000025"/>
+      <rightAscensionSexagesimal hours="2.000000000000" minutes="12.000000000000" seconds="16.319999999999"/>
+      <positionHeliocentricCartesian value="0.27209588E-01   0.17716060E-01   -0.73114838E-01" uncertaintyLow="0.13604794E-02   0.88580301E-03   0.36557419E-02" uncertaintyHigh="0.68023969E-03   0.44290151E-03   0.18278710E-02"/>
+      <distanceMilkyWay value="0.78499162E-01" uncertaintyLow="0.32665632E-02" uncertaintyHigh="0.16346217E-02"/>
+      <distanceM31 value="0.81220315E+00" uncertaintyLow="0.17558847E-01" uncertaintyHigh="0.17389218E-01"/>
     </galaxy>
     <galaxy name="Leo Minor I">
       <alias value="DELVE J1057+2852"/>
@@ -986,22 +986,26 @@
     <galaxy name="DES J0345-6026">
       <census value="DELVE-MW-I" classification="dwarf" reference="Tan, Drlica-Wagner, Pace et al.; 2026; ApJ; 1000; 87" referenceURL="https://scixplorer.org/abs/2026ApJ..1000...87T" />
       <discoverySurvey value="DES"/>
-      <declinationSexagesimal degrees="-60" arcminutes="27" arcseconds="0"/>
-      <rightAscensionSexagesimal hours="3" minutes="45" seconds="26"/>
-      <distanceHeliocentric value="0.092" uncertainty="0.013"/>
-      <distanceModulus value="19.81" uncertainty="0.31"/>
-      <declinationDecimal value="-60.450000000000"/>
-      <rightAscensionDecimal value="56.358333333333"/>
-      <massStellar value="1786.5" uncertaintyLow="418.8" uncertaintyHigh="547.0" technique="M/L = 1 Msun/Lsun"/>
+      <declinationSexagesimal degrees="-60.000000000000" arcminutes="27.000000000000" arcseconds="25.200000000003"/>
+      <rightAscensionSexagesimal hours="3.000000000000" minutes="45.000000000000" seconds="26.160000000000"/>
+      <distanceHeliocentric value="0.0904" uncertaintyLow="0.0061" uncertaintyHigh="0.0008" comment="From an isochrone fit (alpha-enhanced BaSTI) to deeper Gemini/GMOS-S photometry." reference="Muller, Santiago, Cerny; 2026; arXiv; arXiv:2612.26555" referenceURL="https://scixplorer.org/abs/arXiv:2612.26555"/>
+      <distanceModulus value="19.78" uncertaintyLow="0.15" uncertaintyHigh="0.02" comment="From an isochrone fit (alpha-enhanced BaSTI) to deeper Gemini/GMOS-S photometry." reference="Muller, Santiago, Cerny; 2026; arXiv; arXiv:2612.26555" referenceURL="https://scixplorer.org/abs/arXiv:2612.26555"/>
+      <declinationDecimal value="-60.457" uncertainty="0.002" reference="Muller, Santiago, Cerny; 2026; arXiv; arXiv:2612.26555" referenceURL="https://scixplorer.org/abs/arXiv:2612.26555"/>
+      <rightAscensionDecimal value="56.359" uncertainty="0.002" reference="Muller, Santiago, Cerny; 2026; arXiv; arXiv:2612.26555" referenceURL="https://scixplorer.org/abs/arXiv:2612.26555"/>
+      <massStellar value="3511.0" uncertaintyLow="121.0" uncertaintyHigh="132.0" technique="CMD modelling" comment="From synthetic color-magnitude diagrams with a Kroupa initial mass function." reference="Muller, Santiago, Cerny; 2026; arXiv; arXiv:2612.26555" referenceURL="https://scixplorer.org/abs/arXiv:2612.26555"/>
       <massNeutralHydrogen reference="Putman, Zheng, Price-Whelan et al.; 2021; ApJ; 913; 53" referenceURL="https://scixplorer.org/abs/2021ApJ...913...53P">
         <limit value="1.0000e+03" confidenceLevel="99.999971%" type="upper"/>
       </massNeutralHydrogen>
-      <radiusHalfLight value="6.4e-05" uncertainty="2.4e-05" comment="Azimuthally averaged."/>
-      <ellipticityProjected>
-        <limit value="0.4" confidenceLevel="84%" type="upper"/>
+      <radiusHalfLight value="59.12e-6" uncertaintyLow="9.15e-6" uncertaintyHigh="7.20e-6" comment="Semi-major axis of an elliptical Plummer fit to deeper Gemini/GMOS-S photometry, not circularized; the ellipticity is below 0.28." reference="Muller, Santiago, Cerny; 2026; arXiv; arXiv:2612.26555" referenceURL="https://scixplorer.org/abs/arXiv:2612.26555"/>
+      <ellipticityProjected comment="The confidence level of the limit is not stated." reference="Muller, Santiago, Cerny; 2026; arXiv; arXiv:2612.26555" referenceURL="https://scixplorer.org/abs/arXiv:2612.26555">
+        <limit value="0.28" confidenceLevel="unknown" type="upper"/>
       </ellipticityProjected>
-      <magnitudeAbsoluteV value="-3.3" uncertainty="0.29"/>
-      <radiusHalfLightAngular value="2.4" uncertaintyLow="0.8" uncertaintyHigh="0.9"/>
+      <magnitudeAbsoluteV value="-3.4" uncertainty="0.2" comment="Section IV.2 gives -3.39 +0.23/-0.22. The conclusions (Section V) quote values 0.25 mag brighter for both DELVE 6 and Reticulum III than Tables 2 and 3 and Section IV; the table value is used." reference="Muller, Santiago, Cerny; 2026; arXiv; arXiv:2612.26555" referenceURL="https://scixplorer.org/abs/arXiv:2612.26555"/>
+      <metallicityStellar value="-1.75" uncertaintyLow="0.07" uncertaintyHigh="0.13" technique="Isochrones" comment="From an isochrone fit (alpha-enhanced BaSTI) to deeper Gemini/GMOS-S photometry." reference="Muller, Santiago, Cerny; 2026; arXiv; arXiv:2612.26555" referenceURL="https://scixplorer.org/abs/arXiv:2612.26555"/>
+      <ageStellar comment="From the isochrone fit; the confidence level of the limit is not stated." reference="Muller, Santiago, Cerny; 2026; arXiv; arXiv:2612.26555" referenceURL="https://scixplorer.org/abs/arXiv:2612.26555">
+        <limit value="12.49" confidenceLevel="unknown" type="lower"/>
+      </ageStellar>
+      <radiusHalfLightAngular value="2.25" uncertaintyLow="0.21" uncertaintyHigh="0.25" comment="Semi-major axis of an elliptical Plummer fit to deeper Gemini/GMOS-S photometry, not circularized; the ellipticity is below 0.28." reference="Muller, Santiago, Cerny; 2026; arXiv; arXiv:2612.26555" referenceURL="https://scixplorer.org/abs/arXiv:2612.26555"/>
       <latitudeGalactic value="-45.65"/>
       <longitudeGalactic value="273.88"/>
       <referencePrimary reference="Drlica-Wagner, Bechtol, Rykoff et al.; 2015; ApJ; 813; 109" referenceURL="https://scixplorer.org/abs/2015ApJ...813..109D"/>
@@ -1018,9 +1022,9 @@
       <properMotionDeclination value="-9" uncertainty="20" reference="McConnachie &amp; Venn; 2020; AJ; 160; 124" referenceURL="https://scixplorer.org/abs/2020AJ....160..124M"/>
       <properMotionRightAscension value="36" uncertainty="14" reference="McConnachie &amp; Venn; 2020; RNAAS; 4; 229" referenceURL="https://scixplorer.org/abs/2020RNAAS...4..229M"/>
       <properMotionDeclination value="5" uncertaintyLow="25" uncertaintyHigh="19" reference="McConnachie &amp; Venn; 2020; RNAAS; 4; 229" referenceURL="https://scixplorer.org/abs/2020RNAAS...4..229M"/>
-      <positionHeliocentricCartesian value="0.25136415E-01   0.37773722E-01  -0.80033159E-01" uncertainty="0.35518848E-02   0.53375911E-02   0.11309033E-01"/>
-      <distanceMilkyWay value="0.91970671E-01" uncertainty="0.97560032E-02"/>
-      <distanceM31 value="0.81664247E+00" uncertainty="0.19386828E-01"/>
+      <positionHeliocentricCartesian value="0.24693506E-01   0.37109076E-01   -0.78646725E-01" uncertaintyLow="0.16662653E-02   0.25040416E-02   0.53069139E-02" uncertaintyHigh="0.21852660E-03   0.32839890E-03   0.69598871E-03"/>
+      <distanceMilkyWay value="0.90376380E-01" uncertaintyLow="0.45756837E-02" uncertaintyHigh="0.60639354E-03"/>
+      <distanceM31 value="0.81598916E+00" uncertaintyLow="0.17831893E-01" uncertaintyHigh="0.17376709E-01"/>
     </galaxy>
     <galaxy name="DES J2337-6316">
       <census value="DELVE-MW-I" classification="dwarf" reference="Tan, Drlica-Wagner, Pace et al.; 2026; ApJ; 1000; 87" referenceURL="https://scixplorer.org/abs/2026ApJ..1000...87T" />
