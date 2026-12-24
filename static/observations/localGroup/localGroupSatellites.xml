@@ -2578,33 +2578,6 @@
       <distanceMilkyWay value="0.77670973E+00" uncertaintyLow="0.14655905E-01" uncertaintyHigh="0.15353797E-01"/>
       <distanceM31 value="0.11669000E-01" uncertaintyLow="0.21755341E-01" uncertaintyHigh="0.22186792E-01"/>
     </galaxy>
-    <galaxy name="Pisces A">
-      <declinationSexagesimal degrees="+10" arcminutes="48" arcseconds="47.01"/>
-      <discoverySurvey value="GALFA-HI" reference="Peek, Heiles, Douglas et al.; 2011; ApJS; 194; 20" referenceURL="https://scixplorer.org/abs/2011ApJS..194...20P" DOI="doi:10.1088/0067-0049/194/2/20"/>
-      <rightAscensionSexagesimal hours="00" minutes="14" seconds="46"/>
-      <distanceHeliocentric value="2.6" uncertainty="0.9"/>
-      <rightAscensionDecimal value="3.691666666667"/>
-      <distanceModulus value="27.074866739854" uncertainty="0.751663526371"/>
-      <declinationDecimal value="10.813058333333"/>
-      <massStellar value="753500" uncertainty="466500"/>
-      <massNeutralHydrogen value="2119500" uncertainty="1310500"/>
-      <radiusHalfLight value="9.15e-05" uncertainty="3.15e-05"/>
-      <radiusHalfLightAngular value="0.122" uncertainty="0.00333" comment="Converted to arcminutes from the published value in arcseconds."/>
-      <latitudeGalactic value="-51.03"/>
-      <longitudeGalactic value="108.52"/>
-      <velocityRadialHeliocentric value="236" uncertainty="0.5"/>
-      <positionAngle value="111" uncertainty="3"/>
-      <membership value="N"/>
-      <magnitudeAbsoluter value="-9.8" uncertainty="0.8"/>
-      <magnitudeApparentg value="17.52" uncertainty="0.09"/>
-      <magnitudeApparentr value="17.35" uncertainty="0.05"/>
-      <referencePrimary reference="Tollerud, Geha, Grcevich et al.; 2015; ApJL; 798; L21" referenceURL="https://scixplorer.org/abs/2015ApJ...798L..21T"/>
-      <comment value="Distance based quantities are the mean of those derived assuming the &apos;Hubble flow&apos; and &apos;Nearby&apos; methods."/>
-      <classification value="galaxy"/>
-      <positionHeliocentricCartesian value="0.25485365E+01   0.16443425E+00   0.48777348E+00" uncertainty="0.88218572E+00   0.56919547E-01   0.16884467E+00"/>
-      <distanceMilkyWay value="0.26016666E+01" uncertainty="0.86492081E+00"/>
-      <distanceM31 value="0.19712073E+01" uncertainty="0.88194277E+00"/>
-    </galaxy>
     <galaxy name="IC 5152">
       <discoverySurvey value="classical"/>
       <declinationSexagesimal degrees="-51" arcminutes="17" arcseconds="47" reference="Tully et al. 2006"/>
@@ -6442,33 +6415,6 @@
       <positionHeliocentricCartesian value="0.48151172E+00   0.70248539E-01   0.55018348E+00" uncertaintyLow="0.13111279E-01   0.19128261E-02   0.14981170E-01" uncertaintyHigh="0.13766843E-01   0.20084674E-02   0.15730229E-01"/>
       <distanceMilkyWay value="0.73853114E+00" uncertaintyLow="0.14129308E-01" uncertaintyHigh="0.14835762E-01"/>
       <distanceM31 value="0.10962733E+00" uncertaintyLow="0.21185412E-01" uncertaintyHigh="0.21558850E-01"/>
-    </galaxy>
-    <galaxy name="Pisces B">
-      <declinationSexagesimal degrees="+11" arcminutes="07" arcseconds="18.22"/>
-      <discoverySurvey value="GALFA-HI" reference="Peek, Heiles, Douglas et al.; 2011; ApJS; 194; 20" referenceURL="https://scixplorer.org/abs/2011ApJS..194...20P" DOI="doi:10.1088/0067-0049/194/2/20"/>
-      <rightAscensionSexagesimal hours="01" minutes="19" seconds="11.7"/>
-      <distanceHeliocentric value="6.2" uncertainty="2.7"/>
-      <rightAscensionDecimal value="19.798750000000"/>
-      <distanceModulus value="28.961958447491" uncertainty="0.945641210596"/>
-      <declinationDecimal value="11.121727777778"/>
-      <massStellar value="4665000" uncertainty="3415000"/>
-      <massNeutralHydrogen value="17380000" uncertainty="12720000"/>
-      <radiusHalfLight value="0.000168" uncertainty="7.3e-05"/>
-      <radiusHalfLightAngular value="0.0933" uncertainty="0.00333" comment="Converted to arcminutes from the published value in arcseconds."/>
-      <latitudeGalactic value="-51.16"/>
-      <longitudeGalactic value="133.83"/>
-      <velocityRadialHeliocentric value="615" uncertainty="1"/>
-      <positionAngle value="156" uncertainty="1"/>
-      <membership value="N"/>
-      <magnitudeAbsoluter value="-11.7" uncertainty="1"/>
-      <magnitudeApparentg value="17.45" uncertainty="0.12"/>
-      <magnitudeApparentr value="17.18" uncertainty="0.07"/>
-      <referencePrimary reference="Tollerud, Geha, Grcevich et al.; 2015; ApJL; 798; L21" referenceURL="https://scixplorer.org/abs/2015ApJ...798L..21T"/>
-      <comment value="Distance based quantities are the mean of those derived assuming the &apos;Hubble flow&apos; and &apos;Nearby&apos; methods."/>
-      <classification value="galaxy"/>
-      <positionHeliocentricCartesian value="0.57239509E+01   0.20606081E+01   0.11959433E+01" uncertainty="0.24926883E+01   0.89736158E+00   0.52081402E+00"/>
-      <distanceMilkyWay value="0.62035988E+01" uncertainty="0.23216953E+01"/>
-      <distanceM31 value="0.55450518E+01" uncertainty="0.23355331E+01"/>
     </galaxy>
     <galaxy name="DDO 99">
       <discoverySurvey value="classical"/>

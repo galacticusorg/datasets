@@ -38,6 +38,25 @@ The `HDF5-Diff` GitHub Actions workflow runs the same diff on PRs and posts the 
 
 `static/observations/localGroup/localGroupSatellites.xml` is validated against `localGroupSatellites.xsd` on every PR (`Validate-Local-Group-DB` workflow), and its bibliographic references are refreshed weekly against NASA ADS by `Update-Local-Group-DB`. Python dependencies for both workflows are pinned in `static/observations/localGroup/requirements.txt`.
 
+### Which galaxies are included
+
+The database covers the Local Group and the surrounding Local Volume out to **3 Mpc from the Milky Way**. This keeps the
+Local Group's own Hubble flow, which ends at about 2.6 Mpc, and stops short of the nearest neighboring groups (IC 342, M81,
+NGC 253 and Centaurus A, at 3.3-3.7 Mpc). It also matches the "within 3 Mpc" sample of McConnachie (2012), from which
+the database was built.
+
+- **Distance limit.** A galaxy is included if the central value of its distance from the Milky Way (`distanceMilkyWay`) is
+  at most 3 Mpc. The limit is measured from the Milky Way rather than from the Local Group barycenter, whose published
+  positions differ by about 0.1 Mpc depending on the assumed M31/Milky Way mass ratio.
+- **Distance quality.** A galaxy is added only once it has a distance measured from resolved stars: the tip of the red
+  giant branch, RR Lyrae stars, Cepheids, the horizontal branch, or fitting of the color-magnitude diagram. Galaxies with
+  only Hubble-flow, surface-brightness-fluctuation or morphological distances wait for one.
+- **Stability.** A galaxy already in the database stays if a revised distance moves it slightly beyond 3 Mpc; record the
+  revision in a comment. This avoids entries churning at the boundary.
+- **Same treatment.** Galaxies beyond the Local Group are recorded with the same properties and conventions as satellites.
+  Analyses that need only satellites select them by distance (Galacticus' Local Group analyses select on
+  `distanceMilkyWay`).
+
 ## License and upstream sources
 
 This repository is released under the MIT License (see `LICENSE`).
