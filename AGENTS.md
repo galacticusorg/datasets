@@ -47,6 +47,10 @@ blobs, one round trip at a time.
   against its XSD on every PR, and its references are refreshed weekly by a
   workflow. Validate locally before pushing, with the dependencies in that
   directory's `requirements.txt`.
+- **Which galaxies belong in that database:** those within 3 Mpc of the Milky
+  Way (central value of `distanceMilkyWay`) that have a distance from resolved
+  stars (TRGB, RR Lyrae, Cepheids, horizontal branch or CMD fitting). See
+  *Which galaxies are included* in `README.md` before adding or removing one.
 - Keep XML files ASCII (write `&amp;`, `&lt;` and so on), and use US English
   spelling in descriptions and comments.
 
