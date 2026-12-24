@@ -3924,6 +3924,149 @@
       <distanceMilkyWay value="0.17415276E+01"/>
       <distanceM31 value="0.21595466E+01"/>
     </galaxy>
+    <galaxy name="NGC 404">
+      <alias value="UGC 718"/>
+      <alias value="PGC 4126"/>
+      <discoverySurvey value="classical"/>
+      <rightAscensionDecimal value="17.36208" reference="Karachentsev, Makarov &amp; Kaisina; 2013; AJ; 145; 101" referenceURL="https://scixplorer.org/abs/2013AJ....145..101K"/>
+      <declinationDecimal value="35.71750" reference="Karachentsev, Makarov &amp; Kaisina; 2013; AJ; 145; 101" referenceURL="https://scixplorer.org/abs/2013AJ....145..101K"/>
+      <distanceModulus value="27.32" uncertaintyLow="0.02" uncertaintyHigh="0.02" comment="Tip of the red giant branch in HST/WFPC2 imaging (program 11986), from the EDD CMDs/TRGB catalog with the Cosmicflows-4 zero point (0.05 mag fainter than Rizzi et al. 2007; catalog version of 2026-12-06). Earlier reductions give 3.05 Mpc (Karachentsev et al. 2013)." reference="Anand, Rizzi, Tully et al.; 2021; AJ; 162; 80" referenceURL="https://scixplorer.org/abs/2021AJ....162...80A"/>
+      <distanceHeliocentric value="2.91" uncertaintyLow="0.03" uncertaintyHigh="0.03" comment="Computed from the distance modulus." reference="Anand, Rizzi, Tully et al.; 2021; AJ; 162; 80" referenceURL="https://scixplorer.org/abs/2021AJ....162...80A"/>
+      <reddening value="0.051" comment="Schlafly &amp; Finkbeiner (2011), as adopted for the distance." reference="Anand, Rizzi, Tully et al.; 2021; AJ; 162; 80" referenceURL="https://scixplorer.org/abs/2021AJ....162...80A"/>
+      <velocityRadialHeliocentric value="-50.0" comment="Compiled value; no uncertainty is given." reference="Karachentsev, Makarov &amp; Kaisina; 2013; AJ; 145; 101" referenceURL="https://scixplorer.org/abs/2013AJ....145..101K"/>
+      <massNeutralHydrogen value="7.75e7" comment="Quoted as log M = 7.93 at 3.05 Mpc, scaled to the distance adopted here; no uncertainty is given." reference="Karachentsev, Makarov &amp; Kaisina; 2013; AJ; 145; 101" referenceURL="https://scixplorer.org/abs/2013AJ....145..101K"/>
+      <comment value="A gas-bearing lenticular (S0) dwarf, seen just 7 arcmin from the bright star beta Andromedae (Mirach). It lies close to the 3 Mpc limit." reference="Anand, Rizzi, Tully et al.; 2021; AJ; 162; 80" referenceURL="https://scixplorer.org/abs/2021AJ....162...80A"/>
+      <classification value="galaxy" reference="Anand, Rizzi, Tully et al.; 2021; AJ; 162; 80" referenceURL="https://scixplorer.org/abs/2021AJ....162...80A"/>
+      <referencePrimary reference="Anand, Rizzi, Tully et al.; 2021; AJ; 162; 80" referenceURL="https://scixplorer.org/abs/2021AJ....162...80A"/>
+      <declinationSexagesimal degrees="35.000000000000" arcminutes="43.000000000000" arcseconds="3.000000000004"/>
+      <rightAscensionSexagesimal hours="1.000000000000" minutes="9.000000000000" seconds="26.900000000000"/>
+      <positionHeliocentricCartesian value="0.22549975E+01   0.70503489E+00   0.16988266E+01" uncertainty="0.23247397E-01   0.72684009E-02   0.17513677E-01"/>
+      <distanceMilkyWay value="0.29144541E+01" uncertainty="0.20773469E-01"/>
+      <distanceM31 value="0.21364384E+01" uncertainty="0.26928478E-01"/>
+    </galaxy>
+    <galaxy name="NGC 1560">
+      <alias value="UGC 3060"/>
+      <alias value="PGC 15488"/>
+      <discoverySurvey value="classical"/>
+      <rightAscensionDecimal value="68.20792" reference="Karachentsev, Makarov &amp; Kaisina; 2013; AJ; 145; 101" referenceURL="https://scixplorer.org/abs/2013AJ....145..101K"/>
+      <declinationDecimal value="71.88111" reference="Karachentsev, Makarov &amp; Kaisina; 2013; AJ; 145; 101" referenceURL="https://scixplorer.org/abs/2013AJ....145..101K"/>
+      <distanceModulus value="27.33" uncertaintyLow="0.14" uncertaintyHigh="0.14" comment="Tip of the red giant branch in HST/WFPC2 imaging (program 8192), from the EDD CMDs/TRGB catalog with the Cosmicflows-4 zero point (0.05 mag fainter than Rizzi et al. 2007; catalog version of 2026-12-06). Earlier reductions give 3.26 Mpc (Jacobs et al. 2009) and 3.45 Mpc (Karachentsev et al. 2013); the revised value uses a larger extinction." reference="Anand, Rizzi, Tully et al.; 2021; AJ; 162; 80" referenceURL="https://scixplorer.org/abs/2021AJ....162...80A"/>
+      <distanceHeliocentric value="2.92" uncertaintyLow="0.18" uncertaintyHigh="0.20" comment="Computed from the distance modulus." reference="Anand, Rizzi, Tully et al.; 2021; AJ; 162; 80" referenceURL="https://scixplorer.org/abs/2021AJ....162...80A"/>
+      <reddening value="0.167" comment="Schlafly &amp; Finkbeiner (2011), as adopted for the distance." reference="Anand, Rizzi, Tully et al.; 2021; AJ; 162; 80" referenceURL="https://scixplorer.org/abs/2021AJ....162...80A"/>
+      <velocityRadialHeliocentric value="-36.0" comment="Compiled value; no uncertainty is given." reference="Karachentsev, Makarov &amp; Kaisina; 2013; AJ; 145; 101" referenceURL="https://scixplorer.org/abs/2013AJ....145..101K"/>
+      <massNeutralHydrogen value="7.68e8" comment="Quoted as log M = 9.03 at 3.45 Mpc, scaled to the distance adopted here; no uncertainty is given." reference="Karachentsev, Makarov &amp; Kaisina; 2013; AJ; 145; 101" referenceURL="https://scixplorer.org/abs/2013AJ....145..101K"/>
+      <comment value="An edge-on late-type dwarf spiral in the direction of the IC 342 group, behind substantial Galactic extinction. It lies close to the 3 Mpc limit." reference="Anand, Rizzi, Tully et al.; 2021; AJ; 162; 80" referenceURL="https://scixplorer.org/abs/2021AJ....162...80A"/>
+      <classification value="galaxy" reference="Anand, Rizzi, Tully et al.; 2021; AJ; 162; 80" referenceURL="https://scixplorer.org/abs/2021AJ....162...80A"/>
+      <referencePrimary reference="Anand, Rizzi, Tully et al.; 2021; AJ; 162; 80" referenceURL="https://scixplorer.org/abs/2021AJ....162...80A"/>
+      <declinationSexagesimal degrees="71.000000000000" arcminutes="52.000000000000" arcseconds="51.999999999997"/>
+      <rightAscensionSexagesimal hours="4.000000000000" minutes="32.000000000000" seconds="49.899999999999"/>
+      <positionHeliocentricCartesian value="0.33711897E+00   0.84319541E+00   0.27752067E+01" uncertainty="0.21935823E-01   0.54865455E-01   0.18057852E+00"/>
+      <distanceMilkyWay value="0.29259610E+01" uncertainty="0.17228066E+00"/>
+      <distanceM31 value="0.23872513E+01" uncertainty="0.17242380E+00"/>
+    </galaxy>
+    <galaxy name="NGC 4190">
+      <alias value="UGC 7232"/>
+      <alias value="PGC 39023"/>
+      <discoverySurvey value="classical"/>
+      <rightAscensionDecimal value="183.43583" reference="Karachentsev, Makarov &amp; Kaisina; 2013; AJ; 145; 101" referenceURL="https://scixplorer.org/abs/2013AJ....145..101K"/>
+      <declinationDecimal value="36.63333" reference="Karachentsev, Makarov &amp; Kaisina; 2013; AJ; 145; 101" referenceURL="https://scixplorer.org/abs/2013AJ....145..101K"/>
+      <distanceModulus value="27.21" uncertaintyLow="0.06" uncertaintyHigh="0.06" comment="Tip of the red giant branch in HST/WFPC2 imaging (program 10905), from the EDD CMDs/TRGB catalog with the Cosmicflows-4 zero point (0.05 mag fainter than Rizzi et al. 2007; catalog version of 2026-12-06)." reference="Anand, Rizzi, Tully et al.; 2021; AJ; 162; 80" referenceURL="https://scixplorer.org/abs/2021AJ....162...80A"/>
+      <distanceHeliocentric value="2.77" uncertaintyLow="0.08" uncertaintyHigh="0.07" comment="Computed from the distance modulus." reference="Anand, Rizzi, Tully et al.; 2021; AJ; 162; 80" referenceURL="https://scixplorer.org/abs/2021AJ....162...80A"/>
+      <reddening value="0.026" comment="Schlafly &amp; Finkbeiner (2011), as adopted for the distance." reference="Anand, Rizzi, Tully et al.; 2021; AJ; 162; 80" referenceURL="https://scixplorer.org/abs/2021AJ....162...80A"/>
+      <velocityRadialHeliocentric value="235.0" comment="Compiled value; no uncertainty is given." reference="Karachentsev, Makarov &amp; Kaisina; 2013; AJ; 145; 101" referenceURL="https://scixplorer.org/abs/2013AJ....145..101K"/>
+      <massNeutralHydrogen value="2.78e7" comment="Quoted as log M = 7.46 at 2.82 Mpc, scaled to the distance adopted here; no uncertainty is given." reference="Karachentsev, Makarov &amp; Kaisina; 2013; AJ; 145; 101" referenceURL="https://scixplorer.org/abs/2013AJ....145..101K"/>
+      <comment value="A blue compact dwarf in the NGC 4214 group (Canes Venatici cloud)." reference="Anand, Rizzi, Tully et al.; 2021; AJ; 162; 80" referenceURL="https://scixplorer.org/abs/2021AJ....162...80A"/>
+      <classification value="galaxy" reference="Anand, Rizzi, Tully et al.; 2021; AJ; 162; 80" referenceURL="https://scixplorer.org/abs/2021AJ....162...80A"/>
+      <referencePrimary reference="Anand, Rizzi, Tully et al.; 2021; AJ; 162; 80" referenceURL="https://scixplorer.org/abs/2021AJ....162...80A"/>
+      <declinationSexagesimal degrees="36.000000000000" arcminutes="37.000000000000" arcseconds="59.999999999998"/>
+      <rightAscensionSexagesimal hours="12.000000000000" minutes="13.000000000000" seconds="44.600000000000"/>
+      <positionHeliocentricCartesian value="-0.22188477E+01   -0.13321648E+00   0.16528364E+01" uncertainty="0.60077105E-01   0.36069445E-02   0.44751888E-01"/>
+      <distanceMilkyWay value="0.27716976E+01" uncertainty="0.55025099E-01"/>
+      <distanceM31 value="0.30288910E+01" uncertainty="0.60739047E-01"/>
+    </galaxy>
+    <galaxy name="NGC 4214">
+      <alias value="UGC 7278"/>
+      <alias value="PGC 39225"/>
+      <discoverySurvey value="classical"/>
+      <rightAscensionDecimal value="183.91208" reference="Karachentsev, Makarov &amp; Kaisina; 2013; AJ; 145; 101" referenceURL="https://scixplorer.org/abs/2013AJ....145..101K"/>
+      <declinationDecimal value="36.32750" reference="Karachentsev, Makarov &amp; Kaisina; 2013; AJ; 145; 101" referenceURL="https://scixplorer.org/abs/2013AJ....145..101K"/>
+      <distanceModulus value="27.25" uncertaintyLow="0.06" uncertaintyHigh="0.07" comment="Tip of the red giant branch in HST/WFPC2 imaging (program 6569), from the EDD CMDs/TRGB catalog with the Cosmicflows-4 zero point (0.05 mag fainter than Rizzi et al. 2007; catalog version of 2026-12-06)." reference="Anand, Rizzi, Tully et al.; 2021; AJ; 162; 80" referenceURL="https://scixplorer.org/abs/2021AJ....162...80A"/>
+      <distanceHeliocentric value="2.82" uncertaintyLow="0.08" uncertaintyHigh="0.09" comment="Computed from the distance modulus." reference="Anand, Rizzi, Tully et al.; 2021; AJ; 162; 80" referenceURL="https://scixplorer.org/abs/2021AJ....162...80A"/>
+      <reddening value="0.019" comment="Schlafly &amp; Finkbeiner (2011), as adopted for the distance." reference="Anand, Rizzi, Tully et al.; 2021; AJ; 162; 80" referenceURL="https://scixplorer.org/abs/2021AJ....162...80A"/>
+      <velocityRadialHeliocentric value="291.0" comment="Compiled value; no uncertainty is given." reference="Karachentsev, Makarov &amp; Kaisina; 2013; AJ; 145; 101" referenceURL="https://scixplorer.org/abs/2013AJ....145..101K"/>
+      <massNeutralHydrogen value="2.78e8" comment="Quoted as log M = 8.48 at 2.94 Mpc, scaled to the distance adopted here; no uncertainty is given." reference="Karachentsev, Makarov &amp; Kaisina; 2013; AJ; 145; 101" referenceURL="https://scixplorer.org/abs/2013AJ....145..101K"/>
+      <comment value="A starbursting Magellanic irregular, the brightest galaxy of its group in the Canes Venatici cloud." reference="Anand, Rizzi, Tully et al.; 2021; AJ; 162; 80" referenceURL="https://scixplorer.org/abs/2021AJ....162...80A"/>
+      <classification value="galaxy" reference="Anand, Rizzi, Tully et al.; 2021; AJ; 162; 80" referenceURL="https://scixplorer.org/abs/2021AJ....162...80A"/>
+      <referencePrimary reference="Anand, Rizzi, Tully et al.; 2021; AJ; 162; 80" referenceURL="https://scixplorer.org/abs/2021AJ....162...80A"/>
+      <declinationSexagesimal degrees="36.000000000000" arcminutes="19.000000000000" arcseconds="39.000000000002"/>
+      <rightAscensionSexagesimal hours="12.000000000000" minutes="15.000000000000" seconds="38.899999999999"/>
+      <positionHeliocentricCartesian value="-0.22666224E+01   -0.15500306E+00   0.16705678E+01" uncertainty="0.68320180E-01   0.46720781E-02   0.50353994E-01"/>
+      <distanceMilkyWay value="0.28216293E+01" uncertainty="0.62481444E-01"/>
+      <distanceM31 value="0.30814570E+01" uncertainty="0.68288232E-01"/>
+    </galaxy>
+    <galaxy name="DDO 147">
+      <alias value="UGC 7949"/>
+      <alias value="PGC 43129"/>
+      <discoverySurvey value="classical"/>
+      <rightAscensionDecimal value="191.74917" reference="Karachentsev, Makarov &amp; Kaisina; 2013; AJ; 145; 101" referenceURL="https://scixplorer.org/abs/2013AJ....145..101K"/>
+      <declinationDecimal value="36.47639" reference="Karachentsev, Makarov &amp; Kaisina; 2013; AJ; 145; 101" referenceURL="https://scixplorer.org/abs/2013AJ....145..101K"/>
+      <distanceModulus value="27.34" uncertaintyLow="0.08" uncertaintyHigh="0.08" comment="Tip of the red giant branch in HST/WFPC2 imaging (program 9162), from the EDD CMDs/TRGB catalog with the Cosmicflows-4 zero point (0.05 mag fainter than Rizzi et al. 2007; catalog version of 2026-12-06). Karachentsev et al. (2013) list only a Tully-Fisher distance (5.40 Mpc)." reference="Anand, Rizzi, Tully et al.; 2021; AJ; 162; 80" referenceURL="https://scixplorer.org/abs/2021AJ....162...80A"/>
+      <distanceHeliocentric value="2.94" uncertaintyLow="0.11" uncertaintyHigh="0.11" comment="Computed from the distance modulus." reference="Anand, Rizzi, Tully et al.; 2021; AJ; 162; 80" referenceURL="https://scixplorer.org/abs/2021AJ....162...80A"/>
+      <reddening value="0.016" comment="Schlafly &amp; Finkbeiner (2011), as adopted for the distance." reference="Anand, Rizzi, Tully et al.; 2021; AJ; 162; 80" referenceURL="https://scixplorer.org/abs/2021AJ....162...80A"/>
+      <velocityRadialHeliocentric value="331.0" comment="Compiled value; no uncertainty is given." reference="Karachentsev, Makarov &amp; Kaisina; 2013; AJ; 145; 101" referenceURL="https://scixplorer.org/abs/2013AJ....145..101K"/>
+      <massNeutralHydrogen value="2.83e7" comment="Quoted as log M = 7.98 at 5.4 Mpc, scaled to the distance adopted here; no uncertainty is given." reference="Karachentsev, Makarov &amp; Kaisina; 2013; AJ; 145; 101" referenceURL="https://scixplorer.org/abs/2013AJ....145..101K"/>
+      <radiusHalfLightAngular value="0.529" uncertainty="0.026" comment="Circularized; the Sersic effective radius along the major axis is 588.5 +/- 29.3 pc at the authors' distance of about 3.01 Mpc (40.3 arcsec), with ellipticity 0.38 from the same fit." reference="Carlsten, Greene, Beaton et al.; 2021; ApJ; 922; 267" referenceURL="https://scixplorer.org/abs/2021ApJ...922..267C"/>
+      <radiusHalfLight value="453.0e-6" uncertainty="23.0e-6" comment="Circularized angular radius at the distance adopted here; the uncertainty is that of the radius only." reference="Carlsten, Greene, Beaton et al.; 2021; ApJ; 922; 267" referenceURL="https://scixplorer.org/abs/2021ApJ...922..267C"/>
+      <ellipticityProjected value="0.38" uncertainty="0.02" reference="Carlsten, Greene, Beaton et al.; 2021; ApJ; 922; 267" referenceURL="https://scixplorer.org/abs/2021ApJ...922..267C"/>
+      <magnitudeAbsoluteV value="-12.70" uncertainty="0.09" comment="The authors' -12.75 at about 3.01 Mpc, scaled to the distance adopted here." reference="Carlsten, Greene, Beaton et al.; 2021; ApJ; 922; 267" referenceURL="https://scixplorer.org/abs/2021ApJ...922..267C"/>
+      <comment value="A gas-rich dwarf irregular in the Canes Venatici cloud." reference="Anand, Rizzi, Tully et al.; 2021; AJ; 162; 80" referenceURL="https://scixplorer.org/abs/2021AJ....162...80A"/>
+      <classification value="galaxy" reference="Anand, Rizzi, Tully et al.; 2021; AJ; 162; 80" referenceURL="https://scixplorer.org/abs/2021AJ....162...80A"/>
+      <referencePrimary reference="Anand, Rizzi, Tully et al.; 2021; AJ; 162; 80" referenceURL="https://scixplorer.org/abs/2021AJ....162...80A"/>
+      <declinationSexagesimal degrees="36.000000000000" arcminutes="28.000000000000" arcseconds="35.000000000009"/>
+      <rightAscensionSexagesimal hours="12.000000000000" minutes="46.000000000000" seconds="59.800000000000"/>
+      <positionHeliocentricCartesian value="-0.23145289E+01   -0.48138758E+00   0.17478049E+01" uncertainty="0.86598019E-01   0.18011100E-01   0.65394062E-01"/>
+      <distanceMilkyWay value="0.29408589E+01" uncertainty="0.78543742E-01"/>
+      <distanceM31 value="0.31989736E+01" uncertainty="0.84242269E-01"/>
+    </galaxy>
+    <galaxy name="ESO 274-001">
+      <alias value="PGC 54392"/>
+      <discoverySurvey value="classical"/>
+      <rightAscensionDecimal value="228.55625" reference="Karachentsev, Makarov &amp; Kaisina; 2013; AJ; 145; 101" referenceURL="https://scixplorer.org/abs/2013AJ....145..101K"/>
+      <declinationDecimal value="-46.81250" reference="Karachentsev, Makarov &amp; Kaisina; 2013; AJ; 145; 101" referenceURL="https://scixplorer.org/abs/2013AJ....145..101K"/>
+      <distanceModulus value="27.18" uncertaintyLow="0.08" uncertaintyHigh="0.08" comment="Tip of the red giant branch in HST/ACS imaging (program 10235), from the EDD CMDs/TRGB catalog with the Cosmicflows-4 zero point (0.05 mag fainter than Rizzi et al. 2007; catalog version of 2026-12-06). Earlier reductions give 3.09 Mpc (Karachentsev et al. 2007) and 3.15 Mpc (Jacobs et al. 2009); the revised value uses a larger extinction." reference="Anand, Rizzi, Tully et al.; 2021; AJ; 162; 80" referenceURL="https://scixplorer.org/abs/2021AJ....162...80A"/>
+      <distanceHeliocentric value="2.73" uncertaintyLow="0.10" uncertaintyHigh="0.10" comment="Computed from the distance modulus." reference="Anand, Rizzi, Tully et al.; 2021; AJ; 162; 80" referenceURL="https://scixplorer.org/abs/2021AJ....162...80A"/>
+      <reddening value="0.227" comment="Schlafly &amp; Finkbeiner (2011), as adopted for the distance." reference="Anand, Rizzi, Tully et al.; 2021; AJ; 162; 80" referenceURL="https://scixplorer.org/abs/2021AJ....162...80A"/>
+      <velocityRadialHeliocentric value="524.0" comment="Compiled value; no uncertainty is given." reference="Karachentsev, Makarov &amp; Kaisina; 2013; AJ; 145; 101" referenceURL="https://scixplorer.org/abs/2013AJ....145..101K"/>
+      <massNeutralHydrogen value="2.01e8" comment="Quoted as log M = 8.41 at 3.09 Mpc, scaled to the distance adopted here; no uncertainty is given." reference="Karachentsev, Makarov &amp; Kaisina; 2013; AJ; 145; 101" referenceURL="https://scixplorer.org/abs/2013AJ....145..101K"/>
+      <comment value="An edge-on dwarf spiral at low Galactic latitude in the direction of the Centaurus A group, behind substantial extinction." reference="Anand, Rizzi, Tully et al.; 2021; AJ; 162; 80" referenceURL="https://scixplorer.org/abs/2021AJ....162...80A"/>
+      <classification value="galaxy" reference="Anand, Rizzi, Tully et al.; 2021; AJ; 162; 80" referenceURL="https://scixplorer.org/abs/2021AJ....162...80A"/>
+      <referencePrimary reference="Anand, Rizzi, Tully et al.; 2021; AJ; 162; 80" referenceURL="https://scixplorer.org/abs/2021AJ....162...80A"/>
+      <declinationSexagesimal degrees="-46.000000000000" arcminutes="48.000000000000" arcseconds="45.000000000000"/>
+      <rightAscensionSexagesimal hours="15.000000000000" minutes="14.000000000000" seconds="13.499999999995"/>
+      <positionHeliocentricCartesian value="-0.12366512E+01   -0.14005482E+01   -0.19904920E+01" uncertainty="0.45298581E-01   0.51302131E-01   0.72911796E-01"/>
+      <distanceMilkyWay value="0.27231637E+01" uncertainty="0.62775495E-01"/>
+      <distanceM31 value="0.34435459E+01" uncertainty="0.64301036E-01"/>
+    </galaxy>
+    <galaxy name="KKs 53">
+      <alias value="[KK2000] 53"/>
+      <alias value="PGC 2815820"/>
+      <discoverySurvey value="classical"/>
+      <rightAscensionDecimal value="197.80917" reference="Karachentsev, Makarov &amp; Kaisina; 2013; AJ; 145; 101" referenceURL="https://scixplorer.org/abs/2013AJ....145..101K"/>
+      <declinationDecimal value="-38.90611" reference="Karachentsev, Makarov &amp; Kaisina; 2013; AJ; 145; 101" referenceURL="https://scixplorer.org/abs/2013AJ....145..101K"/>
+      <distanceModulus value="27.28" uncertaintyLow="0.07" uncertaintyHigh="0.07" comment="Tip of the red giant branch in HST/ACS imaging (program 13442), from the EDD CMDs/TRGB catalog with the Cosmicflows-4 zero point (0.05 mag fainter than Rizzi et al. 2007; catalog version of 2026-12-06). Karachentsev et al. (2013) list only a group-membership distance (3.60 Mpc)." reference="Anand, Rizzi, Tully et al.; 2021; AJ; 162; 80" referenceURL="https://scixplorer.org/abs/2021AJ....162...80A"/>
+      <distanceHeliocentric value="2.86" uncertaintyLow="0.09" uncertaintyHigh="0.09" comment="Computed from the distance modulus." reference="Anand, Rizzi, Tully et al.; 2021; AJ; 162; 80" referenceURL="https://scixplorer.org/abs/2021AJ....162...80A"/>
+      <massNeutralHydrogen comment="Quoted as log M &lt; 6.32 at 3.6 Mpc, scaled to the distance adopted here; the confidence level is not stated." reference="Karachentsev, Makarov &amp; Kaisina; 2013; AJ; 145; 101" referenceURL="https://scixplorer.org/abs/2013AJ....145..101K">
+        <limit value="1.32e6" confidenceLevel="unknown" type="upper"/>
+      </massNeutralHydrogen>
+      <comment value="A low surface brightness spheroidal dwarf in the direction of the Centaurus A group, with no detected HI or measured velocity." reference="Anand, Rizzi, Tully et al.; 2021; AJ; 162; 80" referenceURL="https://scixplorer.org/abs/2021AJ....162...80A"/>
+      <classification value="galaxy" reference="Anand, Rizzi, Tully et al.; 2021; AJ; 162; 80" referenceURL="https://scixplorer.org/abs/2021AJ....162...80A"/>
+      <referencePrimary reference="Anand, Rizzi, Tully et al.; 2021; AJ; 162; 80" referenceURL="https://scixplorer.org/abs/2021AJ....162...80A"/>
+      <declinationSexagesimal degrees="-38.000000000000" arcminutes="54.000000000000" arcseconds="21.999999999992"/>
+      <rightAscensionSexagesimal hours="13.000000000000" minutes="11.000000000000" seconds="14.200000000001"/>
+      <positionHeliocentricCartesian value="-0.21189349E+01   -0.68068954E+00   -0.17962117E+01" uncertainty="0.66679770E-01   0.21420300E-01   0.56524145E-01"/>
+      <distanceMilkyWay value="0.28554312E+01" uncertainty="0.61085929E-01"/>
+      <distanceM31 value="0.36396997E+01" uncertainty="0.63646442E-01"/>
+    </galaxy>
     <galaxy name="Antlia">
       <discoverySurvey value="SDSS"/>
       <declinationSexagesimal degrees="-27" arcminutes="19" arcseconds="52" reference="Tully et al. 2006"/>
