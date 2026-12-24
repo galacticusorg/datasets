@@ -610,6 +610,328 @@
       <distanceMilkyWay value="0.59956532E-01" uncertainty="0.36304721E-02"/>
       <distanceM31 value="0.73050678E+00" uncertainty="0.17671341E-01"/>
     </galaxy>
+    <galaxy name="Pegasus VII">
+      <discoverySurvey value="UNIONS" reference="Smith, McConnachie, Gwyn et al.; 2025; ApJ; 983; 59" referenceURL="https://scixplorer.org/abs/2025ApJ...983...59S"/>
+      <rightAscensionDecimal value="345.45542" uncertainty="0.0021" reference="Smith, McConnachie, Gwyn et al.; 2025; ApJ; 983; 59" referenceURL="https://scixplorer.org/abs/2025ApJ...983...59S"/>
+      <declinationDecimal value="32.09778" uncertainty="0.0017" reference="Smith, McConnachie, Gwyn et al.; 2025; ApJ; 983; 59" referenceURL="https://scixplorer.org/abs/2025ApJ...983...59S"/>
+      <distanceHeliocentric value="0.750" uncertainty="0.060" comment="Midpoint and range of PARSEC isochrones judged by eye to match the red giant branch and the horizontal branch (g0 about 24.85) in Gemini/GMOS imaging; not a formal fit." reference="Smith, McConnachie, Gwyn et al.; 2025; ApJ; 983; 59" referenceURL="https://scixplorer.org/abs/2025ApJ...983...59S"/>
+      <distanceModulus value="24.38" uncertaintyLow="0.18" uncertaintyHigh="0.17" comment="Computed from the quoted heliocentric distance range (690 to 810 kpc)." reference="Smith, McConnachie, Gwyn et al.; 2025; ApJ; 983; 59" referenceURL="https://scixplorer.org/abs/2025ApJ...983...59S"/>
+      <radiusHalfLightAngular value="0.57" uncertaintyLow="0.07" uncertaintyHigh="0.14" comment="Circularized; the half-light semi-major axis of the elliptical exponential profile (Martin et al. 2008 method) is 0.8 (+0.2/-0.1) arcmin, with ellipticity 0.5 from the same fit." reference="Smith, McConnachie, Gwyn et al.; 2025; ApJ; 983; 59" referenceURL="https://scixplorer.org/abs/2025ApJ...983...59S"/>
+      <radiusHalfLight value="125.0e-6" uncertaintyLow="24.0e-6" uncertaintyHigh="25.0e-6" comment="Circularized; the half-light semi-major axis is 177 (+36/-34) pc, with ellipticity 0.5 from the same fit." reference="Smith, McConnachie, Gwyn et al.; 2025; ApJ; 983; 59" referenceURL="https://scixplorer.org/abs/2025ApJ...983...59S"/>
+      <ellipticityProjected value="0.5" uncertaintyLow="0.2" uncertaintyHigh="0.1" reference="Smith, McConnachie, Gwyn et al.; 2025; ApJ; 983; 59" referenceURL="https://scixplorer.org/abs/2025ApJ...983...59S"/>
+      <positionAngle value="40.0" uncertaintyLow="9.0" uncertaintyHigh="12.0" reference="Smith, McConnachie, Gwyn et al.; 2025; ApJ; 983; 59" referenceURL="https://scixplorer.org/abs/2025ApJ...983...59S"/>
+      <magnitudeAbsoluteV value="-5.7" uncertainty="0.2" reference="Smith, McConnachie, Gwyn et al.; 2025; ApJ; 983; 59" referenceURL="https://scixplorer.org/abs/2025ApJ...983...59S"/>
+      <massStellar value="2.6e4" uncertaintyLow="0.5e4" uncertaintyHigh="0.6e4" technique="CMD modelling" comment="Synthetic stellar populations normalized to the 82 +/- 15 stars brighter than g0 = 25.6." reference="Smith, McConnachie, Gwyn et al.; 2025; ApJ; 983; 59" referenceURL="https://scixplorer.org/abs/2025ApJ...983...59S"/>
+      <metallicityStellar value="-2.0" uncertainty="0.2" technique="Isochrones" comment="Midpoint and range of isochrones judged by eye; PARSEC isochrones do not extend below [Fe/H] = -2.2." reference="Smith, McConnachie, Gwyn et al.; 2025; ApJ; 983; 59" referenceURL="https://scixplorer.org/abs/2025ApJ...983...59S"/>
+      <comment value="An ultra-faint dwarf in the M31 sub-group, 331 (+15/-4) kpc from M31 (beyond its nominal virial radius) and in front of it. Its major axis points within 18 (+12/-9) degrees of the direction to M31." reference="Smith, McConnachie, Gwyn et al.; 2025; ApJ; 983; 59" referenceURL="https://scixplorer.org/abs/2025ApJ...983...59S"/>
+      <classification value="galaxy" reference="Smith, McConnachie, Gwyn et al.; 2025; ApJ; 983; 59" referenceURL="https://scixplorer.org/abs/2025ApJ...983...59S"/>
+      <referencePrimary reference="Smith, McConnachie, Gwyn et al.; 2025; ApJ; 983; 59" referenceURL="https://scixplorer.org/abs/2025ApJ...983...59S"/>
+      <declinationSexagesimal degrees="32.000000000000" arcminutes="5.000000000000" arcseconds="52.000000000004"/>
+      <rightAscensionSexagesimal hours="23.000000000000" minutes="1.000000000000" seconds="49.299999999989"/>
+      <positionHeliocentricCartesian value="0.61499531E+00   -0.15955925E+00   0.39852429E+00" uncertainty="0.49199625E-01   0.12764740E-01   0.31881943E-01"/>
+      <distanceMilkyWay value="0.75101214E+00" uncertainty="0.43867079E-01"/>
+      <distanceM31 value="0.29570243E+00" uncertainty="0.19798446E-01"/>
+    </galaxy>
+    <galaxy name="Pisces VII">
+      <alias value="Triangulum III"/>
+      <discoverySurvey value="DESI Legacy Imaging Surveys" reference="Martinez-Delgado, Karim, Charles et al.; 2022; MNRAS; 509; 16" referenceURL="https://scixplorer.org/abs/2022MNRAS.509...16M"/>
+      <rightAscensionDecimal value="20.42250" uncertainty="0.00067" reference="Jones, Sand, Bennet et al.; 2026; ApJ; 998; 142" referenceURL="https://scixplorer.org/abs/2026ApJ...998..142J"/>
+      <declinationDecimal value="26.39361" uncertainty="0.00058" reference="Jones, Sand, Bennet et al.; 2026; ApJ; 998; 142" referenceURL="https://scixplorer.org/abs/2026ApJ...998..142J"/>
+      <distanceModulus value="24.84" uncertainty="0.11" comment="From the horizontal branch in HST imaging, fitted with the M92 fiducial horizontal branch; the red giant branch is too sparse for a tip measurement." reference="Jones, Sand, Bennet et al.; 2026; ApJ; 998; 142" referenceURL="https://scixplorer.org/abs/2026ApJ...998..142J"/>
+      <distanceHeliocentric value="0.929" uncertainty="0.048" reference="Jones, Sand, Bennet et al.; 2026; ApJ; 998; 142" referenceURL="https://scixplorer.org/abs/2026ApJ...998..142J"/>
+      <radiusHalfLightAngular value="0.28" uncertainty="0.04" comment="Circularized; the half-light semi-major axis of the elliptical exponential profile (Martin et al. 2008 method) is 0.39 +/- 0.05 arcmin, with ellipticity 0.48 from the same fit." reference="Jones, Sand, Bennet et al.; 2026; ApJ; 998; 142" referenceURL="https://scixplorer.org/abs/2026ApJ...998..142J"/>
+      <radiusHalfLight value="76.0e-6" uncertainty="11.0e-6" comment="Circularized; the half-light semi-major axis is 105 +/- 15 pc, with ellipticity 0.48 from the same fit." reference="Jones, Sand, Bennet et al.; 2026; ApJ; 998; 142" referenceURL="https://scixplorer.org/abs/2026ApJ...998..142J"/>
+      <ellipticityProjected value="0.48" uncertainty="0.07" reference="Jones, Sand, Bennet et al.; 2026; ApJ; 998; 142" referenceURL="https://scixplorer.org/abs/2026ApJ...998..142J"/>
+      <positionAngle value="55.2" uncertainty="6.1" reference="Jones, Sand, Bennet et al.; 2026; ApJ; 998; 142" referenceURL="https://scixplorer.org/abs/2026ApJ...998..142J"/>
+      <magnitudeAbsoluteV value="-6.1" uncertainty="0.2" reference="Jones, Sand, Bennet et al.; 2026; ApJ; 998; 142" referenceURL="https://scixplorer.org/abs/2026ApJ...998..142J"/>
+      <reddening value="0.11" reference="Jones, Sand, Bennet et al.; 2026; ApJ; 998; 142" referenceURL="https://scixplorer.org/abs/2026ApJ...998..142J"/>
+      <massStellar value="3.7e4" uncertaintyLow="0.6e4" uncertaintyHigh="1.5e4" technique="CMD modelling" comment="Present-day mass from the star formation history fitted to the HST color-magnitude diagram." reference="Jones, Sand, Bennet et al.; 2026; ApJ; 998; 142" referenceURL="https://scixplorer.org/abs/2026ApJ...998..142J"/>
+      <massNeutralHydrogen comment="VLA; 3-sigma upper limit for an assumed 25 km/s line width. The limit would not hold if the velocity is near 0 km/s, where Milky Way emission dominates." reference="Jones, Sand, Bennet et al.; 2026; ApJ; 998; 142" referenceURL="https://scixplorer.org/abs/2026ApJ...998..142J">
+        <limit value="7.9e3" confidenceLevel="99.73%" type="upper"/>
+      </massNeutralHydrogen>
+      <comment value="An ultra-faint dwarf 105 kpc from M33 and 292 kpc from M31, and so probably a satellite of M33. Ancient and gas poor." reference="Jones, Sand, Bennet et al.; 2026; ApJ; 998; 142" referenceURL="https://scixplorer.org/abs/2026ApJ...998..142J"/>
+      <classification value="galaxy" reference="Jones, Sand, Bennet et al.; 2026; ApJ; 998; 142" referenceURL="https://scixplorer.org/abs/2026ApJ...998..142J"/>
+      <referencePrimary reference="Jones, Sand, Bennet et al.; 2026; ApJ; 998; 142" referenceURL="https://scixplorer.org/abs/2026ApJ...998..142J"/>
+      <declinationSexagesimal degrees="26.000000000000" arcminutes="23.000000000000" arcseconds="36.999999999994"/>
+      <rightAscensionSexagesimal hours="1.000000000000" minutes="21.000000000000" seconds="41.400000000001"/>
+      <positionHeliocentricCartesian value="0.77985675E+00   0.29037478E+00   0.41297329E+00" uncertainty="0.40293998E-01   0.15003218E-01   0.21337694E-01"/>
+      <distanceMilkyWay value="0.93345004E+00" uncertainty="0.35331470E-01"/>
+      <distanceM31 value="0.29014779E+00" uncertainty="0.33659986E-01"/>
+    </galaxy>
+    <galaxy name="Tucana B">
+      <discoverySurvey value="DESI Legacy Imaging Surveys" reference="Sand, Mutlu-Pakdil, Jones et al.; 2022; ApJL; 935; L17" referenceURL="https://scixplorer.org/abs/2022ApJ...935L..17S"/>
+      <rightAscensionDecimal value="341.75208" uncertainty="0.00042" reference="Sand, Mutlu-Pakdil, Jones et al.; 2022; ApJL; 935; L17" referenceURL="https://scixplorer.org/abs/2022ApJ...935L..17S"/>
+      <declinationDecimal value="-58.40750" uncertainty="0.00064" reference="Sand, Mutlu-Pakdil, Jones et al.; 2022; ApJL; 935; L17" referenceURL="https://scixplorer.org/abs/2022ApJ...935L..17S"/>
+      <distanceModulus value="25.75" uncertaintyLow="0.45" uncertaintyHigh="0.55" comment="Isochrone fit to the sparse red giant branch in Magellan/IMACS imaging (mean of the [Fe/H] = -2.0 and -2.5 fits); the range is judged by eye. The authors note that space-based data reaching the horizontal branch are needed for a definitive distance." reference="Sand, Mutlu-Pakdil, Jones et al.; 2022; ApJL; 935; L17" referenceURL="https://scixplorer.org/abs/2022ApJ...935L..17S"/>
+      <distanceHeliocentric value="1.4" uncertaintyLow="0.3" uncertaintyHigh="0.4" reference="Sand, Mutlu-Pakdil, Jones et al.; 2022; ApJL; 935; L17" referenceURL="https://scixplorer.org/abs/2022ApJ...935L..17S"/>
+      <radiusHalfLightAngular value="0.20" uncertainty="0.08" comment="Half-light radius along the major axis of an elliptical exponential profile; the ellipticity is below 0.35 (95% confidence), so the azimuthally averaged radius is between 0.81 and 1 times this." reference="Sand, Mutlu-Pakdil, Jones et al.; 2022; ApJL; 935; L17" referenceURL="https://scixplorer.org/abs/2022ApJ...935L..17S"/>
+      <radiusHalfLight value="80.0e-6" uncertainty="40.0e-6" comment="Half-light radius along the major axis; the ellipticity is below 0.35 (95% confidence), so the azimuthally averaged radius is between 0.81 and 1 times this. The uncertainty includes that of the distance." reference="Sand, Mutlu-Pakdil, Jones et al.; 2022; ApJL; 935; L17" referenceURL="https://scixplorer.org/abs/2022ApJ...935L..17S"/>
+      <ellipticityProjected comment="No position angle can be constrained." reference="Sand, Mutlu-Pakdil, Jones et al.; 2022; ApJL; 935; L17" referenceURL="https://scixplorer.org/abs/2022ApJ...935L..17S">
+        <limit value="0.35" confidenceLevel="95%" type="upper"/>
+      </ellipticityProjected>
+      <magnitudeAbsoluteV value="-6.9" uncertaintyLow="0.6" uncertaintyHigh="0.5" reference="Sand, Mutlu-Pakdil, Jones et al.; 2022; ApJL; 935; L17" referenceURL="https://scixplorer.org/abs/2022ApJ...935L..17S"/>
+      <massNeutralHydrogen comment="From GASS at 1.4 Mpc; 3-sigma upper limit for an assumed 25 km/s line width. It assumes that an HI clump about 20 arcmin away, at 220 km/s, belongs to the Milky Way." reference="Sand, Mutlu-Pakdil, Jones et al.; 2022; ApJL; 935; L17" referenceURL="https://scixplorer.org/abs/2022ApJ...935L..17S">
+        <limit value="4.0e5" confidenceLevel="99.73%" type="upper"/>
+      </massNeutralHydrogen>
+      <comment value="An isolated, quenched ultra-faint dwarf beyond the Local Group: about 500 kpc from Tucana, its nearest neighbor. No young stars, UV emission or HI." reference="Sand, Mutlu-Pakdil, Jones et al.; 2022; ApJL; 935; L17" referenceURL="https://scixplorer.org/abs/2022ApJ...935L..17S"/>
+      <classification value="galaxy" reference="Sand, Mutlu-Pakdil, Jones et al.; 2022; ApJL; 935; L17" referenceURL="https://scixplorer.org/abs/2022ApJ...935L..17S"/>
+      <referencePrimary reference="Sand, Mutlu-Pakdil, Jones et al.; 2022; ApJL; 935; L17" referenceURL="https://scixplorer.org/abs/2022ApJ...935L..17S"/>
+      <declinationSexagesimal degrees="-58.000000000000" arcminutes="24.000000000000" arcseconds="26.999999999996"/>
+      <rightAscensionSexagesimal hours="22.000000000000" minutes="47.000000000000" seconds="0.500000000006"/>
+      <positionHeliocentricCartesian value="0.69654065E+00   -0.22965658E+00   -0.11925137E+01" uncertainty="0.17413516E+00   0.57414145E-01   0.29812843E+00"/>
+      <distanceMilkyWay value="0.13956372E+01" uncertainty="0.26851803E+00"/>
+      <distanceM31 value="0.17462385E+01" uncertainty="0.29266633E+00"/>
+    </galaxy>
+    <galaxy name="Sculptor A">
+      <discoverySurvey value="DESI Legacy Imaging Surveys" reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S"/>
+      <rightAscensionDecimal value="17.12833" uncertainty="0.00067" reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S"/>
+      <declinationDecimal value="-36.06469" uncertainty="0.00089" reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S"/>
+      <distanceModulus value="25.65" uncertaintyLow="0.13" uncertaintyHigh="0.33" comment="Isochrone fit to the red giant branch in Gemini/GMOS imaging." reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S"/>
+      <distanceHeliocentric value="1.35" uncertaintyLow="0.08" uncertaintyHigh="0.22" reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S"/>
+      <radiusHalfLightAngular value="0.227" uncertainty="0.057" comment="Circularized; the half-light semi-major axis of the elliptical exponential profile (Martin et al. 2008 method) is 16.8 +/- 4.2 arcsec, with ellipticity 0.34 from the same fit." reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S"/>
+      <radiusHalfLight value="89.0e-6" uncertainty="23.0e-6" comment="Circularized; the half-light semi-major axis is 110 +/- 28 pc, with ellipticity 0.34 from the same fit." reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S"/>
+      <ellipticityProjected value="0.34" uncertainty="0.17" reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S"/>
+      <positionAngle value="-11.5" uncertainty="17.5" reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S"/>
+      <magnitudeAbsoluteV value="-6.9" uncertainty="0.3" reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S"/>
+      <reddening value="0.015" reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S"/>
+      <massStellar value="5.0e4" uncertaintyLow="1.0e4" uncertaintyHigh="1.3e4" technique="Color-M/L relation" comment="From the g-r color with the Into &amp; Portinari (2013) mass-to-light ratio relation; quoted as log M = 4.7 +/- 0.1." reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S"/>
+      <massNeutralHydrogen comment="From GASS; 3-sigma upper limit for an assumed 25 km/s line width. It would not hold above 500 km/s, beyond the GASS velocity range." reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S">
+        <limit value="2.0e5" confidenceLevel="99.73%" type="upper"/>
+      </massNeutralHydrogen>
+      <comment value="A quenched faint dwarf near the projected virial radius of NGC 300 (109 kpc in projection) but about 660 (+80/-220) kpc in front of it, so probably not its satellite. No young stars, UV emission or HI." reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S"/>
+      <classification value="galaxy" reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S"/>
+      <referencePrimary reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S"/>
+      <declinationSexagesimal degrees="-36.000000000000" arcminutes="3.000000000000" arcseconds="52.899999999989"/>
+      <rightAscensionSexagesimal hours="1.000000000000" minutes="8.000000000000" seconds="30.800000000000"/>
+      <positionHeliocentricCartesian value="0.10428754E+01   0.32139498E+00   -0.79474279E+00" uncertainty="0.11587505E+00   0.35710553E-01   0.88304755E-01"/>
+      <distanceMilkyWay value="0.13497318E+01" uncertainty="0.10380107E+00"/>
+      <distanceM31 value="0.14071765E+01" uncertainty="0.92392426E-01"/>
+    </galaxy>
+    <galaxy name="Sculptor B">
+      <discoverySurvey value="DESI Legacy Imaging Surveys" reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S"/>
+      <rightAscensionDecimal value="16.71208" uncertainty="0.00100" reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S"/>
+      <declinationDecimal value="-35.07750" uncertainty="0.00075" reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S"/>
+      <distanceModulus value="26.98" uncertaintyLow="0.23" uncertaintyHigh="0.17" comment="Isochrone fit to the red giant branch in Gemini/GMOS imaging." reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S"/>
+      <distanceHeliocentric value="2.48" uncertaintyLow="0.24" uncertaintyHigh="0.21" reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S"/>
+      <radiusHalfLightAngular value="0.261" uncertainty="0.091" comment="Circularized; the half-light semi-major axis of the elliptical exponential profile (Martin et al. 2008 method) is 20.4 +/- 7.1 arcsec, with ellipticity 0.41 from the same fit." reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S"/>
+      <radiusHalfLight value="188.0e-6" uncertainty="65.0e-6" comment="Circularized; the half-light semi-major axis is 245 +/- 85 pc, with ellipticity 0.41 from the same fit." reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S"/>
+      <ellipticityProjected value="0.41" uncertainty="0.22" reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S"/>
+      <positionAngle value="133.1" uncertainty="29.2" reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S"/>
+      <magnitudeAbsoluteV value="-8.1" uncertainty="0.3" reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S"/>
+      <reddening value="0.015" reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S"/>
+      <massStellar value="1.26e5" uncertaintyLow="0.26e5" uncertaintyHigh="0.32e5" technique="Color-M/L relation" comment="From the g-r color with the Into &amp; Portinari (2013) mass-to-light ratio relation; quoted as log M = 5.1 +/- 0.1." reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S"/>
+      <massNeutralHydrogen comment="From GASS; 3-sigma upper limit for an assumed 25 km/s line width. It would not hold above 500 km/s, beyond the GASS velocity range." reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S">
+        <limit value="6.3e5" confidenceLevel="99.73%" type="upper"/>
+      </massNeutralHydrogen>
+      <comment value="A quenched faint dwarf near the projected virial radius of NGC 300 (123 kpc in projection) but about 500 kpc behind it, so probably not its satellite (it may be a backsplash system). No young stars, UV emission or HI." reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S"/>
+      <classification value="galaxy" reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S"/>
+      <referencePrimary reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S"/>
+      <declinationSexagesimal degrees="-35.000000000000" arcminutes="4.000000000000" arcseconds="39.000000000002"/>
+      <rightAscensionSexagesimal hours="1.000000000000" minutes="6.000000000000" seconds="50.900000000001"/>
+      <positionHeliocentricCartesian value="0.19438458E+01   0.58362858E+00   -0.14252161E+01" uncertainty="0.17635698E+00   0.52950173E-01   0.12930388E+00"/>
+      <distanceMilkyWay value="0.24797619E+01" uncertainty="0.15738843E+00"/>
+      <distanceM31 value="0.24207366E+01" uncertainty="0.14506971E+00"/>
+    </galaxy>
+    <galaxy name="Sculptor C">
+      <discoverySurvey value="DESI Legacy Imaging Surveys" reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S"/>
+      <rightAscensionDecimal value="14.46750" uncertainty="0.00086" reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S"/>
+      <declinationDecimal value="-35.85233" uncertainty="0.00111" reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S"/>
+      <distanceModulus value="26.55" uncertaintyLow="0.13" uncertaintyHigh="0.10" comment="Isochrone fit to the red giant branch in Gemini/GMOS imaging. A tip of the red giant branch measurement gives a consistent result." reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S"/>
+      <distanceHeliocentric value="2.04" uncertaintyLow="0.11" uncertaintyHigh="0.10" reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S"/>
+      <radiusHalfLightAngular value="0.532" uncertainty="0.061" comment="Circularized; the half-light semi-major axis of the elliptical exponential profile (Martin et al. 2008 method) is 36.6 +/- 4.2 arcsec, with ellipticity 0.24 from the same fit." reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S"/>
+      <radiusHalfLight value="316.0e-6" uncertainty="37.0e-6" comment="Circularized; the half-light semi-major axis is 362 +/- 42 pc, with ellipticity 0.24 from the same fit." reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S"/>
+      <ellipticityProjected value="0.24" uncertainty="0.1" reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S"/>
+      <positionAngle value="66.9" uncertainty="12.6" reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S"/>
+      <magnitudeAbsoluteV value="-9.1" uncertainty="0.1" reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S"/>
+      <reddening value="0.014" reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S"/>
+      <massStellar value="5.0e5" uncertaintyLow="1.0e5" uncertaintyHigh="1.3e5" technique="Color-M/L relation" comment="From the g-r color with the Into &amp; Portinari (2013) mass-to-light ratio relation; quoted as log M = 5.7 +/- 0.1." reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S"/>
+      <massNeutralHydrogen comment="From GASS; 3-sigma upper limit for an assumed 25 km/s line width. It would not hold above 500 km/s, beyond the GASS velocity range." reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S">
+        <limit value="4.0e5" confidenceLevel="99.73%" type="upper"/>
+      </massNeutralHydrogen>
+      <comment value="A quenched dwarf and a probable satellite of NGC 300: 67 kpc from it in projection and 80 (+80/-13) kpc in 3D. No young stars, UV emission or HI." reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S"/>
+      <classification value="galaxy" reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S"/>
+      <referencePrimary reference="Sand, Mutlu-Pakdil, Jones et al.; 2024; ApJL; 977; L5" referenceURL="https://scixplorer.org/abs/2024ApJ...977L...5S"/>
+      <declinationSexagesimal degrees="-35.000000000000" arcminutes="51.000000000000" arcseconds="8.400000000003"/>
+      <rightAscensionSexagesimal hours="0.000000000000" minutes="57.000000000000" seconds="52.200000000000"/>
+      <positionHeliocentricCartesian value="0.16010469E+01   0.41309012E+00   -0.11948244E+01" uncertainty="0.82406825E-01   0.21261991E-01   0.61498316E-01"/>
+      <distanceMilkyWay value="0.20394837E+01" uncertainty="0.74134366E-01"/>
+      <distanceM31 value="0.20166542E+01" uncertainty="0.69021804E-01"/>
+    </galaxy>
+    <galaxy name="Pavo">
+      <discoverySurvey value="DESI Legacy Imaging Surveys" reference="Jones, Mutlu-Pakdil, Sand et al.; 2023; ApJL; 957; L5" referenceURL="https://scixplorer.org/abs/2023ApJ...957L...5J"/>
+      <rightAscensionDecimal value="298.75180" uncertainty="0.00056" reference="Mutlu-Pakdil, Jones, Sand et al.; 2026; ApJ; 997; 271" referenceURL="https://scixplorer.org/abs/2026ApJ...997..271M"/>
+      <declinationDecimal value="-61.075240" uncertainty="0.00028" reference="Mutlu-Pakdil, Jones, Sand et al.; 2026; ApJ; 997; 271" referenceURL="https://scixplorer.org/abs/2026ApJ...997..271M"/>
+      <distanceModulus value="26.67" uncertainty="0.08" comment="Tip of the red giant branch in HST/ACS imaging." reference="Mutlu-Pakdil, Jones, Sand et al.; 2026; ApJ; 997; 271" referenceURL="https://scixplorer.org/abs/2026ApJ...997..271M"/>
+      <distanceHeliocentric value="2.16" uncertaintyLow="0.07" uncertaintyHigh="0.08" reference="Mutlu-Pakdil, Jones, Sand et al.; 2026; ApJ; 997; 271" referenceURL="https://scixplorer.org/abs/2026ApJ...997..271M"/>
+      <radiusHalfLightAngular value="0.566" uncertainty="0.023" comment="Circularized; the half-light semi-major axis of the elliptical exponential profile (Martin et al. 2008 method) is 49 +/- 2 arcsec, with ellipticity 0.52 from the same fit." reference="Mutlu-Pakdil, Jones, Sand et al.; 2026; ApJ; 997; 271" referenceURL="https://scixplorer.org/abs/2026ApJ...997..271M"/>
+      <radiusHalfLight value="355.0e-6" uncertainty="15.0e-6" comment="Circularized; the half-light semi-major axis is 513 +/- 21 pc, with ellipticity 0.52 from the same fit." reference="Mutlu-Pakdil, Jones, Sand et al.; 2026; ApJ; 997; 271" referenceURL="https://scixplorer.org/abs/2026ApJ...997..271M"/>
+      <ellipticityProjected value="0.52" uncertainty="0.02" reference="Mutlu-Pakdil, Jones, Sand et al.; 2026; ApJ; 997; 271" referenceURL="https://scixplorer.org/abs/2026ApJ...997..271M"/>
+      <positionAngle value="137.0" uncertainty="1.0" reference="Mutlu-Pakdil, Jones, Sand et al.; 2026; ApJ; 997; 271" referenceURL="https://scixplorer.org/abs/2026ApJ...997..271M"/>
+      <magnitudeAbsoluteV value="-10.62" uncertainty="0.08" reference="Mutlu-Pakdil, Jones, Sand et al.; 2026; ApJ; 997; 271" referenceURL="https://scixplorer.org/abs/2026ApJ...997..271M"/>
+      <massStellar value="1.20e6" uncertaintyLow="0.11e6" uncertaintyHigh="0.45e6" technique="CMD modelling" comment="Present-day mass from the star formation history fitted to the HST color-magnitude diagram, with 43% recycling; quoted as log M = 6.08 (+0.14/-0.04)." reference="Mutlu-Pakdil, Jones, Sand et al.; 2026; ApJ; 997; 271" referenceURL="https://scixplorer.org/abs/2026ApJ...997..271M"/>
+      <massNeutralHydrogen value="6.2e5" uncertaintyLow="0.7e5" uncertaintyHigh="0.7e5" comment="MeerKAT; quoted as log M = 5.79 +/- 0.05. The HI flux is 0.56 +/- 0.02 Jy km/s and W50 is 19.7 +/- 2.5 km/s." reference="Jones, Rey, Sand et al.; 2025; ApJ; 990; 164" referenceURL="https://scixplorer.org/abs/2025ApJ...990..164J"/>
+      <velocityRadialHeliocentric value="223.7" uncertainty="3.6" comment="Systemic velocity of the HI (MeerKAT)." reference="Jones, Rey, Sand et al.; 2025; ApJ; 990; 164" referenceURL="https://scixplorer.org/abs/2025ApJ...990..164J"/>
+      <comment value="An isolated, star-forming faint dwarf similar to Leo P, found with a convolutional neural network search for semi-resolved dwarfs in the DESI Legacy Imaging Surveys. Its HI reservoir is among the lowest-mass known." reference="Mutlu-Pakdil, Jones, Sand et al.; 2026; ApJ; 997; 271" referenceURL="https://scixplorer.org/abs/2026ApJ...997..271M"/>
+      <classification value="galaxy" reference="Mutlu-Pakdil, Jones, Sand et al.; 2026; ApJ; 997; 271" referenceURL="https://scixplorer.org/abs/2026ApJ...997..271M"/>
+      <referencePrimary reference="Mutlu-Pakdil, Jones, Sand et al.; 2026; ApJ; 997; 271" referenceURL="https://scixplorer.org/abs/2026ApJ...997..271M"/>
+      <declinationSexagesimal degrees="-61.000000000000" arcminutes="4.000000000000" arcseconds="30.864000000003"/>
+      <rightAscensionSexagesimal hours="19.000000000000" minutes="55.000000000000" seconds="0.432000000001"/>
+      <positionHeliocentricCartesian value="0.50252113E+00   -0.91590682E+00   -0.18905521E+01" uncertainty="0.17448650E-01   0.31802320E-01   0.65644170E-01"/>
+      <distanceMilkyWay value="0.21535326E+01" uncertainty="0.59191003E-01"/>
+      <distanceM31 value="0.26172770E+01" uncertainty="0.63498995E-01"/>
+    </galaxy>
+    <galaxy name="Antlia B">
+      <discoverySurvey value="DECam imaging around NGC 3109" reference="Sand, Spekkens, Crnojevic et al.; 2015; ApJL; 812; L13" referenceURL="https://scixplorer.org/abs/2015ApJ...812L..13S"/>
+      <rightAscensionDecimal value="147.23367" uncertainty="0.00058" reference="Sand, Spekkens, Crnojevic et al.; 2015; ApJL; 812; L13" referenceURL="https://scixplorer.org/abs/2015ApJ...812L..13S"/>
+      <declinationDecimal value="-25.99000" uncertainty="0.00106" reference="Sand, Spekkens, Crnojevic et al.; 2015; ApJL; 812; L13" referenceURL="https://scixplorer.org/abs/2015ApJ...812L..13S"/>
+      <distanceModulus value="25.65" uncertainty="0.10" comment="Tip of the red giant branch in HST imaging. The ground-based tip measurement of Sand et al. (2015) gives 25.56 +/- 0.16." reference="Hargis, Albers, Crnojevic et al.; 2020; ApJ; 888; 31" referenceURL="https://scixplorer.org/abs/2020ApJ...888...31H"/>
+      <distanceHeliocentric value="1.35" uncertainty="0.06" comment="Tip of the red giant branch in HST imaging." reference="Hargis, Albers, Crnojevic et al.; 2020; ApJ; 888; 31" referenceURL="https://scixplorer.org/abs/2020ApJ...888...31H"/>
+      <radiusHalfLightAngular value="0.602" uncertainty="0.059" comment="Circularized; the half-light semi-major axis of the elliptical exponential profile (Martin et al. 2008 method) is 43.2 +/- 4.2 arcsec, with ellipticity 0.30 from the same fit." reference="Sand, Spekkens, Crnojevic et al.; 2015; ApJL; 812; L13" referenceURL="https://scixplorer.org/abs/2015ApJ...812L..13S"/>
+      <radiusHalfLight value="237.0e-6" uncertainty="25.0e-6" comment="Circularized angular radius at the HST distance of Hargis et al. (2020). The source gives a half-light semi-major axis of 273 +/- 29 pc at 1.29 Mpc." reference="Sand, Spekkens, Crnojevic et al.; 2015; ApJL; 812; L13" referenceURL="https://scixplorer.org/abs/2015ApJ...812L..13S"/>
+      <ellipticityProjected value="0.30" uncertainty="0.05" reference="Sand, Spekkens, Crnojevic et al.; 2015; ApJL; 812; L13" referenceURL="https://scixplorer.org/abs/2015ApJ...812L..13S"/>
+      <positionAngle value="4.0" uncertainty="12.0" reference="Sand, Spekkens, Crnojevic et al.; 2015; ApJL; 812; L13" referenceURL="https://scixplorer.org/abs/2015ApJ...812L..13S"/>
+      <magnitudeAbsoluteV value="-9.7" uncertainty="0.6" comment="At the ground-based distance of 1.29 Mpc." reference="Sand, Spekkens, Crnojevic et al.; 2015; ApJL; 812; L13" referenceURL="https://scixplorer.org/abs/2015ApJ...812L..13S"/>
+      <massNeutralHydrogen value="2.8e5" uncertainty="0.2e5" comment="GBT, at the ground-based distance of 1.29 Mpc. The HI flux is 0.72 +/- 0.05 Jy km/s and W50 is 17 +/- 4 km/s." reference="Sand, Spekkens, Crnojevic et al.; 2015; ApJL; 812; L13" referenceURL="https://scixplorer.org/abs/2015ApJ...812L..13S"/>
+      <velocityRadialHeliocentric value="376.0" uncertainty="2.0" comment="Systemic velocity of the HI (GBT)." reference="Sand, Spekkens, Crnojevic et al.; 2015; ApJL; 812; L13" referenceURL="https://scixplorer.org/abs/2015ApJ...812L..13S"/>
+      <comment value="A gas-rich faint dwarf 72 kpc in projection from NGC 3109; its distance and velocity make it a member of the NGC 3109 association. HST imaging shows a star formation history like those of Antlia and Leo P, with recent star formation." reference="Sand, Spekkens, Crnojevic et al.; 2015; ApJL; 812; L13" referenceURL="https://scixplorer.org/abs/2015ApJ...812L..13S"/>
+      <classification value="galaxy" reference="Sand, Spekkens, Crnojevic et al.; 2015; ApJL; 812; L13" referenceURL="https://scixplorer.org/abs/2015ApJ...812L..13S"/>
+      <referencePrimary reference="Sand, Spekkens, Crnojevic et al.; 2015; ApJL; 812; L13" referenceURL="https://scixplorer.org/abs/2015ApJ...812L..13S"/>
+      <declinationSexagesimal degrees="-25.000000000000" arcminutes="59.000000000000" arcseconds="24.000000000007"/>
+      <rightAscensionSexagesimal hours="9.000000000000" minutes="48.000000000000" seconds="56.080000000006"/>
+      <positionHeliocentricCartesian value="-0.10203928E+01   0.65675003E+00   -0.59158927E+00" uncertainty="0.45350793E-01   0.29188890E-01   0.26292856E-01"/>
+      <distanceMilkyWay value="0.13514389E+01" uncertainty="0.38830418E-01"/>
+      <distanceM31 value="0.20207809E+01" uncertainty="0.43055058E-01"/>
+    </galaxy>
+    <galaxy name="DDO 44">
+      <alias value="UGCA 133"/>
+      <alias value="KK 61"/>
+      <discoverySurvey value="classical"/>
+      <rightAscensionDecimal value="113.54792" comment="From NED." reference="Carlin, Garling, Peter et al.; 2019; ApJ; 886; 109" referenceURL="https://scixplorer.org/abs/2019ApJ...886..109C"/>
+      <declinationDecimal value="66.87972" comment="From NED." reference="Carlin, Garling, Peter et al.; 2019; ApJ; 886; 109" referenceURL="https://scixplorer.org/abs/2019ApJ...886..109C"/>
+      <distanceModulus value="27.36" uncertainty="0.07" comment="Tip of the red giant branch in Subaru/HSC imaging." reference="Carlin, Garling, Peter et al.; 2019; ApJ; 886; 109" referenceURL="https://scixplorer.org/abs/2019ApJ...886..109C"/>
+      <distanceHeliocentric value="2.96" uncertainty="0.10" reference="Carlin, Garling, Peter et al.; 2019; ApJ; 886; 109" referenceURL="https://scixplorer.org/abs/2019ApJ...886..109C"/>
+      <ellipticityProjected value="0.6" comment="Approximate; from Gaussian fits to the resolved stellar density along the major and minor axes. No uncertainty is given." reference="Carlin, Garling, Peter et al.; 2019; ApJ; 886; 109" referenceURL="https://scixplorer.org/abs/2019ApJ...886..109C"/>
+      <magnitudeAbsoluteV value="-12.9" comment="Sum over resolved red giants, including the tidal stream, with large corrections for unresolved light; the authors could not assign an uncertainty." reference="Carlin, Garling, Peter et al.; 2019; ApJ; 886; 109" referenceURL="https://scixplorer.org/abs/2019ApJ...886..109C"/>
+      <massStellar value="2.0e7" technique="M/L = 1.6 Msun/Lsun" comment="From M_V with the V-band mass-to-light ratio of Woo et al. (2008). The K-band luminosity with M/L = 1 gives 6.0e7 Msun." reference="Carlin, Garling, Peter et al.; 2019; ApJ; 886; 109" referenceURL="https://scixplorer.org/abs/2019ApJ...886..109C"/>
+      <metallicityStellar value="-1.6" uncertainty="0.3" technique="Isochrones" comment="Least-squares fit of 10 Gyr Dartmouth isochrones to the red giant branch." reference="Carlin, Garling, Peter et al.; 2019; ApJ; 886; 109" referenceURL="https://scixplorer.org/abs/2019ApJ...886..109C"/>
+      <comment value="A satellite of NGC 2403, 67 kpc from it in projection, being tidally disrupted: a stream about 1 degree (50 kpc) long holds 20 to 30% of its light. Its star formation stopped at least 300 Myr ago." reference="Carlin, Garling, Peter et al.; 2019; ApJ; 886; 109" referenceURL="https://scixplorer.org/abs/2019ApJ...886..109C"/>
+      <classification value="galaxy" reference="Carlin, Garling, Peter et al.; 2019; ApJ; 886; 109" referenceURL="https://scixplorer.org/abs/2019ApJ...886..109C"/>
+      <referencePrimary reference="Carlin, Garling, Peter et al.; 2019; ApJ; 886; 109" referenceURL="https://scixplorer.org/abs/2019ApJ...886..109C"/>
+      <declinationSexagesimal degrees="66.000000000000" arcminutes="52.000000000000" arcseconds="46.999999999967"/>
+      <rightAscensionSexagesimal hours="7.000000000000" minutes="34.000000000000" seconds="11.500000000000"/>
+      <positionHeliocentricCartesian value="-0.46434986E+00   0.10654939E+01   0.27222605E+01" uncertainty="0.15687495E-01   0.35996415E-01   0.91968259E-01"/>
+      <distanceMilkyWay value="0.29662283E+01" uncertainty="0.85560268E-01"/>
+      <distanceM31 value="0.26205628E+01" uncertainty="0.80326915E-01"/>
+    </galaxy>
+    <galaxy name="ESO 006-001">
+      <discoverySurvey value="classical"/>
+      <rightAscensionDecimal value="124.84708" comment="From the Local Volume database." reference="Makarova, Tully, Anand et al.; 2023; ApJ; 943; 139" referenceURL="https://scixplorer.org/abs/2023ApJ...943..139M"/>
+      <declinationDecimal value="-85.14556" comment="From the Local Volume database." reference="Makarova, Tully, Anand et al.; 2023; ApJ; 943; 139" referenceURL="https://scixplorer.org/abs/2023ApJ...943..139M"/>
+      <distanceModulus value="27.16" uncertainty="0.09" comment="Tip of the red giant branch in HST/ACS imaging." reference="Makarova, Tully, Anand et al.; 2023; ApJ; 943; 139" referenceURL="https://scixplorer.org/abs/2023ApJ...943..139M"/>
+      <distanceHeliocentric value="2.70" uncertainty="0.11" reference="Makarova, Tully, Anand et al.; 2023; ApJ; 943; 139" referenceURL="https://scixplorer.org/abs/2023ApJ...943..139M"/>
+      <radiusHalfLightAngular value="0.283" uncertainty="0.025" comment="Effective radius in V from surface photometry of the HST image (17 +/- 1.5 arcsec). The source does not state whether it is along the major axis; with ellipticity 0.12, circularizing would reduce it by 6%." reference="Makarova, Tully, Anand et al.; 2023; ApJ; 943; 139" referenceURL="https://scixplorer.org/abs/2023ApJ...943..139M"/>
+      <radiusHalfLight value="223.0e-6" uncertainty="22.0e-6" comment="Computed from the angular radius and distance. The source does not state whether the radius is along the major axis; with ellipticity 0.12, circularizing would reduce it by 6%." reference="Makarova, Tully, Anand et al.; 2023; ApJ; 943; 139" referenceURL="https://scixplorer.org/abs/2023ApJ...943..139M"/>
+      <ellipticityProjected value="0.115" uncertainty="0.010" comment="From the axis ratio a/b = 1.13 +/- 0.013." reference="Makarova, Tully, Anand et al.; 2023; ApJ; 943; 139" referenceURL="https://scixplorer.org/abs/2023ApJ...943..139M"/>
+      <magnitudeApparentV value="14.75" uncertainty="0.11" reference="Makarova, Tully, Anand et al.; 2023; ApJ; 943; 139" referenceURL="https://scixplorer.org/abs/2023ApJ...943..139M"/>
+      <magnitudeAbsoluteV value="-12.41" uncertainty="0.14" reference="Makarova, Tully, Anand et al.; 2023; ApJ; 943; 139" referenceURL="https://scixplorer.org/abs/2023ApJ...943..139M"/>
+      <reddening value="0.169" reference="Makarova, Tully, Anand et al.; 2023; ApJ; 943; 139" referenceURL="https://scixplorer.org/abs/2023ApJ...943..139M"/>
+      <massStellar value="1.0e8" uncertainty="0.1e8" technique="CMD modelling" comment="From the star formation history fitted to the HST color-magnitude diagram." reference="Makarova, Tully, Anand et al.; 2023; ApJ; 943; 139" referenceURL="https://scixplorer.org/abs/2023ApJ...943..139M"/>
+      <metallicityStellar value="-1.5" uncertainty="0.2" technique="CMD modelling" comment="Mean metallicity of the oldest (12-14 Gyr) stars, which make up 90% of the stellar mass, from the star formation history fit." reference="Makarova, Tully, Anand et al.; 2023; ApJ; 943; 139" referenceURL="https://scixplorer.org/abs/2023ApJ...943..139M"/>
+      <velocityRadialHeliocentric value="319.0" uncertainty="57.0" comment="From an optical spectrum. A compact HI cloud 11 arcmin to the west, at 333 +/- 4 km/s (HIPASS), may be associated; no HI is detected at the galaxy itself." reference="Makarova, Tully, Anand et al.; 2023; ApJ; 943; 139" referenceURL="https://scixplorer.org/abs/2023ApJ...943..139M"/>
+      <comment value="A dwarf irregular near the south celestial pole, one of the nearest galaxies outside the Local Group, with a peculiar velocity of -144 +/- 58 km/s. Mostly ancient stars, with weak recent star formation." reference="Makarova, Tully, Anand et al.; 2023; ApJ; 943; 139" referenceURL="https://scixplorer.org/abs/2023ApJ...943..139M"/>
+      <classification value="galaxy" reference="Makarova, Tully, Anand et al.; 2023; ApJ; 943; 139" referenceURL="https://scixplorer.org/abs/2023ApJ...943..139M"/>
+      <referencePrimary reference="Makarova, Tully, Anand et al.; 2023; ApJ; 943; 139" referenceURL="https://scixplorer.org/abs/2023ApJ...943..139M"/>
+      <declinationSexagesimal degrees="-85.000000000000" arcminutes="8.000000000000" arcseconds="44.000000000018"/>
+      <rightAscensionSexagesimal hours="8.000000000000" minutes="19.000000000000" seconds="23.299999999996"/>
+      <positionHeliocentricCartesian value="-0.13055460E+00   0.18751446E+00   -0.26903148E+01" uncertainty="0.53188912E-02   0.76394780E-02   0.10960542E+00"/>
+      <distanceMilkyWay value="0.26964897E+01" uncertainty="0.10919294E+00"/>
+      <distanceM31 value="0.32851297E+01" uncertainty="0.10827502E+00"/>
+    </galaxy>
+    <galaxy name="KK 258">
+      <alias value="ESO 468-020"/>
+      <alias value="PGC 69468"/>
+      <discoverySurvey value="classical"/>
+      <rightAscensionDecimal value="340.18292" reference="Karachentsev, Makarova, Tully et al.; 2014; MNRAS; 443; 1281" referenceURL="https://scixplorer.org/abs/2014MNRAS.443.1281K"/>
+      <declinationDecimal value="-30.79972" reference="Karachentsev, Makarova, Tully et al.; 2014; MNRAS; 443; 1281" referenceURL="https://scixplorer.org/abs/2014MNRAS.443.1281K"/>
+      <distanceModulus value="26.85" uncertainty="0.07" comment="Tip of the red giant branch in HST/ACS imaging (F814W = 22.79 +/- 0.04, with the Rizzi et al. 2007 calibration)." reference="Karachentsev, Makarova, Tully et al.; 2014; MNRAS; 443; 1281" referenceURL="https://scixplorer.org/abs/2014MNRAS.443.1281K"/>
+      <distanceHeliocentric value="2.34" uncertainty="0.08" comment="Computed from the distance modulus. The source quotes 2.23 +/- 0.05 Mpc, which does not match its own modulus; its tip magnitude and calibration support the modulus." reference="Karachentsev, Makarova, Tully et al.; 2014; MNRAS; 443; 1281" referenceURL="https://scixplorer.org/abs/2014MNRAS.443.1281K"/>
+      <reddening value="0.011" reference="Karachentsev, Makarova, Tully et al.; 2014; MNRAS; 443; 1281" referenceURL="https://scixplorer.org/abs/2014MNRAS.443.1281K"/>
+      <velocityRadialHeliocentric value="92.0" uncertainty="5.0" comment="From H-alpha emission (SALT spectroscopy)." reference="Karachentsev, Makarova, Tully et al.; 2014; MNRAS; 443; 1281" referenceURL="https://scixplorer.org/abs/2014MNRAS.443.1281K"/>
+      <massNeutralHydrogen comment="Quoted as log M &lt; 5.75; the confidence level is not stated." reference="Karachentsev, Makarova, Tully et al.; 2014; MNRAS; 443; 1281" referenceURL="https://scixplorer.org/abs/2014MNRAS.443.1281K">
+        <limit value="5.6e5" confidenceLevel="unknown" type="upper"/>
+      </massNeutralHydrogen>
+      <comment value="An isolated transition-type dwarf 0.8 Mpc from its nearest significant neighbor, lying close to the local Hubble flow (peculiar velocity about 3 km/s). Most stars formed 12-14 Gyr ago, with weak recent star formation. M_B = -10.3." reference="Karachentsev, Makarova, Tully et al.; 2014; MNRAS; 443; 1281" referenceURL="https://scixplorer.org/abs/2014MNRAS.443.1281K"/>
+      <classification value="galaxy" reference="Karachentsev, Makarova, Tully et al.; 2014; MNRAS; 443; 1281" referenceURL="https://scixplorer.org/abs/2014MNRAS.443.1281K"/>
+      <referencePrimary reference="Karachentsev, Makarova, Tully et al.; 2014; MNRAS; 443; 1281" referenceURL="https://scixplorer.org/abs/2014MNRAS.443.1281K"/>
+      <declinationSexagesimal degrees="-30.000000000000" arcminutes="47.000000000000" arcseconds="59.000000000012"/>
+      <rightAscensionSexagesimal hours="22.000000000000" minutes="40.000000000000" seconds="43.899999999994"/>
+      <positionHeliocentricCartesian value="0.18909409E+01   -0.68141756E+00   -0.11981706E+01" uncertainty="0.60956732E-01   0.21966307E-01   0.38624455E-01"/>
+      <distanceMilkyWay value="0.23362168E+01" uncertainty="0.53529678E-01"/>
+      <distanceM31 value="0.22995434E+01" uncertainty="0.48588986E-01"/>
+    </galaxy>
+    <galaxy name="dw1322-39">
+      <discoverySurvey value="DECam imaging of the Centaurus group" reference="Muller, Jerjen &amp; Binggeli; 2017; AA; 597; A7" referenceURL="https://scixplorer.org/abs/2017A%26A...597A...7M"/>
+      <rightAscensionDecimal value="200.63250" reference="Muller, Rejkuba, Pawlowski et al.; 2019; AA; 629; A18" referenceURL="https://scixplorer.org/abs/2019A%26A...629A..18M"/>
+      <declinationDecimal value="-39.90600" reference="Muller, Rejkuba, Pawlowski et al.; 2019; AA; 629; A18" referenceURL="https://scixplorer.org/abs/2019A%26A...629A..18M"/>
+      <distanceModulus value="27.35" uncertaintyLow="0.06" uncertaintyHigh="0.01" comment="Tip of the red giant branch in VLT/FORS2 imaging." reference="Muller, Rejkuba, Pawlowski et al.; 2019; AA; 629; A18" referenceURL="https://scixplorer.org/abs/2019A%26A...629A..18M"/>
+      <distanceHeliocentric value="2.95" uncertaintyLow="0.08" uncertaintyHigh="0.02" reference="Muller, Rejkuba, Pawlowski et al.; 2019; AA; 629; A18" referenceURL="https://scixplorer.org/abs/2019A%26A...629A..18M"/>
+      <radiusHalfLightAngular value="0.345" uncertainty="0.017" comment="Effective radius in r from the growth curve in circular apertures (20.7 +/- 1 arcsec), and so azimuthally averaged." reference="Muller, Jerjen &amp; Binggeli; 2017; AA; 597; A7" referenceURL="https://scixplorer.org/abs/2017A%26A...597A...7M"/>
+      <radiusHalfLight value="296.0e-6" uncertainty="14.0e-6" comment="Azimuthally averaged; the angular radius of Muller et al. (2017) at the tip distance. The uncertainty is that of the angular radius only." reference="Muller, Rejkuba, Pawlowski et al.; 2019; AA; 629; A18" referenceURL="https://scixplorer.org/abs/2019A%26A...629A..18M"/>
+      <ellipticityProjected value="0.50" comment="Measured with MTO; no uncertainty is given." reference="Muller, Rejkuba, Pawlowski et al.; 2019; AA; 629; A18" referenceURL="https://scixplorer.org/abs/2019A%26A...629A..18M"/>
+      <positionAngle value="120.8" comment="Measured with MTO; no uncertainty is given." reference="Muller, Rejkuba, Pawlowski et al.; 2019; AA; 629; A18" referenceURL="https://scixplorer.org/abs/2019A%26A...629A..18M"/>
+      <magnitudeAbsoluteV value="-10.03" uncertaintyLow="0.06" uncertaintyHigh="0.01" comment="From the photometry of Muller et al. (2017) at the tip distance; the uncertainty is that of the distance only." reference="Muller, Rejkuba, Pawlowski et al.; 2019; AA; 629; A18" referenceURL="https://scixplorer.org/abs/2019A%26A...629A..18M"/>
+      <extinctionV value="0.244" reference="Muller, Rejkuba, Pawlowski et al.; 2019; AA; 629; A18" referenceURL="https://scixplorer.org/abs/2019A%26A...629A..18M"/>
+      <velocityRadialHeliocentric value="656.0" uncertainty="10.0" comment="From stellar spectroscopy (MUSE), as compiled from Muller et al. (2020)." reference="Muller, Pawlowski, Lelli et al.; 2021; AA; 645; L5" referenceURL="https://scixplorer.org/abs/2021A%26A...645L...5M"/>
+      <comment value="A dwarf in the direction of Centaurus A. The tip distance places it about 0.8 Mpc in front of Centaurus A (3.68 Mpc), but the authors count it a member of the Centaurus A group, as does its velocity (Centaurus A has 556 km/s)." reference="Muller, Rejkuba, Pawlowski et al.; 2019; AA; 629; A18" referenceURL="https://scixplorer.org/abs/2019A%26A...629A..18M"/>
+      <classification value="galaxy" reference="Muller, Rejkuba, Pawlowski et al.; 2019; AA; 629; A18" referenceURL="https://scixplorer.org/abs/2019A%26A...629A..18M"/>
+      <referencePrimary reference="Muller, Rejkuba, Pawlowski et al.; 2019; AA; 629; A18" referenceURL="https://scixplorer.org/abs/2019A%26A...629A..18M"/>
+      <declinationSexagesimal degrees="-39.000000000000" arcminutes="54.000000000000" arcseconds="21.599999999996"/>
+      <rightAscensionSexagesimal hours="13.000000000000" minutes="22.000000000000" seconds="31.800000000005"/>
+      <positionHeliocentricCartesian value="-0.21177937E+01   -0.79739761E+00   -0.18925134E+01" uncertainty="0.35894808E-01   0.13515214E-01   0.32076498E-01"/>
+      <distanceMilkyWay value="0.29451533E+01" uncertainty="0.33198376E-01"/>
+      <distanceM31 value="0.37274570E+01" uncertainty="0.37514004E-01"/>
+    </galaxy>
+    <galaxy name="dw1329-45">
+      <discoverySurvey value="DECam imaging of the Centaurus group" reference="Muller, Jerjen &amp; Binggeli; 2017; AA; 597; A7" referenceURL="https://scixplorer.org/abs/2017A%26A...597A...7M"/>
+      <rightAscensionDecimal value="202.29125" reference="Muller, Rejkuba, Pawlowski et al.; 2019; AA; 629; A18" referenceURL="https://scixplorer.org/abs/2019A%26A...629A..18M"/>
+      <declinationDecimal value="-45.17603" reference="Muller, Rejkuba, Pawlowski et al.; 2019; AA; 629; A18" referenceURL="https://scixplorer.org/abs/2019A%26A...629A..18M"/>
+      <distanceModulus value="27.31" uncertaintyLow="0.11" uncertaintyHigh="0.07" comment="Tip of the red giant branch in VLT/FORS2 imaging." reference="Muller, Rejkuba, Pawlowski et al.; 2019; AA; 629; A18" referenceURL="https://scixplorer.org/abs/2019A%26A...629A..18M"/>
+      <distanceHeliocentric value="2.90" uncertaintyLow="0.14" uncertaintyHigh="0.10" reference="Muller, Rejkuba, Pawlowski et al.; 2019; AA; 629; A18" referenceURL="https://scixplorer.org/abs/2019A%26A...629A..18M"/>
+      <radiusHalfLightAngular value="0.165" uncertainty="0.017" comment="Effective radius in r from the growth curve in circular apertures (9.9 +/- 1 arcsec), and so azimuthally averaged." reference="Muller, Jerjen &amp; Binggeli; 2017; AA; 597; A7" referenceURL="https://scixplorer.org/abs/2017A%26A...597A...7M"/>
+      <radiusHalfLight value="139.0e-6" uncertainty="14.0e-6" comment="Azimuthally averaged; the angular radius of Muller et al. (2017) at the tip distance. The uncertainty is that of the angular radius only." reference="Muller, Rejkuba, Pawlowski et al.; 2019; AA; 629; A18" referenceURL="https://scixplorer.org/abs/2019A%26A...629A..18M"/>
+      <magnitudeAbsoluteV value="-8.36" uncertaintyLow="0.11" uncertaintyHigh="0.07" comment="From the photometry of Muller et al. (2017) at the tip distance; the uncertainty is that of the distance only." reference="Muller, Rejkuba, Pawlowski et al.; 2019; AA; 629; A18" referenceURL="https://scixplorer.org/abs/2019A%26A...629A..18M"/>
+      <extinctionV value="0.252" reference="Muller, Rejkuba, Pawlowski et al.; 2019; AA; 629; A18" referenceURL="https://scixplorer.org/abs/2019A%26A...629A..18M"/>
+      <comment value="A dwarf in the direction of Centaurus A. The tip distance places it about 0.8 Mpc in front of Centaurus A (3.68 Mpc), but the authors count it a member of the Centaurus A group. No ellipticity could be measured, as it lies close to a bright star." reference="Muller, Rejkuba, Pawlowski et al.; 2019; AA; 629; A18" referenceURL="https://scixplorer.org/abs/2019A%26A...629A..18M"/>
+      <classification value="galaxy" reference="Muller, Rejkuba, Pawlowski et al.; 2019; AA; 629; A18" referenceURL="https://scixplorer.org/abs/2019A%26A...629A..18M"/>
+      <referencePrimary reference="Muller, Rejkuba, Pawlowski et al.; 2019; AA; 629; A18" referenceURL="https://scixplorer.org/abs/2019A%26A...629A..18M"/>
+      <declinationSexagesimal degrees="-45.000000000000" arcminutes="10.000000000000" arcseconds="33.699999999993"/>
+      <rightAscensionSexagesimal hours="13.000000000000" minutes="29.000000000000" seconds="9.899999999998"/>
+      <positionHeliocentricCartesian value="-0.18915247E+01   -0.77543336E+00   -0.20569000E+01" uncertainty="0.78269986E-01   0.32086898E-01   0.85113103E-01"/>
+      <distanceMilkyWay value="0.28949318E+01" uncertainty="0.79558368E-01"/>
+      <distanceM31 value="0.36748786E+01" uncertainty="0.81652950E-01"/>
+    </galaxy>
+    <galaxy name="dw1342-43">
+      <discoverySurvey value="DECam imaging of the Centaurus group" reference="Muller, Jerjen &amp; Binggeli; 2017; AA; 597; A7" referenceURL="https://scixplorer.org/abs/2017A%26A...597A...7M"/>
+      <rightAscensionDecimal value="205.68250" reference="Muller, Rejkuba, Pawlowski et al.; 2019; AA; 629; A18" referenceURL="https://scixplorer.org/abs/2019A%26A...629A..18M"/>
+      <declinationDecimal value="-43.25586" reference="Muller, Rejkuba, Pawlowski et al.; 2019; AA; 629; A18" referenceURL="https://scixplorer.org/abs/2019A%26A...629A..18M"/>
+      <distanceModulus value="27.31" uncertaintyLow="0.22" uncertaintyHigh="0.01" comment="Tip of the red giant branch in VLT/FORS2 imaging." reference="Muller, Rejkuba, Pawlowski et al.; 2019; AA; 629; A18" referenceURL="https://scixplorer.org/abs/2019A%26A...629A..18M"/>
+      <distanceHeliocentric value="2.90" uncertaintyLow="0.27" uncertaintyHigh="0.01" reference="Muller, Rejkuba, Pawlowski et al.; 2019; AA; 629; A18" referenceURL="https://scixplorer.org/abs/2019A%26A...629A..18M"/>
+      <radiusHalfLightAngular value="0.258" uncertainty="0.017" comment="Effective radius in r from the growth curve in circular apertures (15.5 +/- 1 arcsec), and so azimuthally averaged." reference="Muller, Jerjen &amp; Binggeli; 2017; AA; 597; A7" referenceURL="https://scixplorer.org/abs/2017A%26A...597A...7M"/>
+      <radiusHalfLight value="218.0e-6" uncertainty="14.0e-6" comment="Azimuthally averaged; the angular radius of Muller et al. (2017) at the tip distance. The uncertainty is that of the angular radius only." reference="Muller, Rejkuba, Pawlowski et al.; 2019; AA; 629; A18" referenceURL="https://scixplorer.org/abs/2019A%26A...629A..18M"/>
+      <ellipticityProjected value="0.28" comment="Measured with MTO; no uncertainty is given." reference="Muller, Rejkuba, Pawlowski et al.; 2019; AA; 629; A18" referenceURL="https://scixplorer.org/abs/2019A%26A...629A..18M"/>
+      <positionAngle value="67.4" comment="Measured with MTO; no uncertainty is given." reference="Muller, Rejkuba, Pawlowski et al.; 2019; AA; 629; A18" referenceURL="https://scixplorer.org/abs/2019A%26A...629A..18M"/>
+      <magnitudeAbsoluteV value="-9.77" uncertaintyLow="0.22" uncertaintyHigh="0.01" comment="From the photometry of Muller et al. (2017) at the tip distance; the uncertainty is that of the distance only." reference="Muller, Rejkuba, Pawlowski et al.; 2019; AA; 629; A18" referenceURL="https://scixplorer.org/abs/2019A%26A...629A..18M"/>
+      <extinctionV value="0.218" reference="Muller, Rejkuba, Pawlowski et al.; 2019; AA; 629; A18" referenceURL="https://scixplorer.org/abs/2019A%26A...629A..18M"/>
+      <velocityRadialHeliocentric value="510.0" uncertainty="8.0" comment="From stellar spectroscopy (MUSE), as compiled from Muller et al. (2020)." reference="Muller, Pawlowski, Lelli et al.; 2021; AA; 645; L5" referenceURL="https://scixplorer.org/abs/2021A%26A...645L...5M"/>
+      <comment value="A dwarf in the direction of Centaurus A. The tip distance places it about 0.8 Mpc in front of Centaurus A (3.68 Mpc), but the authors count it a member of the Centaurus A group, as does its velocity (Centaurus A has 556 km/s)." reference="Muller, Rejkuba, Pawlowski et al.; 2019; AA; 629; A18" referenceURL="https://scixplorer.org/abs/2019A%26A...629A..18M"/>
+      <classification value="galaxy" reference="Muller, Rejkuba, Pawlowski et al.; 2019; AA; 629; A18" referenceURL="https://scixplorer.org/abs/2019A%26A...629A..18M"/>
+      <referencePrimary reference="Muller, Rejkuba, Pawlowski et al.; 2019; AA; 629; A18" referenceURL="https://scixplorer.org/abs/2019A%26A...629A..18M"/>
+      <declinationSexagesimal degrees="-43.000000000000" arcminutes="15.000000000000" arcseconds="21.099999999993"/>
+      <rightAscensionSexagesimal hours="13.000000000000" minutes="42.000000000000" seconds="43.800000000001"/>
+      <positionHeliocentricCartesian value="-0.19034197E+01   -0.91533812E+00   -0.19872467E+01" uncertainty="0.91889227E-01   0.44188737E-01   0.95936049E-01"/>
+      <distanceMilkyWay value="0.28946773E+01" uncertainty="0.90341528E-01"/>
+      <distanceM31 value="0.36711135E+01" uncertainty="0.92600937E-01"/>
+    </galaxy>
     <galaxy name="Aquarius IV">
       <alias value="Aqu IV"/>
       <alias value="Rubin J2201-0234"/>
